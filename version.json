@@ -1,6 +1,19 @@
 {
- "v": 273,
+ "v": 274,
  "history": [
+  {
+   "v": 274,
+   "date": "2026-11-29",
+   "en": [
+    "Quote details: when the quote is long, the Arabic, Lisan ud-Dawat and English text all get a smaller font."
+   ],
+   "gu": [
+    "સુવચનની વિગત: સુવચન લાંબું હોય તો અરબી, લિસાનુદ્દાવત અને અંગ્રેજી ત્રણેય લખાણ નાના ફૉન્ટમાં."
+   ],
+   "hi": [
+    "Quote details: quote lamba ho to Arabic, Lisan ud-Dawat aur English teeno text chhote font me."
+   ]
+  },
   {
    "v": 273,
    "date": "2026-11-29",

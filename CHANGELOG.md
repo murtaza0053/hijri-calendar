@@ -82,6 +82,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-11-29
 
+**v274**
+
+- Quote details: when the quote is long, the Arabic, Lisan ud-Dawat and English text all get a smaller font.
+
 **v273**
 
 - Quote: the Lisan ud-Dawat text is back on a proper Urdu font (the Indo-Pak font drew some Urdu letters wrongly). The Arabic text keeps the Dua e Kamil font.

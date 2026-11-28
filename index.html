@@ -23,8 +23,8 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://murtaza0053.github.io/hijri-calendar/og-image.png">
-<link rel="stylesheet" href="themes.css?v=273">
-<script src="theme-init.js?v=273"></script>
+<link rel="stylesheet" href="themes.css?v=274">
+<script src="theme-init.js?v=274"></script>
 <style>
 
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -251,7 +251,7 @@ nav.tabs button.on{color:var(--brand);font-weight:700}
 .qcard{text-align:center;padding:16px 18px 18px;cursor:pointer}.qcard{position:relative;overflow:hidden}.qcard>*{position:relative;z-index:1}.qcard::before,.qcard::after{content:"";position:absolute;width:92px;aspect-ratio:300/410;background:var(--brand);opacity:.65;pointer-events:none;-webkit-mask:url(quotes/corner.webp) 0 0/100% 100% no-repeat;mask:url(quotes/corner.webp) 0 0/100% 100% no-repeat}.qcard::before{left:0;top:0}.qcard::after{right:0;bottom:0;transform:rotate(180deg)}
 .qcard.qsheet{min-height:0;margin:0 -16px -20px;padding:14px 24px 28px;cursor:auto}
 .qcard .qk{font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
-.qcard .qm{display:block;margin:14px auto 0;color:var(--ink);background:currentColor;aspect-ratio:var(--r);width:min(100%,calc(var(--w)*.56px));-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat}
+.qcard .qm{display:block;margin:14px auto 0;color:var(--ink);background:currentColor;aspect-ratio:var(--r);width:min(100%,calc(var(--w)*.56px*var(--s,1)));-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat}
 .qcard .qm.qa{margin-bottom:14px}.qcard .qm.qu{opacity:.88}
 .qcard .qm.qa::after{content:""}
 .qcard .qd{width:28px;height:2px;border-radius:1px;background:var(--gold);margin:0 auto}
@@ -260,9 +260,9 @@ nav.tabs button.on{color:var(--brand);font-weight:700}
 @font-face{font-family:"Playfair Display";font-style:italic;font-weight:500;font-display:swap;src:url(fonts/Playfair-i500-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:"Playfair Display";font-style:italic;font-weight:500;font-display:swap;src:url(fonts/Playfair-i500.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:Amiri;font-weight:400;font-display:swap;src:url(fonts/Amiri-400.woff2) format("woff2")}
 @font-face{font-family:IndoPakQ;font-display:swap;src:url(https://static-cdn.tarteel.ai/qul/fonts/nastaleeq/Hanafi/normal-v4.2.2/with-waqf-lazmi/font.woff2) format("woff2")}/* the same Indo-Pak script font as the Dua e Kamil pages */
-.qcard .qar{margin:14px auto;white-space:pre-line;text-wrap:balance;font:400 26px/2.05 IndoPakQ,Amiri,"Noto Naskh Arabic","Traditional Arabic",serif;color:var(--ink);-webkit-text-stroke:.25px currentColor}
+.qcard .qar{margin:10px auto;white-space:pre-line;text-wrap:balance;font:400 var(--af,26px)/1.95 IndoPakQ,Amiri,"Noto Naskh Arabic","Traditional Arabic",serif;color:var(--ink);-webkit-text-stroke:.25px currentColor}
 @font-face{font-family:"Noto Nastaliq Urdu";font-weight:400;font-display:swap;src:url(fonts/NotoNastaliqUrdu-400.woff2) format("woff2")}
-.qcard .qur{margin:6px auto 4px;white-space:pre-line;font:400 20px/2.3 "Noto Nastaliq Urdu","Jameel Noori Nastaleeq",serif;color:var(--ink);opacity:.92;text-wrap:balance}
+.qcard .qur{margin:6px auto 4px;white-space:pre-line;font:400 var(--uf,20px)/2.2 "Noto Nastaliq Urdu","Jameel Noori Nastaleeq",serif;color:var(--ink);opacity:.92;text-wrap:balance}
 .ashara{display:grid;grid-template-columns:1fr auto;align-items:center;column-gap:10px;padding:10px 14px}
 .ashara .l{display:contents}
 .ashara .t2{grid-row:1;grid-column:1;font-size:15px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -820,10 +820,10 @@ html.ui-modern #modeSet,html.ui-modern h3[data-i18n=modeH]{display:none}   /* Mo
 <div class="sheet-bg" id="sheetBg"></div>
 <div class="sheet" id="sheet"><div class="grab"></div><div id="sheetBody"></div></div>
 
-<script src="hijri.js?v=273"></script>
-<script src="i18n.js?v=273"></script>
-<script src="cities.js?v=273"></script>
-<script src="haptic.js?v=273"></script>
+<script src="hijri.js?v=274"></script>
+<script src="i18n.js?v=274"></script>
+<script src="cities.js?v=274"></script>
+<script src="haptic.js?v=274"></script>
 <script>
 "use strict";
 
@@ -1652,7 +1652,7 @@ document.addEventListener("keydown", e => {
   setInterval(() => { if (bar.classList.contains("on")) fill(); }, 30000);
   window.addEventListener("hashchange", upd); document.addEventListener("click", () => setTimeout(upd, 50));
 })();
-const APP_V = 273, APP_VERSION = vName(APP_V) + " (2026-11-25)";
+const APP_V = 274, APP_VERSION = vName(APP_V) + " (2026-11-25)";
 $("appVer").textContent = APP_VERSION;
 applyStatic(); applyTheme(); setupConv(); setupSubscribe(); renderAll(); salaatSync();
 /* ---------- Azaan (plays the bundled Bohra azaan while the app is open) ---------- */
@@ -1823,11 +1823,13 @@ function renderQuote() {
   const el = $("qCard"); if (!QJ) return;
   const i = quoteIdx(new Date());   // same day→quote rule as the push worker
   const r = QJ.r[i], id = String(i).padStart(3, "0");
-  const im = (tag, k, c) => r[k] ? `<div class="qm ${c}" role="img" aria-label="${c === "qa" ? "Arabic" : c === "qu" ? "Lisan ud-Dawat" : "English"}" style="--w:${r[k]};--r:${r[k] / r[k + 1]};--m:url(quotes/${id}${tag}.webp)"></div>` : "";
+  const im = (tag, k, c) => r[k] ? `<div class="qm ${c}" role="img" aria-label="${c === "qa" ? "Arabic" : c === "qu" ? "Lisan ud-Dawat" : "English"}" style="--w:${r[k]};--r:${r[k] / r[k + 1]};--s:${Math.min(1, (c === "qa" ? 170 : 290) / (r[k + 1] * .56)).toFixed(3)};--m:url(quotes/${id}${tag}.webp)"></div>` : "";   // picture text: tall (long) ones are shown smaller
   const qf = Math.round(Math.max(14, Math.min(24, 24 - (QJ.q[i].length - 80) * 0.045)) * 10) / 10;   // long quote → smaller text (24px up to ~80 characters, 14px at ~300)
+  const fit = (txt, base, min, from, k) => Math.round(Math.max(min, Math.min(base, base - ((txt || "").length - from) * k)) * 10) / 10;   // more text → smaller font, per line (Arabic / Lisan / English)
+  const af = fit(QJ.a && QJ.a[i], 26, 15, 70, 0.07), uf = fit(QJ.u && QJ.u[i], 20, 13, 130, 0.035);
   const hd = `<div class="qk">✨ ${t("qH")} ✨</div>`, en = `<p class="qt" style="--qf:${qf}px">${esc(QJ.q[i])}</p>`;
   el.innerHTML = hd + en;
-  qFull = `<div class="qcard qsheet">${hd}${QJ.a && QJ.a[i] ? `<div class="qar" lang="ar" dir="rtl">${esc(QJ.a[i])}</div>` : im("a", 0, "qa")}<div class="qd"></div>${QJ.u && QJ.u[i] ? `<div class="qur" lang="ur" dir="rtl">${esc(QJ.u[i])}</div>` : im("u", 2, "qu")}${en}<div class="qn">${t("qSrc")}</div></div>`;
+  qFull = `<div class="qcard qsheet" style="--af:${af}px;--uf:${uf}px">${hd}${QJ.a && QJ.a[i] ? `<div class="qar" lang="ar" dir="rtl">${esc(QJ.a[i])}</div>` : im("a", 0, "qa")}<div class="qd"></div>${QJ.u && QJ.u[i] ? `<div class="qur" lang="ur" dir="rtl">${esc(QJ.u[i])}</div>` : im("u", 2, "qu")}${en}<div class="qn">${t("qSrc")}</div></div>`;
 }
 fetch("quotes.json").then(r => r.json()).then(q => { QJ = q; renderQuote(); nativeSync(); azAlDraw(); }).catch(() => { $("qCard").hidden = true; });
 miqApiSync(todayH.y, todayH.m).then(() => { renderAll(); miqPrefetch(); });   // miqaats come from the API (cached copy shows at once)
