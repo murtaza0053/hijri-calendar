@@ -1,6 +1,19 @@
 {
- "v": 270,
+ "v": 271,
  "history": [
+  {
+   "v": 271,
+   "date": "2026-11-29",
+   "en": [
+    "Long quotes now use a smaller font so they no longer fill the whole home page. The quote’s Arabic and Lisan ud-Dawat text use the same Indo-Pak font as the Dua e Kamil pages."
+   ],
+   "gu": [
+    "લાંબા સુવચન હવે નાના ફૉન્ટમાં, એટલે આખું હોમ પેજ ભરતા નથી. સુવચનનું અરબી અને લિસાનુદ્દાવત લખાણ દુઆ એ કામિલ જેવા જ ઇન્ડો-પાક ફૉન્ટમાં."
+   ],
+   "hi": [
+    "Lambe quote ab chhote font me, isliye poora home page nahi bharte. Quote ka Arabic aur Lisan ud-Dawat text ab Dua e Kamil jaise hi Indo-Pak font me."
+   ]
+  },
   {
    "v": 270,
    "date": "2026-11-29",

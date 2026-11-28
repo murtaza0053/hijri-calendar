@@ -82,6 +82,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-11-29
 
+**v271**
+
+- Long quotes now use a smaller font so they no longer fill the whole home page. The quote’s Arabic and Lisan ud-Dawat text use the same Indo-Pak font as the Dua e Kamil pages.
+
 **v270**
 
 - Tapping any notification now opens the matching page: Salaat, Miqaats, Dua → Amal, the quote, or the Friday reminder (app and push).
