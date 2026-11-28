@@ -23,8 +23,8 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://murtaza0053.github.io/hijri-calendar/og-image.png">
-<link rel="stylesheet" href="themes.css?v=279">
-<script src="theme-init.js?v=279"></script>
+<link rel="stylesheet" href="themes.css?v=280">
+<script src="theme-init.js?v=280"></script>
 <style>
 
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -820,10 +820,10 @@ html.ui-modern #modeSet,html.ui-modern h3[data-i18n=modeH]{display:none}   /* Mo
 <div class="sheet-bg" id="sheetBg"></div>
 <div class="sheet" id="sheet"><div class="grab"></div><div id="sheetBody"></div></div>
 
-<script src="hijri.js?v=279"></script>
-<script src="i18n.js?v=279"></script>
-<script src="cities.js?v=279"></script>
-<script src="haptic.js?v=279"></script>
+<script src="hijri.js?v=280"></script>
+<script src="i18n.js?v=280"></script>
+<script src="cities.js?v=280"></script>
+<script src="haptic.js?v=280"></script>
 <script>
 "use strict";
 
@@ -968,12 +968,13 @@ const fmtT = d => d.toLocaleTimeString([], { hour: "numeric", minute: "2-digit",
 const ROZI = [[2, 36, "Yaseen"], [3, 55, "ar-Rahman"], [4, 56, "al-Waqiah"], [5, 59, "al-Hashr"], [6, 62, "al-Jumuah"], [7, 72, "al-Jinn"]];   // Rozi barakat amal: Hijri day → surah
 const DEFAULT_LOC = { lat: 22.7196, lng: 75.8577, key: "indore" };
 const ALT_CITY = { Indore: 553, Pune: 560, Bengaluru: 920, Hyderabad: 542, Delhi: 216, Udaipur: 598, Mumbai: 14, Ahmedabad: 53, Surat: 13, Chennai: 6, Kolkata: 9 };   // metres; the official widget/API times are altitude-aware
+const altFor = n => { n = String(n || "").toLowerCase(); const k = Object.keys(ALT_CITY).find(c => n.includes(c.toLowerCase())); return k ? ALT_CITY[k] : 0; };   // "Indore-saifee Mohallah" → Indore's altitude
 // key: "auto" = follow the phone's location (re-detected on every open), "indore", or "custom" lat/lng
 let loc = store.get("loc", { ...DEFAULT_LOC, key: "auto" });
 if (!loc.key) loc.key = { "Indore": "indore", "Meri location": "gps" }[loc.name] || "custom"; // migrate v1
 if (!store.get("locV2", false)) { if (loc.key !== "custom") loc = { ...loc, key: "auto" }; store.set("locV2", true); store.set("loc", loc); } // v48: auto by default
 const locLabel = () => loc.key === "auto" ? (loc.city || (loc.lat === DEFAULT_LOC.lat && loc.lng === DEFAULT_LOC.lng ? t("locIndore") : t("locGps"))) : (loc.city || t({ indore: "locIndore", gps: "locGps" }[loc.key] || "locCustom"));
-if (loc.alt == null) { const a = loc.lat === DEFAULT_LOC.lat && loc.lng === DEFAULT_LOC.lng ? ALT_CITY.Indore : loc.city && ALT_CITY[loc.city]; if (a) loc.alt = a; }
+if (!loc.alt) { const a = loc.lat === DEFAULT_LOC.lat && loc.lng === DEFAULT_LOC.lng ? ALT_CITY.Indore : altFor(loc.city); if (a) loc.alt = a; }
 const now = new Date();
 const todayAJD = H.gToAJD(now.getFullYear(), now.getMonth(), now.getDate());
 const todayH = H.fromAJD(todayAJD);
@@ -1172,12 +1173,12 @@ function openCity() {
     [...byC].map(([co, cs]) => `<div class="cg" data-c="${esc(co)}"><h4>${esc(co)}</h4>${cs.map(c => `<div class="ct${cur === c[0] ? " on" : ""}" data-i="${CITIES.indexOf(c)}" data-f="${esc((c[0] + " " + c[1]).toLowerCase())}">${esc(c[0])}<span>${fmtOff(c[4])}</span></div>`).join("")}</div>`).join("") + `</div>`;
   $("cityBg").style.display = "block"; lockBodyC(); requestAnimationFrame(() => sh.classList.add("on"));
   let cqT = 0;
-  const apiSearch = q => {   // more places from the official mumineen.org list
+  const apiSearch = (q, force) => {   // more places from the official mumineen.org list (force = also with an empty search box)
     clearTimeout(cqT); const old = $("cApi"); if (old) old.remove(); if (q.length < 3) return;
     cqT = setTimeout(async () => {
       try {
         const r = await fetch(`https://mumineen.org/api/v1/location?query=${encodeURIComponent(q)}`, { headers: { Accept: "application/json" }, signal: AbortSignal.timeout(8000) }), j = await r.json();
-        if ($("cq").value.trim().toLowerCase() !== q) return;
+        if (!force && $("cq").value.trim().toLowerCase() !== q) return;
         const have = new Set(CITIES.map(c => c[0].toLowerCase() + "|" + c[1].toLowerCase()));
         cityApi = (j.data || []).filter(x => x && x.timezone && Math.abs(x.latitude) > 1 && Math.abs(x.longitude) > 1 && !have.has(String(x.name).toLowerCase() + "|" + String(x.country || "").toLowerCase())).slice(0, 25);
         if (!cityApi.length) return; const o = $("cApi"); if (o) o.remove();
@@ -1185,6 +1186,7 @@ function openCity() {
       } catch {}
     }, 350);
   };
+  apiSearch("indore", true);   // every Indore place (Husaini Mohalla, Saifee Mohallah, Nooraninagar, Siyaganj, Rau …) is listed straight away
   $("cq").oninput = () => { apiSearch($("cq").value.trim().toLowerCase()); const q = $("cq").value.trim().toLowerCase(); sh.querySelectorAll(".cg:not(#cApi)").forEach(g => { let any = 0; g.querySelectorAll(".ct").forEach(r => { const m = !q || r.dataset.f.includes(q) || g.dataset.c.toLowerCase().includes(q); r.style.display = m ? "" : "none"; if (m) any++; }); g.style.display = any ? "" : "none"; }); };
   $("cGps").onclick = () => { closeCity(); loc = { ...loc, key: "auto", city: "", tz: undefined }; detectLoc(true); setTimeout(() => { if (curView === "sl") renderSalatPage(); }, 1500); };
 }
@@ -1541,7 +1543,7 @@ $("slNextD").onclick = () => { slOff++; renderSalatPage(); };
 $("slToday").onclick = () => { slOff = 0; renderSalatPage(); };
 $("slCity").onclick = openCity;
 $("cityBg").onclick = closeCity;
-$("citySheet").onclick = e => { const r = e.target.closest(".ct"); if (!r) return; if (r.dataset.a != null) { const x = cityApi[+r.dataset.a]; closeCity(); setLoc({ lat: +x.latitude, lng: +x.longitude, key: "custom", city: x.name, tz: x.timezone, alt: +x.altitude || 0 }); if (curView === "sl") renderSalatPage(); return; } const c = CITIES[+r.dataset.i]; closeCity(); setLoc({ lat: c[2], lng: c[3], key: "custom", city: c[0], tz: c[4], alt: ALT_CITY[c[0]] || 0 }); if (curView === "sl") renderSalatPage(); };
+$("citySheet").onclick = e => { const r = e.target.closest(".ct"); if (!r) return; if (r.dataset.a != null) { const x = cityApi[+r.dataset.a]; closeCity(); setLoc({ lat: +x.latitude, lng: +x.longitude, key: "custom", city: x.name, tz: x.timezone, alt: +x.altitude || altFor(x.name) }); if (curView === "sl") renderSalatPage(); return; } const c = CITIES[+r.dataset.i]; closeCity(); setLoc({ lat: c[2], lng: c[3], key: "custom", city: c[0], tz: c[4], alt: ALT_CITY[c[0]] || 0 }); if (curView === "sl") renderSalatPage(); };
 (function () {   // swipe the city sheet down to close
   const sh = $("citySheet"); let y0 = null, dy = 0, drag = false;
   sh.addEventListener("touchstart", e => { y0 = e.touches[0].clientY; dy = 0; drag = false; }, { passive: true });
@@ -1653,7 +1655,7 @@ document.addEventListener("keydown", e => {
   setInterval(() => { if (bar.classList.contains("on")) fill(); }, 30000);
   window.addEventListener("hashchange", upd); document.addEventListener("click", () => setTimeout(upd, 50));
 })();
-const APP_V = 279, APP_VERSION = vName(APP_V) + " (2026-11-25)";
+const APP_V = 280, APP_VERSION = vName(APP_V) + " (2026-11-25)";
 $("appVer").textContent = APP_VERSION;
 applyStatic(); applyTheme(); setupConv(); setupSubscribe(); renderAll(); salaatSync();
 /* ---------- Azaan (plays the bundled Bohra azaan while the app is open) ---------- */

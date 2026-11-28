@@ -1,6 +1,19 @@
 {
- "v": 279,
+ "v": 280,
  "history": [
+  {
+   "v": 280,
+   "date": "2026-11-29",
+   "en": [
+    "Location picker lists all Indore places right away (Husaini Mohalla, Saifee Mohallah, Nooraninagar, Siyaganj, Rau). Places from the official list now use Indore’s altitude, so the timings match."
+   ],
+   "gu": [
+    "લોકેશન પસંદગીમાં ઇન્દોરના બધા સ્થળ તરત દેખાય છે (હુસૈની મોહલ્લા, સૈફી મોહલ્લા, નૂરાનીનગર, સિયાગંજ, રાઉ). સત્તાવાર યાદીના સ્થળ હવે ઇન્દોરની ઊંચાઈ વાપરે છે, એટલે સમય મળે છે."
+   ],
+   "hi": [
+    "Location picker me ab Indore ke saare place turant dikhte hain (Husaini Mohalla, Saifee Mohallah, Nooraninagar, Siyaganj, Rau). Official list ke place ab Indore ki altitude use karte hain, isliye timings milte hain."
+   ]
+  },
   {
    "v": 279,
    "date": "2026-11-29",
