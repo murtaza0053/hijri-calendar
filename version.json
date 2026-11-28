@@ -1,6 +1,19 @@
 {
- "v": 275,
+ "v": 276,
  "history": [
+  {
+   "v": 276,
+   "date": "2026-11-29",
+   "en": [
+    "New Android app 2.8: the app icon’s logo is a little smaller so it no longer touches the circle."
+   ],
+   "gu": [
+    "નવી Android એપ 2.8: એપ આઇકનનો લોગો થોડો નાનો, હવે ગોળને અડતો નથી."
+   ],
+   "hi": [
+    "Naya Android app 2.8: app icon ka logo thoda chhota, ab gol se chipakta nahi."
+   ]
+  },
   {
    "v": 275,
    "date": "2026-11-29",
@@ -3251,7 +3264,7 @@
   }
  ],
  "android": {
-  "code": 18,
-  "name": "2.7"
+  "code": 19,
+  "name": "2.8"
  }
 }
