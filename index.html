@@ -23,8 +23,8 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://murtaza0053.github.io/hijri-calendar/og-image.png">
-<link rel="stylesheet" href="themes.css?v=274">
-<script src="theme-init.js?v=274"></script>
+<link rel="stylesheet" href="themes.css?v=275">
+<script src="theme-init.js?v=275"></script>
 <style>
 
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -820,10 +820,10 @@ html.ui-modern #modeSet,html.ui-modern h3[data-i18n=modeH]{display:none}   /* Mo
 <div class="sheet-bg" id="sheetBg"></div>
 <div class="sheet" id="sheet"><div class="grab"></div><div id="sheetBody"></div></div>
 
-<script src="hijri.js?v=274"></script>
-<script src="i18n.js?v=274"></script>
-<script src="cities.js?v=274"></script>
-<script src="haptic.js?v=274"></script>
+<script src="hijri.js?v=275"></script>
+<script src="i18n.js?v=275"></script>
+<script src="cities.js?v=275"></script>
+<script src="haptic.js?v=275"></script>
 <script>
 "use strict";
 
@@ -1041,6 +1041,7 @@ function renderCal() {
   });
   $("cal").innerHTML = html + "</tbody>";
   $("calKey").innerHTML = `<span><span class="s">${hNum(12)}<small>3</small></span>${t("keyNums")}</span>
+    <span><span class="ksw" style="background:var(--today)"></span>${t("today")}</span>
     <span><span class="ksw" style="background:color-mix(in srgb,var(--gold) 35%,transparent)"></span>${t("legendDay")}</span>
     <span><span class="ksw" style="background:color-mix(in srgb,var(--night) 28%,transparent)"></span>${t("legendNight")}</span>
     <span><span class="ksw" style="width:6px;height:6px;border-radius:50%;background:var(--brand-2);vertical-align:1px"></span>${t("legendOther")}</span>
@@ -1652,7 +1653,7 @@ document.addEventListener("keydown", e => {
   setInterval(() => { if (bar.classList.contains("on")) fill(); }, 30000);
   window.addEventListener("hashchange", upd); document.addEventListener("click", () => setTimeout(upd, 50));
 })();
-const APP_V = 274, APP_VERSION = vName(APP_V) + " (2026-11-25)";
+const APP_V = 275, APP_VERSION = vName(APP_V) + " (2026-11-25)";
 $("appVer").textContent = APP_VERSION;
 applyStatic(); applyTheme(); setupConv(); setupSubscribe(); renderAll(); salaatSync();
 /* ---------- Azaan (plays the bundled Bohra azaan while the app is open) ---------- */

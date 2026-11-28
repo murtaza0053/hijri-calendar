@@ -1,6 +1,19 @@
 {
- "v": 274,
+ "v": 275,
  "history": [
+  {
+   "v": 275,
+   "date": "2026-11-29",
+   "en": [
+    "Calendar key now shows what the dark filled day is: Today."
+   ],
+   "gu": [
+    "કૅલેન્ડરની ચાવીમાં હવે ઘેરો ભરેલો દિવસ શું છે તે દેખાય છે: આજ."
+   ],
+   "hi": [
+    "Calendar ke key me ab dikhta hai ki gehra bhara hua din kya hai: Aaj (Today)."
+   ]
+  },
   {
    "v": 274,
    "date": "2026-11-29",

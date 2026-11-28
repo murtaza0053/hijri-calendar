@@ -82,6 +82,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-11-29
 
+**v275**
+
+- Calendar key now shows what the dark filled day is: Today.
+
 **v274**
 
 - Quote details: when the quote is long, the Arabic, Lisan ud-Dawat and English text all get a smaller font.
