@@ -1,6 +1,19 @@
 {
- "v": 269,
+ "v": 270,
  "history": [
+  {
+   "v": 270,
+   "date": "2026-11-29",
+   "en": [
+    "Tapping any notification now opens the matching page: Salaat, Miqaats, Dua → Amal, the quote, or the Friday reminder (app and push)."
+   ],
+   "gu": [
+    "કોઈ પણ નોટિફિકેશન પર ટેપ કરતાં હવે સંબંધિત પેજ ખુલે છે: સલાત, મીકાત, દુઆ → અમલ, સુવચન કે શુક્રવારનું રીમાઇન્ડર."
+   ],
+   "hi": [
+    "Kisi bhi notification par tap karne se ab sahi page khulta hai: Salaat, Miqaats, Dua → Amal, quote ya Friday reminder (app aur push dono)."
+   ]
+  },
   {
    "v": 269,
    "date": "2026-11-27",

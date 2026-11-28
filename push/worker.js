@@ -108,22 +108,22 @@ export function dueEvents(s, ws, cache, miq) {
         out.push({ title: `🕌 ${T[k]}${city ? " — " + city : ""}`, body: lead ? fill(T.soon, { n: T[k], m: Math.round(lead / 60000) }) : fill(T.now, { n: T[k] }), url: ["faj", "zaw", "mag"].includes(k) ? "./#azaan" : "./#sl", tag: "sal-" + k });
     }
   }
-  if (at("rozi", "08:00") && pr.rozi) { const h = H.fromAJD(H.gToAJD(p.y, p.m, p.d)), r = ROZI.find(x => x[0] === h.d); if (r) out.push({ title: fill(T.rozi, { s: r[1] }), body: fill(T.roziB, { d: h.d }), url: "./#dua", tag: "rozi" }); }
+  if (at("rozi", "08:00") && pr.rozi) { const h = H.fromAJD(H.gToAJD(p.y, p.m, p.d)), r = ROZI.find(x => x[0] === h.d); if (r) out.push({ title: fill(T.rozi, { s: r[1] }), body: fill(T.roziB, { d: h.d }), url: "./#amal", tag: "rozi" }); }
   if (at("tasbeeh", "07:00") && pr.tasbeeh) out.push({ title: T.tas, body: fill(T.tasB, { t: WEEK[p.dow] }), url: "./dua/tasbeeh.html?m=week", tag: "tasbeeh" });
-  if (at("sadaqah", "08:00") && pr.sadaqah) out.push({ title: T.sdq, body: fill(T.sdqB, { i: SADAQAH[p.dow] }), url: "./#dua", tag: "sadaqah" });
+  if (at("sadaqah", "08:00") && pr.sadaqah) out.push({ title: T.sdq, body: fill(T.sdqB, { i: SADAQAH[p.dow] }), url: "./#amal", tag: "sadaqah" });
   if (at("miq", "20:00") && pr.miq) {
     const tm2 = miqOn(...ymd(p.y, p.m, p.d, 1), miq).filter(q => q.phase === "day"), tn = miqOn(p.y, p.m, p.d, miq).filter(q => q.phase === "night");
-    if (tm2.length) out.push({ title: T.miq, body: fill(T.miqT, { t: tm2.map(q => q.title).join(" · ") }), url: "./", tag: "miq-day" });
-    if (tn.length) out.push({ title: T.miq, body: fill(T.miqN, { t: tn.map(q => q.title).join(" · ") }), url: "./", tag: "miq-night" });
+    if (tm2.length) out.push({ title: T.miq, body: fill(T.miqT, { t: tm2.map(q => q.title).join(" · ") }), url: "./#mq", tag: "miq-day" });
+    if (tn.length) out.push({ title: T.miq, body: fill(T.miqN, { t: tn.map(q => q.title).join(" · ") }), url: "./#mq", tag: "miq-night" });
     // Washeq raat: a reminder every evening for the 7 days before it
     for (let n = 1; n <= 7; n++) {
       const [wy, wm, wd] = ymd(p.y, p.m, p.d, n), ws2 = miqOn(wy, wm, wd, miq).filter(q => q.washeq);
-      if (ws2.length) { const h2 = H.fromAJD(H.gToAJD(wy, wm, wd)); out.push({ title: fill(T.wsq, { n }), body: fill(T.wsqB, { t: ws2.map(q => q.title).join(" · "), d: `${h2.d} ${H.SHORT[h2.m]} ${h2.y}H` }), url: "./", tag: "miq-washeq-" + n }); }
+      if (ws2.length) { const h2 = H.fromAJD(H.gToAJD(wy, wm, wd)); out.push({ title: fill(T.wsq, { n }), body: fill(T.wsqB, { t: ws2.map(q => q.title).join(" · "), d: `${h2.d} ${H.SHORT[h2.m]} ${h2.y}H` }), url: "./#mq", tag: "miq-washeq-" + n }); }
     }
   }
   if (at("jumoa", "07:00") && p.dow === 5 && pr.jumoa) out.push({ title: "🕌 Friday Reminder", body: jumoaBody(), url: "./#fri", tag: "jumoa" });
   if (at("kumail", "19:00") && p.dow === 4 && pr.kumail) out.push({ title: T.kum, body: T.kumB, url: "./dua/kumail.html", tag: "kumail" });
-  if (at("quote", "10:00") && pr.quote) out.push({ title: T.qt, body: quoteOn(p), url: "./", tag: "quote" });
+  if (at("quote", "10:00") && pr.quote) out.push({ title: T.qt, body: quoteOn(p), url: "./#q", tag: "quote" });
   return out;
 }
 
@@ -175,7 +175,7 @@ async function handle(req, env) {
     if (!s) return json(req, { error: "not subscribed" }, 404);
     const T = TXT[s.lang] || TXT.en, pr = JSON.parse(s.prefs || "{}");
     let msg = { title: T.test, body: T.testB, url: "./", tag: "test" };
-    if (pr.quote) { let p; try { p = localParts(Date.now(), s.tz || "UTC"); } catch { p = localParts(Date.now(), "UTC"); } msg = { title: T.qt, body: quoteOn(p), url: "./", tag: "quote-now" }; }   // turning alerts on / the test button shows today's quote
+    if (pr.quote) { let p; try { p = localParts(Date.now(), s.tz || "UTC"); } catch { p = localParts(Date.now(), "UTC"); } msg = { title: T.qt, body: quoteOn(p), url: "./#q", tag: "quote-now" }; }   // turning alerts on / the test button shows today's quote
     const st = await sendPush(s, msg, env);
     return json(req, { ok: st >= 200 && st < 300, status: st });
   }
