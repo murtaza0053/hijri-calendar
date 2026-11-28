@@ -82,6 +82,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-11-29
 
+**v272**
+
+- PRO pop-up: the second tasbeeh is now written in full — La hawla wala quwwata illa billahil aliyyil azeem.
+
 **v271**
 
 - Long quotes now use a smaller font so they no longer fill the whole home page. The quote’s Arabic and Lisan ud-Dawat text use the same Indo-Pak font as the Dua e Kamil pages.
