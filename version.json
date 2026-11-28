@@ -1,6 +1,19 @@
 {
- "v": 278,
+ "v": 279,
  "history": [
+  {
+   "v": 279,
+   "date": "2026-11-29",
+   "en": [
+    "New Android app 2.9: from now on, when a new Android app version is out you also get an “Update available” notification."
+   ],
+   "gu": [
+    "નવી Android એપ 2.9: હવે નવી Android એપ આવે ત્યારે “અપડેટ ઉપલબ્ધ” નોટિફિકેશન પણ આવશે."
+   ],
+   "hi": [
+    "Naya Android app 2.9: ab se jab bhi naya Android app aayega, “Update available” notification bhi aayega."
+   ]
+  },
   {
    "v": 278,
    "date": "2026-11-29",
@@ -3290,7 +3303,7 @@
   }
  ],
  "android": {
-  "code": 19,
-  "name": "2.8"
+  "code": 20,
+  "name": "2.9"
  }
 }

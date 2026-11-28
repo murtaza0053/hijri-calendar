@@ -6,7 +6,11 @@ Web app build numbers are `APP_V` in `index.html`. The notes are the user-facing
 
 ## Android APK
 
-### Mumin Android 2.8 — 2026-11-28 (latest)
+### Mumin Android 2.9 — 2026-11-28 (latest)
+
+Update notification: when a new Android app version is out, you get an Update available notification (tap to update). Install over the old app; data stays.
+
+### Mumin Android 2.8 — 2026-11-28
 
 Launcher icon: logo made a little smaller so it no longer touches the circle. Install over the old app; data stays.
 
@@ -85,6 +89,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 ## Web app
 
 ### 2026-11-29
+
+**v279**
+
+- New Android app 2.9: from now on, when a new Android app version is out you also get an “Update available” notification.
 
 **v278**
 
