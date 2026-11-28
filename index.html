@@ -23,8 +23,8 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://murtaza0053.github.io/hijri-calendar/og-image.png">
-<link rel="stylesheet" href="themes.css?v=272">
-<script src="theme-init.js?v=272"></script>
+<link rel="stylesheet" href="themes.css?v=273">
+<script src="theme-init.js?v=273"></script>
 <style>
 
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -262,7 +262,7 @@ nav.tabs button.on{color:var(--brand);font-weight:700}
 @font-face{font-family:IndoPakQ;font-display:swap;src:url(https://static-cdn.tarteel.ai/qul/fonts/nastaleeq/Hanafi/normal-v4.2.2/with-waqf-lazmi/font.woff2) format("woff2")}/* the same Indo-Pak script font as the Dua e Kamil pages */
 .qcard .qar{margin:14px auto;white-space:pre-line;text-wrap:balance;font:400 26px/2.05 IndoPakQ,Amiri,"Noto Naskh Arabic","Traditional Arabic",serif;color:var(--ink);-webkit-text-stroke:.25px currentColor}
 @font-face{font-family:"Noto Nastaliq Urdu";font-weight:400;font-display:swap;src:url(fonts/NotoNastaliqUrdu-400.woff2) format("woff2")}
-.qcard .qur{margin:6px auto 4px;white-space:pre-line;font:400 22px/2.15 IndoPakQ,"Noto Nastaliq Urdu","Jameel Noori Nastaleeq",serif;-webkit-text-stroke:.2px currentColor;color:var(--ink);opacity:.92;text-wrap:balance}
+.qcard .qur{margin:6px auto 4px;white-space:pre-line;font:400 20px/2.3 "Noto Nastaliq Urdu","Jameel Noori Nastaleeq",serif;color:var(--ink);opacity:.92;text-wrap:balance}
 .ashara{display:grid;grid-template-columns:1fr auto;align-items:center;column-gap:10px;padding:10px 14px}
 .ashara .l{display:contents}
 .ashara .t2{grid-row:1;grid-column:1;font-size:15px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -820,10 +820,10 @@ html.ui-modern #modeSet,html.ui-modern h3[data-i18n=modeH]{display:none}   /* Mo
 <div class="sheet-bg" id="sheetBg"></div>
 <div class="sheet" id="sheet"><div class="grab"></div><div id="sheetBody"></div></div>
 
-<script src="hijri.js?v=272"></script>
-<script src="i18n.js?v=272"></script>
-<script src="cities.js?v=272"></script>
-<script src="haptic.js?v=272"></script>
+<script src="hijri.js?v=273"></script>
+<script src="i18n.js?v=273"></script>
+<script src="cities.js?v=273"></script>
+<script src="haptic.js?v=273"></script>
 <script>
 "use strict";
 
@@ -1652,7 +1652,7 @@ document.addEventListener("keydown", e => {
   setInterval(() => { if (bar.classList.contains("on")) fill(); }, 30000);
   window.addEventListener("hashchange", upd); document.addEventListener("click", () => setTimeout(upd, 50));
 })();
-const APP_V = 272, APP_VERSION = vName(APP_V) + " (2026-11-25)";
+const APP_V = 273, APP_VERSION = vName(APP_V) + " (2026-11-25)";
 $("appVer").textContent = APP_VERSION;
 applyStatic(); applyTheme(); setupConv(); setupSubscribe(); renderAll(); salaatSync();
 /* ---------- Azaan (plays the bundled Bohra azaan while the app is open) ---------- */

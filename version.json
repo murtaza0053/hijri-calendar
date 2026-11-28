@@ -1,6 +1,19 @@
 {
- "v": 272,
+ "v": 273,
  "history": [
+  {
+   "v": 273,
+   "date": "2026-11-29",
+   "en": [
+    "Quote: the Lisan ud-Dawat text is back on a proper Urdu font (the Indo-Pak font drew some Urdu letters wrongly). The Arabic text keeps the Dua e Kamil font."
+   ],
+   "gu": [
+    "સુવચન: લિસાનુદ્દાવત લખાણ ફરી સાચા ઉર્દૂ ફૉન્ટમાં (ઇન્ડો-પાક ફૉન્ટ કેટલાક ઉર્દૂ અક્ષર ખોટા દેખાડતો હતો). અરબી લખાણ દુઆ એ કામિલ ફૉન્ટમાં જ રહેશે."
+   ],
+   "hi": [
+    "Quote: Lisan ud-Dawat text phir se sahi Urdu font me (Indo-Pak font kuch Urdu akshar galat dikhata tha). Arabic text Dua e Kamil wale font me hi rahega."
+   ]
+  },
   {
    "v": 272,
    "date": "2026-11-29",
