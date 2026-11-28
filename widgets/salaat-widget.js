@@ -61,6 +61,8 @@ const [gy, gm, gd] = data.t0.split("-").map(Number), WD = new Date(Date.UTC(gy, 
 // the app's theme (parameter: ...,theme[,dark]; default gold)
 const P = TH[THEME][DARK ? "d" : "l"], C = h => new Color(h), mix = (h, k) => { const n = parseInt(h.slice(1), 16), c = x => Math.round(((n >> x) & 255) * (1 - k) + 255 * k).toString(16).padStart(2, "0"); return "#" + c(16) + c(8) + c(0); };
 const HDR = C(P[0]), STRIP = C(mix(P[0], 0.12)), GOLD = C(P[1]), CARD = C(P[2]), INK = C(P[3]), MUTED = C(P[4]), CHIP = C(P[5]), BRAND = C(P[6]), ONB = C(P[7]), WHITE = Color.white(), DARKCARD = (parseInt(P[2].slice(1, 3), 16) + parseInt(P[2].slice(3, 5), 16) + parseInt(P[2].slice(5, 7), 16)) < 384;
+const lift = (t, a = 0.4) => { t.shadowColor = new Color("#000000", a); t.shadowRadius = 1.6; t.shadowOffset = new Point(0, 1.6); return t; };   // text stands out of the surface
+const gradv = (top, bot) => { const g = new LinearGradient(); g.colors = [C(top), C(bot)]; g.locations = [0, 1]; g.startPoint = new Point(0.5, 0); g.endPoint = new Point(0.5, 1); return g; };   // top-lit button
 const fam = config.widgetFamily || "large", small = fam === "small";
 
 w.backgroundColor = CARD; w.setPadding(0, 0, 0, 0); w.spacing = 0;
@@ -75,6 +77,11 @@ const paint = (fill, l, r, W, H, tiles) => {   // one background picture: colour
   dc.setFillColor(fill); dc.fillRect(new Rect(0, 0, W, H));
   if (EDGE) { const iw = 190, ih = iw * 656 / 240; for (let y = 0; y < (tiles ? H : 1); y += ih) { dc.drawImageInRect(l, new Rect(0, y, iw, ih)); dc.drawImageInRect(r, new Rect(W - iw, y, iw, ih)); } }
   if (tiles) { dc.setFillColor(HDR); dc.fillRect(new Rect(0, 0, W, H * TOP)); }
+  // embossing: light on the top / left edges, shade on the bottom, and a soft shadow under the header — the card looks raised
+  const band = (y0, y1, c, a0, a1) => { const n = Math.max(1, Math.round((y1 - y0) / 4)); for (let i = 0; i < n; i++) { dc.setFillColor(new Color(c, a0 + (a1 - a0) * i / n)); dc.fillRect(new Rect(0, y0 + (y1 - y0) * i / n, W, (y1 - y0) / n + 1)); } };
+  if (tiles) { const y = H * TOP; band(y, y + H * 0.07, "#000000", 0.28, 0); band(H * 0.92, H, "#000000", 0, 0.16); dc.setFillColor(new Color("#ffffff", 0.45)); dc.fillRect(new Rect(0, y, W, 2)); }
+  else { band(0, H * 0.45, "#ffffff", 0.22, 0); band(H * 0.72, H, "#000000", 0, 0.34); dc.setFillColor(new Color("#ffffff", 0.4)); dc.fillRect(new Rect(0, 0, W, 2)); dc.setFillColor(new Color("#000000", 0.4)); dc.fillRect(new Rect(0, H - 2, W, 2)); }
+  dc.setFillColor(new Color("#ffffff", tiles ? 0.35 : 0.25)); dc.fillRect(new Rect(0, 0, 2, H)); dc.setFillColor(new Color("#000000", 0.18)); dc.fillRect(new Rect(W - 2, 0, 2, H));
   return dc.getImage();
 };
 // iOS can leave a gap above the header; paint the top of the card in the header colour so it merges (the header always covers this band)
@@ -86,19 +93,19 @@ else { const g = new LinearGradient(); g.colors = [HDR, HDR, CARD, CARD]; g.loca
 const head = w.addStack(); head.backgroundColor = HDR; if (EDGE) head.backgroundImage = paint(HDR, EDGE.gl, EDGE.gr, 800, 230, false); head.layoutHorizontally(); head.setPadding(small ? 10 : 14, 16, small ? 8 : 10, 16);
 const hl = head.addStack(); hl.layoutVertically(); hl.spacing = 0;
 const wd = hl.addText(small ? WD.slice(0, 3) : WD); wd.font = Font.systemFont(10); wd.textColor = new Color("#ffffff", 0.75);
-const gdn = hl.addText(String(gd)); gdn.font = Font.boldSystemFont(small ? 34 : 38); gdn.textColor = GOLD;
+const gdn = hl.addText(String(gd)); gdn.font = Font.boldSystemFont(small ? 34 : 38); gdn.textColor = GOLD; lift(gdn, 0.55);
 const gmt = hl.addText(GM[gm - 1] + " " + gy); gmt.font = Font.systemFont(12); gmt.textColor = WHITE;
 head.addSpacer();
 const hr = head.addStack(); hr.layoutVertically(); hr.spacing = 0;
-const hdn = hr.addText(arNum(hd)); hdn.font = Font.boldSystemFont(small ? 34 : 38); hdn.textColor = GOLD; hdn.rightAlignText();
+const hdn = hr.addText(arNum(hd)); hdn.font = Font.boldSystemFont(small ? 34 : 38); hdn.textColor = GOLD; hdn.rightAlignText(); lift(hdn, 0.55);
 if (!small) {
-  const a1 = hr.addText(AR_M[hm - 1] + " " + arNum(hy)); a1.font = Font.systemFont(14); a1.textColor = WHITE; a1.rightAlignText();
+  const a1 = hr.addText(AR_M[hm - 1] + " " + arNum(hy)); a1.font = Font.systemFont(14); a1.textColor = WHITE; a1.rightAlignText(); lift(a1, 0.5);
   const e1 = hr.addText(EN_M[hm - 1] + " " + hy + "H"); e1.font = Font.systemFont(11); e1.textColor = new Color("#ffffff", 0.75); e1.rightAlignText(); e1.minimumScaleFactor = 0.7; e1.lineLimit = 1;
 }
 // ---- strip: city + next timing ----
 const st = w.addStack(); st.backgroundColor = STRIP; st.layoutHorizontally(); st.centerAlignContent(); st.setPadding(6, 16, 6, 16);
 if (!small) { const lc = st.addText("📍 " + CITY); lc.font = Font.systemFont(12); lc.textColor = WHITE; lc.lineLimit = 1; lc.minimumScaleFactor = 0.7; st.addSpacer(); }
-const nt = st.addText((small ? "" : nx[0] + "  ") + fmt(nx[1]) + (onToday ? "" : " ↷")); nt.font = Font.boldSystemFont(small ? 14 : 13); nt.textColor = GOLD; nt.lineLimit = 1; nt.minimumScaleFactor = 0.6;
+const nt = st.addText((small ? "" : nx[0] + "  ") + fmt(nx[1]) + (onToday ? "" : " ↷")); nt.font = Font.boldSystemFont(small ? 14 : 13); nt.textColor = GOLD; lift(nt, 0.5); nt.lineLimit = 1; nt.minimumScaleFactor = 0.6;
 if (small) { st.addSpacer(); const nn = st.addText(nx[0]); nn.font = Font.systemFont(10); nn.textColor = WHITE; nn.lineLimit = 1; nn.minimumScaleFactor = 0.5; }
 // ---- body: 2 columns × 4 rows ----
 if (!small) {
@@ -112,11 +119,11 @@ if (!small) {
       if (r) c.addSpacer();
       const isNx = onToday && i === ni;
       const row = c.addStack(); row.layoutHorizontally(); row.centerAlignContent(); row.spacing = 8;
-      const ic = row.addStack(); ic.size = new Size(sz, sz); ic.cornerRadius = sz / 2; ic.backgroundColor = isNx ? BRAND : CHIP; ic.centerAlignContent();
+      const ic = row.addStack(); ic.size = new Size(sz, sz); ic.cornerRadius = sz / 2; ic.backgroundGradient = isNx ? gradv(mix(P[6], 0.3), P[6]) : gradv(mix(P[5], 0.55), P[5]); ic.borderWidth = 1; ic.borderColor = new Color("#ffffff", isNx ? 0.45 : 0.7); ic.centerAlignContent();
       const im = ic.addImage(SFSymbol.named(it[2]).image); im.imageSize = new Size(sz * 0.55, sz * 0.55); im.tintColor = isNx ? ONB : BRAND;
       const tx = row.addStack(); tx.layoutVertically(); tx.spacing = 0;
       const n = tx.addText(it[0]); n.font = Font.systemFont(fam === "large" ? 12 : 10); n.textColor = isNx ? BRAND : MUTED; n.minimumScaleFactor = 0.6; n.lineLimit = 2;
-      const t2 = tx.addText(fmt(it[1])); t2.font = Font.boldSystemFont(fam === "large" ? 15 : 11); t2.textColor = isNx ? BRAND : INK;
+      const t2 = tx.addText(fmt(it[1])); t2.font = Font.boldSystemFont(fam === "large" ? 15 : 11); t2.textColor = isNx ? BRAND : INK; lift(t2, DARKCARD ? 0.6 : 0.28);
       row.addSpacer();
     }
   });

@@ -90,6 +90,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-11-29
 
+**v281**
+
+- iPhone widget: embossed look — raised header and card, light edge on top, soft shadow under the header, raised round buttons and text with a soft shadow.
+
 **v280**
 
 - Location picker lists all Indore places right away (Husaini Mohalla, Saifee Mohallah, Nooraninagar, Siyaganj, Rau). Places from the official list now use Indore’s altitude, so the timings match.
