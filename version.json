@@ -1,6 +1,19 @@
 {
- "v": 277,
+ "v": 278,
  "history": [
+  {
+   "v": 278,
+   "date": "2026-11-29",
+   "en": [
+    "Android: a new native update now also sends an “Update available” notification (needs the app version that includes it); tapping it opens the update pop-up."
+   ],
+   "gu": [
+    "Android: નવું નેટિવ અપડેટ આવે ત્યારે હવે “અપડેટ ઉપલબ્ધ” નોટિફિકેશન પણ આવશે (તે સમાવતી એપ જોઈએ); ટેપ કરતાં અપડેટ પોપ-અપ ખુલે છે."
+   ],
+   "hi": [
+    "Android: naya native update aane par ab “Update available” notification bhi aayega (jis app version me ye hai usme); tap karne par update popup khulta hai."
+   ]
+  },
   {
    "v": 277,
    "date": "2026-11-29",

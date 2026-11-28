@@ -86,6 +86,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-11-29
 
+**v278**
+
+- Android: a new native update now also sends an “Update available” notification (needs the app version that includes it); tapping it opens the update pop-up.
+
 **v277**
 
 - Quote (Lisan ud-Dawat): the word “je” was written as “jar” (and “ye” as “yar”) in many quotes — corrected.
