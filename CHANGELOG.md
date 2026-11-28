@@ -86,6 +86,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-11-29
 
+**v277**
+
+- Quote (Lisan ud-Dawat): the word “je” was written as “jar” (and “ye” as “yar”) in many quotes — corrected.
+
 **v276**
 
 - New Android app 2.8: the app icon’s logo is a little smaller so it no longer touches the circle.
