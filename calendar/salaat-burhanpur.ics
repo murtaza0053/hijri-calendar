@@ -9,406 +9,6 @@ X-WR-CALDESC:Sihori, Fajr, Zawaal, Maghrib and Nisful Layl alerts for Burha
 REFRESH-INTERVAL;VALUE=DURATION:P7D
 X-PUBLISHED-TTL:P7D
 BEGIN:VEVENT
-UID:sal-burhanpur-20261126-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261125T235700Z
-DTEND:20261125T235800Z
-SUMMARY:🕌 Sihori — Burhanpur
-DESCRIPTION:Sihori time for Burhanpur (approximate). https://murtaza0053.gi
- thub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-burhanpur-20261126-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261126T003600Z
-DTEND:20261126T003700Z
-SUMMARY:🕌 Fajr — Burhanpur
-DESCRIPTION:Fajr time for Burhanpur (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-burhanpur-20261126-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261126T064300Z
-DTEND:20261126T064400Z
-SUMMARY:🕌 Zawaal — Burhanpur
-DESCRIPTION:Zawaal time for Burhanpur (approximate). https://murtaza0053.gi
- thub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-burhanpur-20261126-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261126T121200Z
-DTEND:20261126T121300Z
-SUMMARY:🕌 Maghrib — Burhanpur
-DESCRIPTION:Maghrib time for Burhanpur (approximate). https://murtaza0053.g
- ithub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-burhanpur-20261126-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261126T184300Z
-DTEND:20261126T184400Z
-SUMMARY:🕌 Nisful Layl — Burhanpur
-DESCRIPTION:Nisful Layl time for Burhanpur (approximate). https://murtaza00
- 53.github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-burhanpur-20261127-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261126T235700Z
-DTEND:20261126T235800Z
-SUMMARY:🕌 Sihori — Burhanpur
-DESCRIPTION:Sihori time for Burhanpur (approximate). https://murtaza0053.gi
- thub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-burhanpur-20261127-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261127T003700Z
-DTEND:20261127T003800Z
-SUMMARY:🕌 Fajr — Burhanpur
-DESCRIPTION:Fajr time for Burhanpur (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-burhanpur-20261127-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261127T064300Z
-DTEND:20261127T064400Z
-SUMMARY:🕌 Zawaal — Burhanpur
-DESCRIPTION:Zawaal time for Burhanpur (approximate). https://murtaza0053.gi
- thub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-burhanpur-20261127-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261127T121200Z
-DTEND:20261127T121300Z
-SUMMARY:🕌 Maghrib — Burhanpur
-DESCRIPTION:Maghrib time for Burhanpur (approximate). https://murtaza0053.g
- ithub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-burhanpur-20261127-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261127T184300Z
-DTEND:20261127T184400Z
-SUMMARY:🕌 Nisful Layl — Burhanpur
-DESCRIPTION:Nisful Layl time for Burhanpur (approximate). https://murtaza00
- 53.github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-burhanpur-20261128-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261127T235800Z
-DTEND:20261127T235900Z
-SUMMARY:🕌 Sihori — Burhanpur
-DESCRIPTION:Sihori time for Burhanpur (approximate). https://murtaza0053.gi
- thub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-burhanpur-20261128-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261128T003700Z
-DTEND:20261128T003800Z
-SUMMARY:🕌 Fajr — Burhanpur
-DESCRIPTION:Fajr time for Burhanpur (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-burhanpur-20261128-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261128T064400Z
-DTEND:20261128T064500Z
-SUMMARY:🕌 Zawaal — Burhanpur
-DESCRIPTION:Zawaal time for Burhanpur (approximate). https://murtaza0053.gi
- thub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-burhanpur-20261128-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261128T121200Z
-DTEND:20261128T121300Z
-SUMMARY:🕌 Maghrib — Burhanpur
-DESCRIPTION:Maghrib time for Burhanpur (approximate). https://murtaza0053.g
- ithub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-burhanpur-20261128-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261128T184400Z
-DTEND:20261128T184500Z
-SUMMARY:🕌 Nisful Layl — Burhanpur
-DESCRIPTION:Nisful Layl time for Burhanpur (approximate). https://murtaza00
- 53.github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-burhanpur-20261129-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261128T235800Z
-DTEND:20261128T235900Z
-SUMMARY:🕌 Sihori — Burhanpur
-DESCRIPTION:Sihori time for Burhanpur (approximate). https://murtaza0053.gi
- thub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-burhanpur-20261129-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261129T003800Z
-DTEND:20261129T003900Z
-SUMMARY:🕌 Fajr — Burhanpur
-DESCRIPTION:Fajr time for Burhanpur (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-burhanpur-20261129-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261129T064400Z
-DTEND:20261129T064500Z
-SUMMARY:🕌 Zawaal — Burhanpur
-DESCRIPTION:Zawaal time for Burhanpur (approximate). https://murtaza0053.gi
- thub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-burhanpur-20261129-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261129T121200Z
-DTEND:20261129T121300Z
-SUMMARY:🕌 Maghrib — Burhanpur
-DESCRIPTION:Maghrib time for Burhanpur (approximate). https://murtaza0053.g
- ithub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-burhanpur-20261129-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261129T184400Z
-DTEND:20261129T184500Z
-SUMMARY:🕌 Nisful Layl — Burhanpur
-DESCRIPTION:Nisful Layl time for Burhanpur (approximate). https://murtaza00
- 53.github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-burhanpur-20261130-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261129T235900Z
-DTEND:20261130T000000Z
-SUMMARY:🕌 Sihori — Burhanpur
-DESCRIPTION:Sihori time for Burhanpur (approximate). https://murtaza0053.gi
- thub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-burhanpur-20261130-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261130T003900Z
-DTEND:20261130T004000Z
-SUMMARY:🕌 Fajr — Burhanpur
-DESCRIPTION:Fajr time for Burhanpur (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-burhanpur-20261130-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261130T064400Z
-DTEND:20261130T064500Z
-SUMMARY:🕌 Zawaal — Burhanpur
-DESCRIPTION:Zawaal time for Burhanpur (approximate). https://murtaza0053.gi
- thub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-burhanpur-20261130-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261130T121300Z
-DTEND:20261130T121400Z
-SUMMARY:🕌 Maghrib — Burhanpur
-DESCRIPTION:Maghrib time for Burhanpur (approximate). https://murtaza0053.g
- ithub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-burhanpur-20261130-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261130T184400Z
-DTEND:20261130T184500Z
-SUMMARY:🕌 Nisful Layl — Burhanpur
-DESCRIPTION:Nisful Layl time for Burhanpur (approximate). https://murtaza00
- 53.github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:sal-burhanpur-20261201-sih@murtaza0053.github.io
 DTSTAMP:20260101T000000Z
 DTSTART:20261201T000000Z
@@ -14637,6 +14237,406 @@ UID:sal-burhanpur-20270527-nis@murtaza0053.github.io
 DTSTAMP:20260101T000000Z
 DTSTART:20270527T185300Z
 DTEND:20270527T185400Z
+SUMMARY:🕌 Nisful Layl — Burhanpur
+DESCRIPTION:Nisful Layl time for Burhanpur (approximate). https://murtaza00
+ 53.github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-burhanpur-20270528-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270527T225700Z
+DTEND:20270527T225800Z
+SUMMARY:🕌 Sihori — Burhanpur
+DESCRIPTION:Sihori time for Burhanpur (approximate). https://murtaza0053.gi
+ thub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-burhanpur-20270528-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270527T233500Z
+DTEND:20270527T233600Z
+SUMMARY:🕌 Fajr — Burhanpur
+DESCRIPTION:Fajr time for Burhanpur (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-burhanpur-20270528-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270528T065300Z
+DTEND:20270528T065400Z
+SUMMARY:🕌 Zawaal — Burhanpur
+DESCRIPTION:Zawaal time for Burhanpur (approximate). https://murtaza0053.gi
+ thub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-burhanpur-20270528-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270528T133200Z
+DTEND:20270528T133300Z
+SUMMARY:🕌 Maghrib — Burhanpur
+DESCRIPTION:Maghrib time for Burhanpur (approximate). https://murtaza0053.g
+ ithub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-burhanpur-20270528-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270528T185300Z
+DTEND:20270528T185400Z
+SUMMARY:🕌 Nisful Layl — Burhanpur
+DESCRIPTION:Nisful Layl time for Burhanpur (approximate). https://murtaza00
+ 53.github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-burhanpur-20270529-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270528T225600Z
+DTEND:20270528T225700Z
+SUMMARY:🕌 Sihori — Burhanpur
+DESCRIPTION:Sihori time for Burhanpur (approximate). https://murtaza0053.gi
+ thub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-burhanpur-20270529-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270528T233500Z
+DTEND:20270528T233600Z
+SUMMARY:🕌 Fajr — Burhanpur
+DESCRIPTION:Fajr time for Burhanpur (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-burhanpur-20270529-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270529T065300Z
+DTEND:20270529T065400Z
+SUMMARY:🕌 Zawaal — Burhanpur
+DESCRIPTION:Zawaal time for Burhanpur (approximate). https://murtaza0053.gi
+ thub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-burhanpur-20270529-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270529T133300Z
+DTEND:20270529T133400Z
+SUMMARY:🕌 Maghrib — Burhanpur
+DESCRIPTION:Maghrib time for Burhanpur (approximate). https://murtaza0053.g
+ ithub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-burhanpur-20270529-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270529T185300Z
+DTEND:20270529T185400Z
+SUMMARY:🕌 Nisful Layl — Burhanpur
+DESCRIPTION:Nisful Layl time for Burhanpur (approximate). https://murtaza00
+ 53.github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-burhanpur-20270530-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270529T225600Z
+DTEND:20270529T225700Z
+SUMMARY:🕌 Sihori — Burhanpur
+DESCRIPTION:Sihori time for Burhanpur (approximate). https://murtaza0053.gi
+ thub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-burhanpur-20270530-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270529T233400Z
+DTEND:20270529T233500Z
+SUMMARY:🕌 Fajr — Burhanpur
+DESCRIPTION:Fajr time for Burhanpur (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-burhanpur-20270530-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270530T065300Z
+DTEND:20270530T065400Z
+SUMMARY:🕌 Zawaal — Burhanpur
+DESCRIPTION:Zawaal time for Burhanpur (approximate). https://murtaza0053.gi
+ thub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-burhanpur-20270530-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270530T133300Z
+DTEND:20270530T133400Z
+SUMMARY:🕌 Maghrib — Burhanpur
+DESCRIPTION:Maghrib time for Burhanpur (approximate). https://murtaza0053.g
+ ithub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-burhanpur-20270530-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270530T185300Z
+DTEND:20270530T185400Z
+SUMMARY:🕌 Nisful Layl — Burhanpur
+DESCRIPTION:Nisful Layl time for Burhanpur (approximate). https://murtaza00
+ 53.github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-burhanpur-20270531-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270530T225600Z
+DTEND:20270530T225700Z
+SUMMARY:🕌 Sihori — Burhanpur
+DESCRIPTION:Sihori time for Burhanpur (approximate). https://murtaza0053.gi
+ thub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-burhanpur-20270531-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270530T233400Z
+DTEND:20270530T233500Z
+SUMMARY:🕌 Fajr — Burhanpur
+DESCRIPTION:Fajr time for Burhanpur (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-burhanpur-20270531-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270531T065300Z
+DTEND:20270531T065400Z
+SUMMARY:🕌 Zawaal — Burhanpur
+DESCRIPTION:Zawaal time for Burhanpur (approximate). https://murtaza0053.gi
+ thub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-burhanpur-20270531-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270531T133300Z
+DTEND:20270531T133400Z
+SUMMARY:🕌 Maghrib — Burhanpur
+DESCRIPTION:Maghrib time for Burhanpur (approximate). https://murtaza0053.g
+ ithub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-burhanpur-20270531-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270531T185300Z
+DTEND:20270531T185400Z
+SUMMARY:🕌 Nisful Layl — Burhanpur
+DESCRIPTION:Nisful Layl time for Burhanpur (approximate). https://murtaza00
+ 53.github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-burhanpur-20270601-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270531T225600Z
+DTEND:20270531T225700Z
+SUMMARY:🕌 Sihori — Burhanpur
+DESCRIPTION:Sihori time for Burhanpur (approximate). https://murtaza0053.gi
+ thub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-burhanpur-20270601-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270531T233400Z
+DTEND:20270531T233500Z
+SUMMARY:🕌 Fajr — Burhanpur
+DESCRIPTION:Fajr time for Burhanpur (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-burhanpur-20270601-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270601T065300Z
+DTEND:20270601T065400Z
+SUMMARY:🕌 Zawaal — Burhanpur
+DESCRIPTION:Zawaal time for Burhanpur (approximate). https://murtaza0053.gi
+ thub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-burhanpur-20270601-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270601T133400Z
+DTEND:20270601T133500Z
+SUMMARY:🕌 Maghrib — Burhanpur
+DESCRIPTION:Maghrib time for Burhanpur (approximate). https://murtaza0053.g
+ ithub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-burhanpur-20270601-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270601T185300Z
+DTEND:20270601T185400Z
 SUMMARY:🕌 Nisful Layl — Burhanpur
 DESCRIPTION:Nisful Layl time for Burhanpur (approximate). https://murtaza00
  53.github.io/hijri-calendar/#sl

@@ -9,406 +9,6 @@ X-WR-CALDESC:Sihori, Fajr, Zawaal, Maghrib and Nisful Layl alerts for Kolka
 REFRESH-INTERVAL;VALUE=DURATION:P7D
 X-PUBLISHED-TTL:P7D
 BEGIN:VEVENT
-UID:sal-kolkata-20261126-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261125T231000Z
-DTEND:20261125T231100Z
-SUMMARY:🕌 Sihori — Kolkata
-DESCRIPTION:Sihori time for Kolkata (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-kolkata-20261126-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261125T234900Z
-DTEND:20261125T235000Z
-SUMMARY:🕌 Fajr — Kolkata
-DESCRIPTION:Fajr time for Kolkata (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-kolkata-20261126-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261126T055400Z
-DTEND:20261126T055500Z
-SUMMARY:🕌 Zawaal — Kolkata
-DESCRIPTION:Zawaal time for Kolkata (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-kolkata-20261126-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261126T112200Z
-DTEND:20261126T112300Z
-SUMMARY:🕌 Maghrib — Kolkata
-DESCRIPTION:Maghrib time for Kolkata (approximate). https://murtaza0053.git
- hub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-kolkata-20261126-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261126T175400Z
-DTEND:20261126T175500Z
-SUMMARY:🕌 Nisful Layl — Kolkata
-DESCRIPTION:Nisful Layl time for Kolkata (approximate). https://murtaza0053
- .github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-kolkata-20261127-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261126T231100Z
-DTEND:20261126T231200Z
-SUMMARY:🕌 Sihori — Kolkata
-DESCRIPTION:Sihori time for Kolkata (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-kolkata-20261127-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261126T235000Z
-DTEND:20261126T235100Z
-SUMMARY:🕌 Fajr — Kolkata
-DESCRIPTION:Fajr time for Kolkata (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-kolkata-20261127-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261127T055500Z
-DTEND:20261127T055600Z
-SUMMARY:🕌 Zawaal — Kolkata
-DESCRIPTION:Zawaal time for Kolkata (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-kolkata-20261127-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261127T112200Z
-DTEND:20261127T112300Z
-SUMMARY:🕌 Maghrib — Kolkata
-DESCRIPTION:Maghrib time for Kolkata (approximate). https://murtaza0053.git
- hub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-kolkata-20261127-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261127T175500Z
-DTEND:20261127T175600Z
-SUMMARY:🕌 Nisful Layl — Kolkata
-DESCRIPTION:Nisful Layl time for Kolkata (approximate). https://murtaza0053
- .github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-kolkata-20261128-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261127T231200Z
-DTEND:20261127T231300Z
-SUMMARY:🕌 Sihori — Kolkata
-DESCRIPTION:Sihori time for Kolkata (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-kolkata-20261128-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261127T235100Z
-DTEND:20261127T235200Z
-SUMMARY:🕌 Fajr — Kolkata
-DESCRIPTION:Fajr time for Kolkata (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-kolkata-20261128-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261128T055500Z
-DTEND:20261128T055600Z
-SUMMARY:🕌 Zawaal — Kolkata
-DESCRIPTION:Zawaal time for Kolkata (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-kolkata-20261128-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261128T112200Z
-DTEND:20261128T112300Z
-SUMMARY:🕌 Maghrib — Kolkata
-DESCRIPTION:Maghrib time for Kolkata (approximate). https://murtaza0053.git
- hub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-kolkata-20261128-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261128T175500Z
-DTEND:20261128T175600Z
-SUMMARY:🕌 Nisful Layl — Kolkata
-DESCRIPTION:Nisful Layl time for Kolkata (approximate). https://murtaza0053
- .github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-kolkata-20261129-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261128T231200Z
-DTEND:20261128T231300Z
-SUMMARY:🕌 Sihori — Kolkata
-DESCRIPTION:Sihori time for Kolkata (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-kolkata-20261129-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261128T235100Z
-DTEND:20261128T235200Z
-SUMMARY:🕌 Fajr — Kolkata
-DESCRIPTION:Fajr time for Kolkata (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-kolkata-20261129-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261129T055500Z
-DTEND:20261129T055600Z
-SUMMARY:🕌 Zawaal — Kolkata
-DESCRIPTION:Zawaal time for Kolkata (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-kolkata-20261129-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261129T112200Z
-DTEND:20261129T112300Z
-SUMMARY:🕌 Maghrib — Kolkata
-DESCRIPTION:Maghrib time for Kolkata (approximate). https://murtaza0053.git
- hub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-kolkata-20261129-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261129T175500Z
-DTEND:20261129T175600Z
-SUMMARY:🕌 Nisful Layl — Kolkata
-DESCRIPTION:Nisful Layl time for Kolkata (approximate). https://murtaza0053
- .github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-kolkata-20261130-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261129T231300Z
-DTEND:20261129T231400Z
-SUMMARY:🕌 Sihori — Kolkata
-DESCRIPTION:Sihori time for Kolkata (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-kolkata-20261130-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261129T235200Z
-DTEND:20261129T235300Z
-SUMMARY:🕌 Fajr — Kolkata
-DESCRIPTION:Fajr time for Kolkata (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-kolkata-20261130-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261130T055600Z
-DTEND:20261130T055700Z
-SUMMARY:🕌 Zawaal — Kolkata
-DESCRIPTION:Zawaal time for Kolkata (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-kolkata-20261130-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261130T112200Z
-DTEND:20261130T112300Z
-SUMMARY:🕌 Maghrib — Kolkata
-DESCRIPTION:Maghrib time for Kolkata (approximate). https://murtaza0053.git
- hub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-kolkata-20261130-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261130T175600Z
-DTEND:20261130T175700Z
-SUMMARY:🕌 Nisful Layl — Kolkata
-DESCRIPTION:Nisful Layl time for Kolkata (approximate). https://murtaza0053
- .github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:sal-kolkata-20261201-sih@murtaza0053.github.io
 DTSTAMP:20260101T000000Z
 DTSTART:20261130T231400Z
@@ -14637,6 +14237,406 @@ UID:sal-kolkata-20270527-nis@murtaza0053.github.io
 DTSTAMP:20260101T000000Z
 DTSTART:20270527T180400Z
 DTEND:20270527T180500Z
+SUMMARY:🕌 Nisful Layl — Kolkata
+DESCRIPTION:Nisful Layl time for Kolkata (approximate). https://murtaza0053
+ .github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-kolkata-20270528-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270527T220600Z
+DTEND:20270527T220700Z
+SUMMARY:🕌 Sihori — Kolkata
+DESCRIPTION:Sihori time for Kolkata (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-kolkata-20270528-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270527T224300Z
+DTEND:20270527T224400Z
+SUMMARY:🕌 Fajr — Kolkata
+DESCRIPTION:Fajr time for Kolkata (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-kolkata-20270528-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270528T060400Z
+DTEND:20270528T060500Z
+SUMMARY:🕌 Zawaal — Kolkata
+DESCRIPTION:Zawaal time for Kolkata (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-kolkata-20270528-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270528T124600Z
+DTEND:20270528T124700Z
+SUMMARY:🕌 Maghrib — Kolkata
+DESCRIPTION:Maghrib time for Kolkata (approximate). https://murtaza0053.git
+ hub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-kolkata-20270528-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270528T180400Z
+DTEND:20270528T180500Z
+SUMMARY:🕌 Nisful Layl — Kolkata
+DESCRIPTION:Nisful Layl time for Kolkata (approximate). https://murtaza0053
+ .github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-kolkata-20270529-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270528T220500Z
+DTEND:20270528T220600Z
+SUMMARY:🕌 Sihori — Kolkata
+DESCRIPTION:Sihori time for Kolkata (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-kolkata-20270529-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270528T224300Z
+DTEND:20270528T224400Z
+SUMMARY:🕌 Fajr — Kolkata
+DESCRIPTION:Fajr time for Kolkata (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-kolkata-20270529-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270529T060400Z
+DTEND:20270529T060500Z
+SUMMARY:🕌 Zawaal — Kolkata
+DESCRIPTION:Zawaal time for Kolkata (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-kolkata-20270529-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270529T124700Z
+DTEND:20270529T124800Z
+SUMMARY:🕌 Maghrib — Kolkata
+DESCRIPTION:Maghrib time for Kolkata (approximate). https://murtaza0053.git
+ hub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-kolkata-20270529-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270529T180400Z
+DTEND:20270529T180500Z
+SUMMARY:🕌 Nisful Layl — Kolkata
+DESCRIPTION:Nisful Layl time for Kolkata (approximate). https://murtaza0053
+ .github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-kolkata-20270530-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270529T220500Z
+DTEND:20270529T220600Z
+SUMMARY:🕌 Sihori — Kolkata
+DESCRIPTION:Sihori time for Kolkata (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-kolkata-20270530-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270529T224300Z
+DTEND:20270529T224400Z
+SUMMARY:🕌 Fajr — Kolkata
+DESCRIPTION:Fajr time for Kolkata (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-kolkata-20270530-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270530T060500Z
+DTEND:20270530T060600Z
+SUMMARY:🕌 Zawaal — Kolkata
+DESCRIPTION:Zawaal time for Kolkata (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-kolkata-20270530-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270530T124700Z
+DTEND:20270530T124800Z
+SUMMARY:🕌 Maghrib — Kolkata
+DESCRIPTION:Maghrib time for Kolkata (approximate). https://murtaza0053.git
+ hub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-kolkata-20270530-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270530T180500Z
+DTEND:20270530T180600Z
+SUMMARY:🕌 Nisful Layl — Kolkata
+DESCRIPTION:Nisful Layl time for Kolkata (approximate). https://murtaza0053
+ .github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-kolkata-20270531-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270530T220500Z
+DTEND:20270530T220600Z
+SUMMARY:🕌 Sihori — Kolkata
+DESCRIPTION:Sihori time for Kolkata (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-kolkata-20270531-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270530T224300Z
+DTEND:20270530T224400Z
+SUMMARY:🕌 Fajr — Kolkata
+DESCRIPTION:Fajr time for Kolkata (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-kolkata-20270531-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270531T060500Z
+DTEND:20270531T060600Z
+SUMMARY:🕌 Zawaal — Kolkata
+DESCRIPTION:Zawaal time for Kolkata (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-kolkata-20270531-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270531T124700Z
+DTEND:20270531T124800Z
+SUMMARY:🕌 Maghrib — Kolkata
+DESCRIPTION:Maghrib time for Kolkata (approximate). https://murtaza0053.git
+ hub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-kolkata-20270531-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270531T180500Z
+DTEND:20270531T180600Z
+SUMMARY:🕌 Nisful Layl — Kolkata
+DESCRIPTION:Nisful Layl time for Kolkata (approximate). https://murtaza0053
+ .github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-kolkata-20270601-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270531T220500Z
+DTEND:20270531T220600Z
+SUMMARY:🕌 Sihori — Kolkata
+DESCRIPTION:Sihori time for Kolkata (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-kolkata-20270601-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270531T224300Z
+DTEND:20270531T224400Z
+SUMMARY:🕌 Fajr — Kolkata
+DESCRIPTION:Fajr time for Kolkata (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-kolkata-20270601-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270601T060500Z
+DTEND:20270601T060600Z
+SUMMARY:🕌 Zawaal — Kolkata
+DESCRIPTION:Zawaal time for Kolkata (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-kolkata-20270601-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270601T124800Z
+DTEND:20270601T124900Z
+SUMMARY:🕌 Maghrib — Kolkata
+DESCRIPTION:Maghrib time for Kolkata (approximate). https://murtaza0053.git
+ hub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-kolkata-20270601-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270601T180500Z
+DTEND:20270601T180600Z
 SUMMARY:🕌 Nisful Layl — Kolkata
 DESCRIPTION:Nisful Layl time for Kolkata (approximate). https://murtaza0053
  .github.io/hijri-calendar/#sl

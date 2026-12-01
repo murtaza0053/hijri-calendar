@@ -9,406 +9,6 @@ X-WR-CALDESC:Sihori, Fajr, Zawaal, Maghrib and Nisful Layl alerts for Chenn
 REFRESH-INTERVAL;VALUE=DURATION:P7D
 X-PUBLISHED-TTL:P7D
 BEGIN:VEVENT
-UID:sal-chennai-20261126-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261125T232700Z
-DTEND:20261125T232800Z
-SUMMARY:🕌 Sihori — Chennai
-DESCRIPTION:Sihori time for Chennai (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-chennai-20261126-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261126T000800Z
-DTEND:20261126T000900Z
-SUMMARY:🕌 Fajr — Chennai
-DESCRIPTION:Fajr time for Chennai (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-chennai-20261126-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261126T062700Z
-DTEND:20261126T062800Z
-SUMMARY:🕌 Zawaal — Chennai
-DESCRIPTION:Zawaal time for Chennai (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-chennai-20261126-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261126T121000Z
-DTEND:20261126T121100Z
-SUMMARY:🕌 Maghrib — Chennai
-DESCRIPTION:Maghrib time for Chennai (approximate). https://murtaza0053.git
- hub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-chennai-20261126-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261126T182700Z
-DTEND:20261126T182800Z
-SUMMARY:🕌 Nisful Layl — Chennai
-DESCRIPTION:Nisful Layl time for Chennai (approximate). https://murtaza0053
- .github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-chennai-20261127-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261126T232700Z
-DTEND:20261126T232800Z
-SUMMARY:🕌 Sihori — Chennai
-DESCRIPTION:Sihori time for Chennai (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-chennai-20261127-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261127T000800Z
-DTEND:20261127T000900Z
-SUMMARY:🕌 Fajr — Chennai
-DESCRIPTION:Fajr time for Chennai (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-chennai-20261127-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261127T062700Z
-DTEND:20261127T062800Z
-SUMMARY:🕌 Zawaal — Chennai
-DESCRIPTION:Zawaal time for Chennai (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-chennai-20261127-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261127T121000Z
-DTEND:20261127T121100Z
-SUMMARY:🕌 Maghrib — Chennai
-DESCRIPTION:Maghrib time for Chennai (approximate). https://murtaza0053.git
- hub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-chennai-20261127-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261127T182700Z
-DTEND:20261127T182800Z
-SUMMARY:🕌 Nisful Layl — Chennai
-DESCRIPTION:Nisful Layl time for Chennai (approximate). https://murtaza0053
- .github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-chennai-20261128-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261127T232800Z
-DTEND:20261127T232900Z
-SUMMARY:🕌 Sihori — Chennai
-DESCRIPTION:Sihori time for Chennai (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-chennai-20261128-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261128T000900Z
-DTEND:20261128T001000Z
-SUMMARY:🕌 Fajr — Chennai
-DESCRIPTION:Fajr time for Chennai (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-chennai-20261128-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261128T062700Z
-DTEND:20261128T062800Z
-SUMMARY:🕌 Zawaal — Chennai
-DESCRIPTION:Zawaal time for Chennai (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-chennai-20261128-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261128T121000Z
-DTEND:20261128T121100Z
-SUMMARY:🕌 Maghrib — Chennai
-DESCRIPTION:Maghrib time for Chennai (approximate). https://murtaza0053.git
- hub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-chennai-20261128-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261128T182700Z
-DTEND:20261128T182800Z
-SUMMARY:🕌 Nisful Layl — Chennai
-DESCRIPTION:Nisful Layl time for Chennai (approximate). https://murtaza0053
- .github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-chennai-20261129-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261128T232800Z
-DTEND:20261128T232900Z
-SUMMARY:🕌 Sihori — Chennai
-DESCRIPTION:Sihori time for Chennai (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-chennai-20261129-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261129T000900Z
-DTEND:20261129T001000Z
-SUMMARY:🕌 Fajr — Chennai
-DESCRIPTION:Fajr time for Chennai (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-chennai-20261129-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261129T062800Z
-DTEND:20261129T062900Z
-SUMMARY:🕌 Zawaal — Chennai
-DESCRIPTION:Zawaal time for Chennai (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-chennai-20261129-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261129T121100Z
-DTEND:20261129T121200Z
-SUMMARY:🕌 Maghrib — Chennai
-DESCRIPTION:Maghrib time for Chennai (approximate). https://murtaza0053.git
- hub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-chennai-20261129-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261129T182800Z
-DTEND:20261129T182900Z
-SUMMARY:🕌 Nisful Layl — Chennai
-DESCRIPTION:Nisful Layl time for Chennai (approximate). https://murtaza0053
- .github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-chennai-20261130-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261129T232900Z
-DTEND:20261129T233000Z
-SUMMARY:🕌 Sihori — Chennai
-DESCRIPTION:Sihori time for Chennai (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-chennai-20261130-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261130T001000Z
-DTEND:20261130T001100Z
-SUMMARY:🕌 Fajr — Chennai
-DESCRIPTION:Fajr time for Chennai (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-chennai-20261130-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261130T062800Z
-DTEND:20261130T062900Z
-SUMMARY:🕌 Zawaal — Chennai
-DESCRIPTION:Zawaal time for Chennai (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-chennai-20261130-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261130T121100Z
-DTEND:20261130T121200Z
-SUMMARY:🕌 Maghrib — Chennai
-DESCRIPTION:Maghrib time for Chennai (approximate). https://murtaza0053.git
- hub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-chennai-20261130-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261130T182800Z
-DTEND:20261130T182900Z
-SUMMARY:🕌 Nisful Layl — Chennai
-DESCRIPTION:Nisful Layl time for Chennai (approximate). https://murtaza0053
- .github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:sal-chennai-20261201-sih@murtaza0053.github.io
 DTSTAMP:20260101T000000Z
 DTSTART:20261130T232900Z
@@ -14637,6 +14237,406 @@ UID:sal-chennai-20270527-nis@murtaza0053.github.io
 DTSTAMP:20260101T000000Z
 DTSTART:20270527T183700Z
 DTEND:20270527T183800Z
+SUMMARY:🕌 Nisful Layl — Chennai
+DESCRIPTION:Nisful Layl time for Chennai (approximate). https://murtaza0053
+ .github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-chennai-20270528-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270527T225500Z
+DTEND:20270527T225600Z
+SUMMARY:🕌 Sihori — Chennai
+DESCRIPTION:Sihori time for Chennai (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-chennai-20270528-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270527T233500Z
+DTEND:20270527T233600Z
+SUMMARY:🕌 Fajr — Chennai
+DESCRIPTION:Fajr time for Chennai (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-chennai-20270528-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270528T063700Z
+DTEND:20270528T063800Z
+SUMMARY:🕌 Zawaal — Chennai
+DESCRIPTION:Zawaal time for Chennai (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-chennai-20270528-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270528T130200Z
+DTEND:20270528T130300Z
+SUMMARY:🕌 Maghrib — Chennai
+DESCRIPTION:Maghrib time for Chennai (approximate). https://murtaza0053.git
+ hub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-chennai-20270528-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270528T183700Z
+DTEND:20270528T183800Z
+SUMMARY:🕌 Nisful Layl — Chennai
+DESCRIPTION:Nisful Layl time for Chennai (approximate). https://murtaza0053
+ .github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-chennai-20270529-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270528T225500Z
+DTEND:20270528T225600Z
+SUMMARY:🕌 Sihori — Chennai
+DESCRIPTION:Sihori time for Chennai (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-chennai-20270529-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270528T233500Z
+DTEND:20270528T233600Z
+SUMMARY:🕌 Fajr — Chennai
+DESCRIPTION:Fajr time for Chennai (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-chennai-20270529-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270529T063700Z
+DTEND:20270529T063800Z
+SUMMARY:🕌 Zawaal — Chennai
+DESCRIPTION:Zawaal time for Chennai (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-chennai-20270529-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270529T130200Z
+DTEND:20270529T130300Z
+SUMMARY:🕌 Maghrib — Chennai
+DESCRIPTION:Maghrib time for Chennai (approximate). https://murtaza0053.git
+ hub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-chennai-20270529-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270529T183700Z
+DTEND:20270529T183800Z
+SUMMARY:🕌 Nisful Layl — Chennai
+DESCRIPTION:Nisful Layl time for Chennai (approximate). https://murtaza0053
+ .github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-chennai-20270530-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270529T225500Z
+DTEND:20270529T225600Z
+SUMMARY:🕌 Sihori — Chennai
+DESCRIPTION:Sihori time for Chennai (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-chennai-20270530-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270529T233500Z
+DTEND:20270529T233600Z
+SUMMARY:🕌 Fajr — Chennai
+DESCRIPTION:Fajr time for Chennai (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-chennai-20270530-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270530T063700Z
+DTEND:20270530T063800Z
+SUMMARY:🕌 Zawaal — Chennai
+DESCRIPTION:Zawaal time for Chennai (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-chennai-20270530-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270530T130200Z
+DTEND:20270530T130300Z
+SUMMARY:🕌 Maghrib — Chennai
+DESCRIPTION:Maghrib time for Chennai (approximate). https://murtaza0053.git
+ hub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-chennai-20270530-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270530T183700Z
+DTEND:20270530T183800Z
+SUMMARY:🕌 Nisful Layl — Chennai
+DESCRIPTION:Nisful Layl time for Chennai (approximate). https://murtaza0053
+ .github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-chennai-20270531-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270530T225500Z
+DTEND:20270530T225600Z
+SUMMARY:🕌 Sihori — Chennai
+DESCRIPTION:Sihori time for Chennai (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-chennai-20270531-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270530T233500Z
+DTEND:20270530T233600Z
+SUMMARY:🕌 Fajr — Chennai
+DESCRIPTION:Fajr time for Chennai (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-chennai-20270531-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270531T063700Z
+DTEND:20270531T063800Z
+SUMMARY:🕌 Zawaal — Chennai
+DESCRIPTION:Zawaal time for Chennai (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-chennai-20270531-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270531T130200Z
+DTEND:20270531T130300Z
+SUMMARY:🕌 Maghrib — Chennai
+DESCRIPTION:Maghrib time for Chennai (approximate). https://murtaza0053.git
+ hub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-chennai-20270531-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270531T183700Z
+DTEND:20270531T183800Z
+SUMMARY:🕌 Nisful Layl — Chennai
+DESCRIPTION:Nisful Layl time for Chennai (approximate). https://murtaza0053
+ .github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-chennai-20270601-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270531T225500Z
+DTEND:20270531T225600Z
+SUMMARY:🕌 Sihori — Chennai
+DESCRIPTION:Sihori time for Chennai (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-chennai-20270601-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270531T233500Z
+DTEND:20270531T233600Z
+SUMMARY:🕌 Fajr — Chennai
+DESCRIPTION:Fajr time for Chennai (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-chennai-20270601-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270601T063700Z
+DTEND:20270601T063800Z
+SUMMARY:🕌 Zawaal — Chennai
+DESCRIPTION:Zawaal time for Chennai (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-chennai-20270601-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270601T130300Z
+DTEND:20270601T130400Z
+SUMMARY:🕌 Maghrib — Chennai
+DESCRIPTION:Maghrib time for Chennai (approximate). https://murtaza0053.git
+ hub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-chennai-20270601-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270601T183700Z
+DTEND:20270601T183800Z
 SUMMARY:🕌 Nisful Layl — Chennai
 DESCRIPTION:Nisful Layl time for Chennai (approximate). https://murtaza0053
  .github.io/hijri-calendar/#sl

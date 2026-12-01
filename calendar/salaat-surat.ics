@@ -9,406 +9,6 @@ X-WR-CALDESC:Sihori, Fajr, Zawaal, Maghrib and Nisful Layl alerts for Surat
 REFRESH-INTERVAL;VALUE=DURATION:P7D
 X-PUBLISHED-TTL:P7D
 BEGIN:VEVENT
-UID:sal-surat-20261126-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261126T001000Z
-DTEND:20261126T001100Z
-SUMMARY:🕌 Sihori — Surat
-DESCRIPTION:Sihori time for Surat (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-surat-20261126-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261126T005000Z
-DTEND:20261126T005100Z
-SUMMARY:🕌 Fajr — Surat
-DESCRIPTION:Fajr time for Surat (approximate). https://murtaza0053.github.i
- o/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-surat-20261126-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261126T065700Z
-DTEND:20261126T065800Z
-SUMMARY:🕌 Zawaal — Surat
-DESCRIPTION:Zawaal time for Surat (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-surat-20261126-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261126T122600Z
-DTEND:20261126T122700Z
-SUMMARY:🕌 Maghrib — Surat
-DESCRIPTION:Maghrib time for Surat (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-surat-20261126-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261126T185700Z
-DTEND:20261126T185800Z
-SUMMARY:🕌 Nisful Layl — Surat
-DESCRIPTION:Nisful Layl time for Surat (approximate). https://murtaza0053.g
- ithub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-surat-20261127-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261127T001100Z
-DTEND:20261127T001200Z
-SUMMARY:🕌 Sihori — Surat
-DESCRIPTION:Sihori time for Surat (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-surat-20261127-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261127T005000Z
-DTEND:20261127T005100Z
-SUMMARY:🕌 Fajr — Surat
-DESCRIPTION:Fajr time for Surat (approximate). https://murtaza0053.github.i
- o/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-surat-20261127-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261127T065700Z
-DTEND:20261127T065800Z
-SUMMARY:🕌 Zawaal — Surat
-DESCRIPTION:Zawaal time for Surat (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-surat-20261127-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261127T122600Z
-DTEND:20261127T122700Z
-SUMMARY:🕌 Maghrib — Surat
-DESCRIPTION:Maghrib time for Surat (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-surat-20261127-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261127T185700Z
-DTEND:20261127T185800Z
-SUMMARY:🕌 Nisful Layl — Surat
-DESCRIPTION:Nisful Layl time for Surat (approximate). https://murtaza0053.g
- ithub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-surat-20261128-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261128T001100Z
-DTEND:20261128T001200Z
-SUMMARY:🕌 Sihori — Surat
-DESCRIPTION:Sihori time for Surat (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-surat-20261128-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261128T005100Z
-DTEND:20261128T005200Z
-SUMMARY:🕌 Fajr — Surat
-DESCRIPTION:Fajr time for Surat (approximate). https://murtaza0053.github.i
- o/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-surat-20261128-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261128T065700Z
-DTEND:20261128T065800Z
-SUMMARY:🕌 Zawaal — Surat
-DESCRIPTION:Zawaal time for Surat (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-surat-20261128-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261128T122600Z
-DTEND:20261128T122700Z
-SUMMARY:🕌 Maghrib — Surat
-DESCRIPTION:Maghrib time for Surat (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-surat-20261128-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261128T185700Z
-DTEND:20261128T185800Z
-SUMMARY:🕌 Nisful Layl — Surat
-DESCRIPTION:Nisful Layl time for Surat (approximate). https://murtaza0053.g
- ithub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-surat-20261129-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261129T001200Z
-DTEND:20261129T001300Z
-SUMMARY:🕌 Sihori — Surat
-DESCRIPTION:Sihori time for Surat (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-surat-20261129-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261129T005100Z
-DTEND:20261129T005200Z
-SUMMARY:🕌 Fajr — Surat
-DESCRIPTION:Fajr time for Surat (approximate). https://murtaza0053.github.i
- o/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-surat-20261129-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261129T065800Z
-DTEND:20261129T065900Z
-SUMMARY:🕌 Zawaal — Surat
-DESCRIPTION:Zawaal time for Surat (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-surat-20261129-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261129T122600Z
-DTEND:20261129T122700Z
-SUMMARY:🕌 Maghrib — Surat
-DESCRIPTION:Maghrib time for Surat (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-surat-20261129-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261129T185800Z
-DTEND:20261129T185900Z
-SUMMARY:🕌 Nisful Layl — Surat
-DESCRIPTION:Nisful Layl time for Surat (approximate). https://murtaza0053.g
- ithub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-surat-20261130-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261130T001200Z
-DTEND:20261130T001300Z
-SUMMARY:🕌 Sihori — Surat
-DESCRIPTION:Sihori time for Surat (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-surat-20261130-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261130T005200Z
-DTEND:20261130T005300Z
-SUMMARY:🕌 Fajr — Surat
-DESCRIPTION:Fajr time for Surat (approximate). https://murtaza0053.github.i
- o/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-surat-20261130-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261130T065800Z
-DTEND:20261130T065900Z
-SUMMARY:🕌 Zawaal — Surat
-DESCRIPTION:Zawaal time for Surat (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-surat-20261130-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261130T122600Z
-DTEND:20261130T122700Z
-SUMMARY:🕌 Maghrib — Surat
-DESCRIPTION:Maghrib time for Surat (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-surat-20261130-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261130T185800Z
-DTEND:20261130T185900Z
-SUMMARY:🕌 Nisful Layl — Surat
-DESCRIPTION:Nisful Layl time for Surat (approximate). https://murtaza0053.g
- ithub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:sal-surat-20261201-sih@murtaza0053.github.io
 DTSTAMP:20260101T000000Z
 DTSTART:20261201T001300Z
@@ -14637,6 +14237,406 @@ UID:sal-surat-20270527-nis@murtaza0053.github.io
 DTSTAMP:20260101T000000Z
 DTSTART:20270527T190600Z
 DTEND:20270527T190700Z
+SUMMARY:🕌 Nisful Layl — Surat
+DESCRIPTION:Nisful Layl time for Surat (approximate). https://murtaza0053.g
+ ithub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-surat-20270528-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270527T231000Z
+DTEND:20270527T231100Z
+SUMMARY:🕌 Sihori — Surat
+DESCRIPTION:Sihori time for Surat (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-surat-20270528-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270527T234900Z
+DTEND:20270527T235000Z
+SUMMARY:🕌 Fajr — Surat
+DESCRIPTION:Fajr time for Surat (approximate). https://murtaza0053.github.i
+ o/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-surat-20270528-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270528T070600Z
+DTEND:20270528T070700Z
+SUMMARY:🕌 Zawaal — Surat
+DESCRIPTION:Zawaal time for Surat (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-surat-20270528-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270528T134600Z
+DTEND:20270528T134700Z
+SUMMARY:🕌 Maghrib — Surat
+DESCRIPTION:Maghrib time for Surat (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-surat-20270528-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270528T190600Z
+DTEND:20270528T190700Z
+SUMMARY:🕌 Nisful Layl — Surat
+DESCRIPTION:Nisful Layl time for Surat (approximate). https://murtaza0053.g
+ ithub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-surat-20270529-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270528T231000Z
+DTEND:20270528T231100Z
+SUMMARY:🕌 Sihori — Surat
+DESCRIPTION:Sihori time for Surat (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-surat-20270529-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270528T234800Z
+DTEND:20270528T234900Z
+SUMMARY:🕌 Fajr — Surat
+DESCRIPTION:Fajr time for Surat (approximate). https://murtaza0053.github.i
+ o/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-surat-20270529-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270529T070700Z
+DTEND:20270529T070800Z
+SUMMARY:🕌 Zawaal — Surat
+DESCRIPTION:Zawaal time for Surat (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-surat-20270529-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270529T134600Z
+DTEND:20270529T134700Z
+SUMMARY:🕌 Maghrib — Surat
+DESCRIPTION:Maghrib time for Surat (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-surat-20270529-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270529T190700Z
+DTEND:20270529T190800Z
+SUMMARY:🕌 Nisful Layl — Surat
+DESCRIPTION:Nisful Layl time for Surat (approximate). https://murtaza0053.g
+ ithub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-surat-20270530-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270529T231000Z
+DTEND:20270529T231100Z
+SUMMARY:🕌 Sihori — Surat
+DESCRIPTION:Sihori time for Surat (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-surat-20270530-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270529T234800Z
+DTEND:20270529T234900Z
+SUMMARY:🕌 Fajr — Surat
+DESCRIPTION:Fajr time for Surat (approximate). https://murtaza0053.github.i
+ o/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-surat-20270530-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270530T070700Z
+DTEND:20270530T070800Z
+SUMMARY:🕌 Zawaal — Surat
+DESCRIPTION:Zawaal time for Surat (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-surat-20270530-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270530T134600Z
+DTEND:20270530T134700Z
+SUMMARY:🕌 Maghrib — Surat
+DESCRIPTION:Maghrib time for Surat (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-surat-20270530-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270530T190700Z
+DTEND:20270530T190800Z
+SUMMARY:🕌 Nisful Layl — Surat
+DESCRIPTION:Nisful Layl time for Surat (approximate). https://murtaza0053.g
+ ithub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-surat-20270531-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270530T231000Z
+DTEND:20270530T231100Z
+SUMMARY:🕌 Sihori — Surat
+DESCRIPTION:Sihori time for Surat (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-surat-20270531-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270530T234800Z
+DTEND:20270530T234900Z
+SUMMARY:🕌 Fajr — Surat
+DESCRIPTION:Fajr time for Surat (approximate). https://murtaza0053.github.i
+ o/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-surat-20270531-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270531T070700Z
+DTEND:20270531T070800Z
+SUMMARY:🕌 Zawaal — Surat
+DESCRIPTION:Zawaal time for Surat (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-surat-20270531-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270531T134700Z
+DTEND:20270531T134800Z
+SUMMARY:🕌 Maghrib — Surat
+DESCRIPTION:Maghrib time for Surat (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-surat-20270531-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270531T190700Z
+DTEND:20270531T190800Z
+SUMMARY:🕌 Nisful Layl — Surat
+DESCRIPTION:Nisful Layl time for Surat (approximate). https://murtaza0053.g
+ ithub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-surat-20270601-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270531T231000Z
+DTEND:20270531T231100Z
+SUMMARY:🕌 Sihori — Surat
+DESCRIPTION:Sihori time for Surat (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-surat-20270601-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270531T234800Z
+DTEND:20270531T234900Z
+SUMMARY:🕌 Fajr — Surat
+DESCRIPTION:Fajr time for Surat (approximate). https://murtaza0053.github.i
+ o/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-surat-20270601-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270601T070700Z
+DTEND:20270601T070800Z
+SUMMARY:🕌 Zawaal — Surat
+DESCRIPTION:Zawaal time for Surat (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-surat-20270601-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270601T134700Z
+DTEND:20270601T134800Z
+SUMMARY:🕌 Maghrib — Surat
+DESCRIPTION:Maghrib time for Surat (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-surat-20270601-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270601T190700Z
+DTEND:20270601T190800Z
 SUMMARY:🕌 Nisful Layl — Surat
 DESCRIPTION:Nisful Layl time for Surat (approximate). https://murtaza0053.g
  ithub.io/hijri-calendar/#sl
