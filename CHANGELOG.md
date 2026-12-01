@@ -94,6 +94,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-01
 
+**v286**
+
+- The Hadees / Kalaam label under the quote is hidden until it is checked against the book.
+
 **v285**
 
 - Ziyarat: removed the repeated “Duat Mutlaqeen” number row under each mazaar (the list above already shows them).

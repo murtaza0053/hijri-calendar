@@ -1,6 +1,19 @@
 {
- "v": 285,
+ "v": 286,
  "history": [
+  {
+   "v": 286,
+   "date": "2026-12-01",
+   "en": [
+    "The Hadees / Kalaam label under the quote is hidden until it is checked against the book."
+   ],
+   "gu": [
+    "સુવચન નીચેનું હદીસ / કલામ લેબલ પુસ્તક સાથે ચકાસાય ત્યાં સુધી છુપાવ્યું."
+   ],
+   "hi": [
+    "Quote ke neeche ka Hadees / Kalaam label kitab se milaan hone tak chhupa diya."
+   ]
+  },
   {
    "v": 285,
    "date": "2026-12-01",
