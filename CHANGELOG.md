@@ -94,6 +94,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-01
 
+**v288**
+
+- Solar and lunar eclipses are now in the calendar (2027–2035), with whether they are visible from Indore and the timings.
+
 **v287**
 
 - Each quote now says Hadees or Kalaam, following the book (100 Hadees, then 100 Kalaam).
