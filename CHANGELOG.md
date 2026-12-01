@@ -14,6 +14,10 @@ Update notification: when a new Android app version is out, you get an Update av
 
 Launcher icon: logo made a little smaller so it no longer touches the circle. Install over the old app; data stays.
 
+### Mumin Android 2.10 — 2026-12-01
+
+Widget: embossed look (raised header and card, raised round buttons, soft text shadows). Install over the old app; data stays.
+
 ### Mumin Android 2.7 — 2026-11-26
 
 One-tap update: tap Download in the update pop-up and the app downloads and opens the installer itself. Install over the old app; data stays.
@@ -87,6 +91,12 @@ Golden splash screen with the ornament logo; status/navigation bars follow the a
 Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when the app is closed. Install: download mumin.apk, allow install from this source, open.
 
 ## Web app
+
+### 2026-12-01
+
+**v282**
+
+- New Android app 2.10: the home-screen widget now has an embossed (raised) look.
 
 ### 2026-11-29
 

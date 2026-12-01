@@ -1,6 +1,19 @@
 {
- "v": 281,
+ "v": 282,
  "history": [
+  {
+   "v": 282,
+   "date": "2026-12-01",
+   "en": [
+    "New Android app 2.10: the home-screen widget now has an embossed (raised) look."
+   ],
+   "gu": [
+    "નવી Android એપ 2.10: હોમ-સ્ક્રીન વિજેટ હવે ઉપસેલા દેખાવ સાથે."
+   ],
+   "hi": [
+    "Naya Android app 2.10: home-screen widget ab ubhre hue (embossed) look me."
+   ]
+  },
   {
    "v": 281,
    "date": "2026-11-29",
@@ -3329,7 +3342,7 @@
   }
  ],
  "android": {
-  "code": 20,
-  "name": "2.9"
+  "code": 21,
+  "name": "2.10"
  }
 }
