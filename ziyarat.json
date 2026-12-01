@@ -11,11 +11,32 @@
    "city": "Ahmedabad",
    "country": "India",
    "kind": "mazaar",
-   "people": [],
+   "people": [
+    "Syedna Jalal Shamshuddin (RA)",
+    "Syedna Dawood Burhanuddin bin Ajabshah (RA)",
+    "Syedna Dawood Burhanuddin bin QutubShah (RA)",
+    "Syedna Sheikh Adam Safiuddin (RA)",
+    "Syedna Abduttayyeb Zakiuddin I (RA)",
+    "Syedna Qasim Khan Zainuddin (RA)",
+    "Syedna Qutub Khan Qutbuddin Shaheed (RA)",
+    "Syedna Feer Khan Shujauddin (RA)",
+    "Syedna Abdul Husain Husamuddin (RA)"
+   ],
    "address": "Vohra's roza, Qutbi mazar, Asarwa, Amdupura, Saraspur, Ahmedabad, Gujarat 382345",
    "phone": "+91 95377 93253",
    "maps": "https://www.google.com/maps/search/?api=1&query=Mazar%20e%20Qutbi%2C%20Vohra%27s%20roza%2C%20Qutbi%20mazar%2C%20Asarwa%2C%20Amdupura%2C%20Saraspur%2C%20Ahmedabad%2C%20Gujarat%20382345",
-   "src": "https://zaereen.com/ahmedabad-mazaar/mazar-e-qutbi"
+   "src": "https://zaereen.com/ahmedabad-mazaar/mazar-e-qutbi",
+   "peopleNo": [
+    25,
+    26,
+    27,
+    28,
+    29,
+    31,
+    32,
+    33,
+    48
+   ]
   },
   {
    "id": "ahmednagar-mazaar__mazaar-ganj-e-shohada",

@@ -94,6 +94,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-01
 
+**v284**
+
+- The quote now says whether it is a Hadees or a Kalaam. Ziyarat → Ahmedabad lists all the Duat resting in Ahmedabad, like Surat.
+
 **v283**
 
 - Quote (Lisan ud-Dawat): today’s quote had “je” written as “bar” — corrected.
