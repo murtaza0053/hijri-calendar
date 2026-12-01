@@ -94,6 +94,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-01
 
+**v283**
+
+- Quote (Lisan ud-Dawat): today’s quote had “je” written as “bar” — corrected.
+
 **v282**
 
 - New Android app 2.10: the home-screen widget now has an embossed (raised) look.
