@@ -1,6 +1,19 @@
 {
- "v": 288,
+ "v": 289,
  "history": [
+  {
+   "v": 289,
+   "date": "2026-12-01",
+   "en": [
+    "Removed the source link from Ziyarat cards."
+   ],
+   "gu": [
+    "ઝિયારત કાર્ડમાંથી સ્રોત લિંક કાઢી નાખી."
+   ],
+   "hi": [
+    "Ziyarat cards se source link hata diya."
+   ]
+  },
   {
    "v": 288,
    "date": "2026-12-01",

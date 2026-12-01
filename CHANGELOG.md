@@ -94,6 +94,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-01
 
+**v289**
+
+- Removed the source link from Ziyarat cards.
+
 **v288**
 
 - Solar and lunar eclipses are now in the calendar (2027–2035), with whether they are visible from Indore and the timings.
