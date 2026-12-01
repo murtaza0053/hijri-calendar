@@ -1,6 +1,19 @@
 {
- "v": 284,
+ "v": 285,
  "history": [
+  {
+   "v": 285,
+   "date": "2026-12-01",
+   "en": [
+    "Ziyarat: removed the repeated “Duat Mutlaqeen” number row under each mazaar (the list above already shows them)."
+   ],
+   "gu": [
+    "ઝિયારત: દરેક મઝાર નીચેની ફરી આવતી “દુઆત મુત્લકીન” નંબરની હરોળ કાઢી (ઉપરની યાદીમાં તે છે જ)."
+   ],
+   "hi": [
+    "Ziyarat: har mazaar ke neeche baar-baar aane wali “Duat Mutlaqeen” number wali line hata di (upar ki list me wo pehle se hain)."
+   ]
+  },
   {
    "v": 284,
    "date": "2026-12-01",

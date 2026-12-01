@@ -94,6 +94,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-01
 
+**v285**
+
+- Ziyarat: removed the repeated “Duat Mutlaqeen” number row under each mazaar (the list above already shows them).
+
 **v284**
 
 - The quote now says whether it is a Hadees or a Kalaam. Ziyarat → Ahmedabad lists all the Duat resting in Ahmedabad, like Surat.
