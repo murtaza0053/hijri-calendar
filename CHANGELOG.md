@@ -94,6 +94,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-01
 
+**v287**
+
+- Each quote now says Hadees or Kalaam, following the book (100 Hadees, then 100 Kalaam).
+
 **v286**
 
 - The Hadees / Kalaam label under the quote is hidden until it is checked against the book.

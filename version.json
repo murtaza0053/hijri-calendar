@@ -1,6 +1,19 @@
 {
- "v": 286,
+ "v": 287,
  "history": [
+  {
+   "v": 287,
+   "date": "2026-12-01",
+   "en": [
+    "Each quote now says Hadees or Kalaam, following the book (100 Hadees, then 100 Kalaam)."
+   ],
+   "gu": [
+    "દરેક સુવચન હવે પુસ્તક મુજબ હદીસ કે કલામ બતાવે છે (100 હદીસ, પછી 100 કલામ)."
+   ],
+   "hi": [
+    "Har quote ab kitab ke hisaab se Hadees ya Kalaam batata hai (100 Hadees, phir 100 Kalaam)."
+   ]
+  },
   {
    "v": 286,
    "date": "2026-12-01",
