@@ -1,6 +1,19 @@
 {
- "v": 294,
+ "v": 295,
  "history": [
+  {
+   "v": 295,
+   "date": "2026-12-02",
+   "en": [
+    "The voice helper has been removed for now; it will come back when it works well."
+   ],
+   "gu": [
+    "અવાજ સહાયક હાલ પૂરતો કાઢી નાખ્યો છે; સારી રીતે ચાલશે ત્યારે પાછો આવશે."
+   ],
+   "hi": [
+    "Voice madad abhi ke liye hata di hai; achhi tarah chalegi tab wapas aayegi."
+   ]
+  },
   {
    "v": 294,
    "date": "2026-12-02",

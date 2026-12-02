@@ -102,6 +102,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-02
 
+**v295**
+
+- The voice helper has been removed for now; it will come back when it works well.
+
 **v294**
 
 - New Android app 2.12: Ask by voice works right inside the app.
