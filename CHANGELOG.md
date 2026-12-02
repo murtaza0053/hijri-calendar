@@ -6,7 +6,11 @@ Web app build numbers are `APP_V` in `index.html`. The notes are the user-facing
 
 ## Android APK
 
-### Mumin Android 2.9 — 2026-11-28 (latest)
+### Mumin Android 2.11 — 2026-12-02 (latest)
+
+Bolkar poochho (Ask by voice): ab Android app me bhi bolkar namaz ka time, miqaat ya quote poochh sakte hain.
+
+### Mumin Android 2.9 — 2026-11-28
 
 Update notification: when a new Android app version is out, you get an Update available notification (tap to update). Install over the old app; data stays.
 
@@ -93,6 +97,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 ## Web app
 
 ### 2026-12-02
+
+**v292**
+
+- New Android app 2.11: Ask by voice.
 
 **v291**
 

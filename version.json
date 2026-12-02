@@ -1,6 +1,19 @@
 {
- "v": 291,
+ "v": 292,
  "history": [
+  {
+   "v": 292,
+   "date": "2026-12-02",
+   "en": [
+    "New Android app 2.11: Ask by voice."
+   ],
+   "gu": [
+    "નવી Android એપ 2.11: બોલીને પૂછો."
+   ],
+   "hi": [
+    "Nayi Android app 2.11: Bolkar poochho."
+   ]
+  },
   {
    "v": 291,
    "date": "2026-12-02",
@@ -3459,7 +3472,7 @@
   }
  ],
  "android": {
-  "code": 21,
-  "name": "2.10"
+  "code": 22,
+  "name": "2.11"
  }
 }
