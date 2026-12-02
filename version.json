@@ -1,6 +1,19 @@
 {
- "v": 290,
+ "v": 291,
  "history": [
+  {
+   "v": 291,
+   "date": "2026-12-02",
+   "en": [
+    "\"Ask by voice\" now works in the Android app too (needs app 2.11)."
+   ],
+   "gu": [
+    "\"બોલીને પૂછો\" હવે Android એપમાં પણ ચાલે છે (એપ 2.11 જોઈએ)."
+   ],
+   "hi": [
+    "\"Bolkar poochho\" ab Android app me bhi chalega (app 2.11 chahiye)."
+   ]
+  },
   {
    "v": 290,
    "date": "2026-12-02",

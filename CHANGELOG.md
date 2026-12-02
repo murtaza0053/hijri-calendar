@@ -94,6 +94,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-02
 
+**v291**
+
+- "Ask by voice" now works in the Android app too (needs app 2.11).
+
 **v290**
 
 - Voice helper for elders: a big button reads today's date, next prayer time and miqaat aloud, and you can ask by voice (e.g. "Zohr ka time?").
