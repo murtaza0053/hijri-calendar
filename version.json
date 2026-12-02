@@ -1,6 +1,19 @@
 {
- "v": 289,
+ "v": 290,
  "history": [
+  {
+   "v": 290,
+   "date": "2026-12-02",
+   "en": [
+    "Voice helper for elders: a big button reads today's date, next prayer time and miqaat aloud, and you can ask by voice (e.g. \"Zohr ka time?\")."
+   ],
+   "gu": [
+    "વડીલો માટે અવાજ સહાયક: મોટા બટનથી આજની તારીખ, આગલો નમાઝ સમય અને મીકાત બોલીને સંભળાવે છે, અને બોલીને પણ પૂછી શકાય."
+   ],
+   "hi": [
+    "Badon ke liye voice madad: bade button se aaj ki tareekh, agla waqt aur miqaat bolkar sunata hai, aur bolkar poochh bhi sakte hain (jaise \"Zohr ka time?\")."
+   ]
+  },
   {
    "v": 289,
    "date": "2026-12-01",
