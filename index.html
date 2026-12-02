@@ -23,8 +23,8 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://murtaza0053.github.io/hijri-calendar/og-image.png">
-<link rel="stylesheet" href="themes.css?v=292">
-<script src="theme-init.js?v=292"></script>
+<link rel="stylesheet" href="themes.css?v=293">
+<script src="theme-init.js?v=293"></script>
 <style>
 
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -248,7 +248,7 @@ nav.tabs button.on{color:var(--brand);font-weight:700}
 #imgView img{display:block;width:100%;max-width:600px;margin:0 auto;border-radius:10px}
 #imgView button{position:fixed;top:calc(env(safe-area-inset-top) + 8px);right:10px;width:40px;height:40px;border-radius:20px;border:0;font-size:22px;background:rgba(255,255,255,.9);color:#000}
 #azBar{position:fixed;left:12px;right:12px;top:calc(env(safe-area-inset-top) + 8px);z-index:70;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px 10px 16px;border-radius:14px;background:var(--brand);color:var(--on-brand);font-weight:600;box-shadow:0 4px 16px rgba(0,0,0,.3)}#azBar[hidden]{display:none}#azBar button{border:0;border-radius:10px;padding:8px 14px;font:inherit;font-weight:700;background:var(--on-brand);color:var(--brand)}
-.vcard{display:flex;flex-direction:column;gap:10px}.vbtn{display:flex;align-items:center;justify-content:center;gap:12px;min-height:68px;font-size:21px;font-weight:700;border-radius:18px;border:2px solid var(--brand);background:color-mix(in srgb,var(--brand) 12%,transparent);color:var(--brand);cursor:pointer}.vbtn .ic{width:30px;height:30px}.vbtn.on{background:var(--brand);color:var(--on-brand)}.vbtn.on .ic{background:var(--on-brand)}.vtxt{font-size:19px;line-height:1.5}.vtxt:empty{display:none}
+.vcard{display:flex;flex-direction:column;gap:10px}.vbtn{display:flex;align-items:center;justify-content:center;gap:12px;min-height:68px;font-size:21px;font-weight:700;border-radius:18px;border:2px solid var(--brand);background:color-mix(in srgb,var(--brand) 12%,transparent);color:var(--brand);cursor:pointer}.vbtn .ic{width:30px;height:30px}.vbtn.on{background:var(--brand);color:var(--on-brand);box-shadow:0 0 0 calc(var(--lv,0)*14px) color-mix(in srgb,var(--brand) 30%,transparent);transition:box-shadow .1s}.vbtn.on .ic{background:var(--on-brand)}.vtxt{font-size:19px;line-height:1.5}.vtxt small{font-size:15px}.vtxt:empty{display:none}
 .qcard{text-align:center;padding:16px 18px 18px;cursor:pointer}.qcard{position:relative;overflow:hidden}.qcard>*{position:relative;z-index:1}.qcard::before,.qcard::after{content:"";position:absolute;width:92px;aspect-ratio:300/410;background:var(--brand);opacity:.65;pointer-events:none;-webkit-mask:url(quotes/corner.webp) 0 0/100% 100% no-repeat;mask:url(quotes/corner.webp) 0 0/100% 100% no-repeat}.qcard::before{left:0;top:0}.qcard::after{right:0;bottom:0;transform:rotate(180deg)}
 .qcard.qsheet{min-height:0;margin:0 -16px -20px;padding:14px 24px 28px;cursor:auto}
 .qcard .qk{font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
@@ -822,10 +822,10 @@ html.ui-modern #modeSet,html.ui-modern h3[data-i18n=modeH]{display:none}   /* Mo
 <div class="sheet-bg" id="sheetBg"></div>
 <div class="sheet" id="sheet"><div class="grab"></div><div id="sheetBody"></div></div>
 
-<script src="hijri.js?v=292"></script>
-<script src="i18n.js?v=292"></script>
-<script src="cities.js?v=292"></script>
-<script src="haptic.js?v=292"></script>
+<script src="hijri.js?v=293"></script>
+<script src="i18n.js?v=293"></script>
+<script src="cities.js?v=293"></script>
+<script src="haptic.js?v=293"></script>
 <script>
 "use strict";
 
@@ -1660,7 +1660,7 @@ document.addEventListener("keydown", e => {
   setInterval(() => { if (bar.classList.contains("on")) fill(); }, 30000);
   window.addEventListener("hashchange", upd); document.addEventListener("click", () => setTimeout(upd, 50));
 })();
-const APP_V = 292, APP_VERSION = vName(APP_V) + " (2026-11-25)";
+const APP_V = 293, APP_VERSION = vName(APP_V) + " (2026-11-25)";
 $("appVer").textContent = APP_VERSION;
 applyStatic(); applyTheme(); setupConv(); setupSubscribe(); renderAll(); salaatSync();
 /* ---------- Azaan (plays the bundled Bohra azaan while the app is open) ---------- */
@@ -1851,7 +1851,7 @@ function vcSpeak(text, lang) {
   if (!("speechSynthesis" in window)) return;
   speechSynthesis.cancel();
   const u = new SpeechSynthesisUtterance(text); u.lang = lang || "hi-IN"; u.rate = 0.85;
-  const v = speechSynthesis.getVoices().find(v => v.lang.replace("_", "-") === u.lang); if (v) u.voice = v;
+  const vs = speechSynthesis.getVoices().filter(v => v.lang.replace("_", "-") === u.lang), v = vs.find(v => /google|natural|neural|online|enhanced|premium/i.test(v.name)) || vs[0]; if (v) u.voice = v;
   u.onend = u.onerror = () => $("vcSay").classList.remove("on");
   $("vcSay").classList.add("on"); speechSynthesis.speak(u);
 }
@@ -1876,21 +1876,63 @@ function vcToday() {
 }
 function vcOut(a) { typeof a === "string" ? vcSpeak(a) : vcSpeak(a.en, "en-IN"); }
 $("vcSay").onclick = () => { if (window.speechSynthesis && speechSynthesis.speaking) { speechSynthesis.cancel(); $("vcSay").classList.remove("on"); } else vcOut(vcToday()); };
-window.vcHeard = txt => { $("vcAsk").classList.remove("on"); txt ? vcOut(vcAnswer(txt)) : $("vcText").textContent = t("vcNoU"); };   // Android app (2.11+) returns the speech here
-if (window.MuminNative && "listen" in MuminNative) {
-  $("vcAsk").hidden = false;
-  $("vcAsk").onclick = () => { $("vcAsk").classList.add("on"); $("vcText").textContent = t("vcListen"); MuminNative.listen(); };
-} else if (window.SpeechRecognition || window.webkitSpeechRecognition) {
-  $("vcAsk").hidden = false;
-  $("vcAsk").onclick = () => {
-    const r = new (window.SpeechRecognition || window.webkitSpeechRecognition)(); r.lang = "hi-IN"; r.interimResults = false;
-    $("vcAsk").classList.add("on"); $("vcText").textContent = t("vcListen");
-    r.onresult = e => vcOut(vcAnswer(e.results[0][0].transcript));
-    r.onerror = () => { $("vcText").textContent = t("vcNoU"); };
-    r.onend = () => $("vcAsk").classList.remove("on");
-    try { r.start(); } catch { $("vcAsk").classList.remove("on"); }
-  };
+function vcCtx() {   // everything the AI may answer from (it is told never to go beyond this)
+  const n = new Date(), td = todayIn(), f = d => d.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit", ...(loc.tz ? { timeZone: loc.tz } : {}) });
+  const nx = nextSalat(), up = [];
+  for (let a = todayAJD; a < todayAJD + 30; a++) { const h = H.fromAJD(a), g = H.ajdToG(a), l = miqaatsFor(h.y, h.m, h.d); if (l.length) up.push(`${VC_DAYS[H.dow(a)]} ${g.d} ${["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][g.m]} ${g.y} (${h.d} ${H.NAMES[h.m]}): ${l.map(q => q.title + (q.description ? " — " + q.description : "")).join("; ")}`); }
+  return [`Now: ${VC_DAYS[H.dow(todayAJD)]} ${td.getDate()} ${["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][td.getMonth()]} ${td.getFullYear()}, ${f(n)}, city ${locLabel()}.`,
+    `Hijri today: ${todayH.d} ${H.NAMES[todayH.m]} ${todayH.y}H.`,
+    `Timings today: ${salatList(td).map(([k, d]) => `${VC_N[k]} ${f(d)}`).join(", ")}. Zohr is from Zawaal to Zohr end; Asr from Zohr end to Asr end; Isha from Maghrib to Nisful layl.`,
+    `Next timing: ${VC_N[nx[0]]} at ${f(nx[1])}.`,
+    `Miqaats and eclipses in the next 30 days: ${up.join(" | ") || "none"}.`,
+    QJ ? `Today's quote (Raudat Hidayaat, ${QJ.k && QJ.k[quoteIdx(n)] === "k" ? "Kalaam" : "Hadees"}): ${QJ.q[quoteIdx(n)]}` : ""].join("\n");
 }
+const vcBusy = on => { $("vcAsk").classList.toggle("on", on); };
+async function vcAsk(body) {   // send heard text or recorded audio to the voice worker; offline → the simple built-in answers
+  $("vcText").textContent = t("vcThink");
+  try {
+    const r = await fetch(PUSH_URL + "/voice", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...body, ctx: vcCtx() }), signal: AbortSignal.timeout(25000) }).then(r => r.json());
+    if (!r.heard) { $("vcText").textContent = t("vcNoU"); return; }
+    if (!r.text) throw 0;
+    vcSpeak(r.text, r.lang); $("vcText").innerHTML = `<small class="muted">“${esc(r.heard)}”</small><br>${esc(r.text)}`;
+  } catch { if (body.text) vcOut(vcAnswer(body.text)); else $("vcText").textContent = t("loadFail"); }
+  finally { vcBusy(false); }
+}
+window.vcHeard = txt => { vcBusy(false); txt ? vcAsk({ text: txt }) : $("vcText").textContent = t("vcNoU"); };   // Android 2.11 native speech screen returns here
+let vcRec = null;
+async function vcRecord() {   // tap → record; stops by itself after ~1.3 s of silence (or 15 s), tap again to stop now
+  if (vcRec) { vcRec.stop(); return; }
+  let st; try { st = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } }); }
+  catch { return vcFallback(); }
+  if (window.speechSynthesis) speechSynthesis.cancel();
+  const mr = new MediaRecorder(st), ch = [], ac = new (window.AudioContext || window.webkitAudioContext)(), an = ac.createAnalyser(), buf = new Uint8Array(an.fftSize);
+  ac.createMediaStreamSource(st).connect(an);
+  let spoke = false, quiet = 0, t0 = Date.now();
+  const tick = setInterval(() => {
+    an.getByteTimeDomainData(buf); let s = 0; for (const v of buf) s += (v - 128) ** 2; const lv = Math.sqrt(s / buf.length);
+    $("vcAsk").style.setProperty("--lv", Math.min(1, lv / 25).toFixed(2));
+    if (lv > 6) { spoke = true; quiet = 0; } else quiet += 100;
+    if ((spoke && quiet > 1300) || Date.now() - t0 > 15000 || (!spoke && Date.now() - t0 > 7000)) mr.stop();
+  }, 100);
+  mr.ondataavailable = e => ch.push(e.data);
+  mr.onstop = () => {
+    clearInterval(tick); st.getTracks().forEach(x => x.stop()); ac.close(); vcRec = null; $("vcAsk").style.removeProperty("--lv");
+    if (!spoke) { vcBusy(false); $("vcText").textContent = t("vcNoU"); return; }
+    const fr = new FileReader(); fr.onload = () => vcAsk({ audio: String(fr.result).split(",")[1] }); fr.readAsDataURL(new Blob(ch, { type: mr.mimeType }));
+  };
+  vcRec = mr; mr.start(); vcBusy(true); $("vcText").textContent = t("vcListen");
+}
+function vcFallback() {   // no mic access in this app/browser: phone speech screen (Android 2.11) or browser speech recognition
+  if (window.MuminNative && "listen" in MuminNative) { vcBusy(true); $("vcText").textContent = t("vcListen"); return MuminNative.listen(); }
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if (!SR) { $("vcText").textContent = t("vcNoMic"); return; }
+  const r = new SR(); r.lang = "hi-IN";
+  vcBusy(true); $("vcText").textContent = t("vcListen");
+  r.onresult = e => vcAsk({ text: e.results[0][0].transcript });
+  r.onerror = () => { vcBusy(false); $("vcText").textContent = t("vcNoU"); };
+  try { r.start(); } catch { vcBusy(false); }
+}
+if ((navigator.mediaDevices && window.MediaRecorder) || (window.MuminNative && "listen" in MuminNative) || window.SpeechRecognition || window.webkitSpeechRecognition) { $("vcAsk").hidden = false; $("vcAsk").onclick = vcRecord; }
 fetch("eclipses.json").then(r => r.json()).then(a => { a.forEach(e => (ECL[e.d] = ECL[e.d] || []).push(e)); renderMiqUi(); }).catch(() => {});
 fetch("quotes.json").then(r => r.json()).then(q => { QJ = q; renderQuote(); nativeSync(); azAlDraw(); }).catch(() => { $("qCard").hidden = true; });
 miqApiSync(todayH.y, todayH.m).then(() => { renderAll(); miqPrefetch(); });   // miqaats come from the API (cached copy shows at once)

@@ -136,6 +136,36 @@ function cleanPrefs(p = {}) {
 }
 const okEndpoint = e => { try { const u = new URL(e); return u.protocol === "https:" && PUSH_HOSTS.some(h => u.hostname === h || u.hostname.endsWith("." + h)); } catch { return false; } };
 
+/* Voice helper: audio (Whisper) or text → short spoken answer from the app's own data. Nothing is stored. */
+const VOICE_SYS = `You are the voice helper inside "Mumin", a Dawoodi Bohra Hijri calendar app, talking to elderly people.
+Answer ONLY from the APP DATA given below. Never invent times, dates or miqaats. If the answer is not in the data, say kindly that this information is not in the app.
+For religious rulings (masaail) or anything about practice, do not answer yourself: say "Is baare me Aamil Saheb ya Jamaat se poochiye."
+Use Dawoodi Bohra words exactly as in the data (Zawaal, Zohr, Asr, Maghrib, Nisful layl, Sihori, Miqaat, Urus, Syedna, Washeq raat, Jumo'a). Write duas and names in full.
+Reply in the language the person used: Hindi/Urdu/Hinglish → simple Hindi written ENTIRELY in Devanagari (no Latin letters, digits are fine); Gujarati → entirely Gujarati script; English → English. Leave out abbreviations like AQ, QA, RA, AS when speaking. Start directly with the answer.
+Speak times like a person: "दोपहर 12 बजकर 17 मिनट". Use the 12-hour times exactly as written in the data. Keep it to 1–3 short sentences, warm and respectful (use "aap"). Do not ask questions back.
+Return JSON only: {"lang":"hi-IN"|"gu-IN"|"en-IN","text":"..."}`;
+const VOICE_WORDS = new Set("zohr asr maghrib fajr sihori zawaal nisful layl miqaat urus syedna washeq raat hijri".split(" "));
+async function voice(req, env, b) {
+  const ctx = String(b.ctx || "").slice(0, 6000);
+  let q = String(b.text || "").slice(0, 500);
+  if (!q && b.audio) {
+    if (typeof b.audio !== "string" || b.audio.length > 1.5e6) return json(req, { error: "audio" }, 400);   // ≈ 1 MB of audio, ~60 s
+    try {
+      const r = await env.AI.run("@cf/openai/whisper-large-v3-turbo", { audio: b.audio, initial_prompt: "Zohr, Asr, Maghrib, Fajr, Sihori, Zawaal, Nisful layl, Miqaat, Urus, Syedna, Washeq raat, Hijri" });
+      q = (r.text || "").trim();
+      const w = q.toLowerCase().match(/\p{L}+/gu) || [];   // noise only → Whisper echoes the prompt words ("Zohr, Asr, Asr…")
+      if (w.length > 1 && w.every(x => VOICE_WORDS.has(x))) q = "";
+    } catch (e) { return json(req, { error: "stt" }, 502); }
+  }
+  if (!q) return json(req, { heard: "", lang: "hi-IN", text: "" });
+  try {
+    const r = await env.AI.run("@cf/meta/llama-3.3-70b-instruct-fp8-fast", { messages: [{ role: "system", content: VOICE_SYS + "\n\nAPP DATA:\n" + ctx }, { role: "user", content: q }], max_tokens: 300, temperature: 0.2 });
+    let a = r.response;   // the model sometimes returns the JSON already parsed
+    if (typeof a !== "object" || !a) { const raw = String(a || ""), m = raw.match(/\{[\s\S]*\}/); try { a = JSON.parse(m ? m[0] : raw); } catch { a = { lang: "hi-IN", text: raw }; } }
+    return json(req, { heard: q, lang: ["hi-IN", "gu-IN", "en-IN"].includes(a.lang) ? a.lang : "hi-IN", text: String(a.text || "").slice(0, 800) });
+  } catch (e) { return json(req, { heard: q, error: "llm" }, 502); }
+}
+
 async function handle(req, env) {
   const url = new URL(req.url);
   if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: cors(req) });
@@ -147,6 +177,7 @@ async function handle(req, env) {
   if (req.method === "GET") return json(req, { ok: true, service: "mumin-push" });
   if (req.method !== "POST") return json(req, { error: "method" }, 405);
   let b; try { b = await req.json(); } catch { return json(req, { error: "json" }, 400); }
+  if (url.pathname === "/voice") return voice(req, env, b);
   if (url.pathname === "/widget") {   // the app saves theme / city under a random code (no account, nothing else is stored)
     const code = String(b.code || ""), num = (v, lo, hi) => Number.isFinite(+v) && +v >= lo && +v <= hi ? +v : null;
     const cfg = { theme: /^[a-z]{3,16}$/.test(b.theme) ? b.theme : "gold", dark: !!b.dark, city: String(b.city || "").slice(0, 80), lat: num(b.lat, -90, 90), lng: num(b.lng, -180, 180), alt: num(b.alt, -500, 9000) || 0 };

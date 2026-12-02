@@ -98,6 +98,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-02
 
+**v293**
+
+- Ask by voice is now much smarter: speak naturally in Hindi, Gujarati or English and get a clear spoken answer from today's timings, miqaats and quote.
+
 **v292**
 
 - New Android app 2.11: Ask by voice.

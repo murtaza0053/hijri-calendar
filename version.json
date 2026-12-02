@@ -1,6 +1,19 @@
 {
- "v": 292,
+ "v": 293,
  "history": [
+  {
+   "v": 293,
+   "date": "2026-12-02",
+   "en": [
+    "Ask by voice is now much smarter: speak naturally in Hindi, Gujarati or English and get a clear spoken answer from today's timings, miqaats and quote."
+   ],
+   "gu": [
+    "બોલીને પૂછો હવે વધુ સમજદાર: હિન્દી, ગુજરાતી કે અંગ્રેજીમાં સહજ રીતે બોલો — આજના સમય, મીકાત અને સુવચન પરથી સ્પષ્ટ જવાબ મળશે."
+   ],
+   "hi": [
+    "Bolkar poochho ab bahut samajhdaar: Hindi, Gujarati ya English me aaram se boliye — aaj ke time, miqaat aur quote se saaf jawab milega."
+   ]
+  },
   {
    "v": 292,
    "date": "2026-12-02",
