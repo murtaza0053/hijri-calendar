@@ -1,6 +1,19 @@
 {
- "v": 296,
+ "v": 297,
  "history": [
+  {
+   "v": 297,
+   "date": "2026-12-03",
+   "en": [
+    "Cities in the city picker can now be chosen with a keyboard or screen reader."
+   ],
+   "gu": [
+    "શહેર પસંદગીમાં હવે કીબોર્ડ કે સ્ક્રીન રીડરથી શહેર પસંદ કરી શકાય."
+   ],
+   "hi": [
+    "City picker me ab keyboard ya screen reader se bhi city chun sakte hain."
+   ]
+  },
   {
    "v": 296,
    "date": "2026-12-03",

@@ -102,6 +102,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-03
 
+**v297**
+
+- Cities in the city picker can now be chosen with a keyboard or screen reader.
+
 **v296**
 
 - Pop-up sheets work better with screen readers and keyboards.
