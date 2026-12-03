@@ -102,6 +102,11 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-03
 
+**v301**
+
+- Back swipe / back button now work inside the app: they close the open pop-up first, then go to the previous tab.
+- Buttons and settings use the same font everywhere; no more page zoom when tapping a box.
+
 **v300**
 
 - Smoother on phones: search boxes no longer zoom the page on iPhone, buttons don't select their text on long-press, and the Tasbeeh page can be zoomed again.

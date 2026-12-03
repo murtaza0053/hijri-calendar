@@ -1,6 +1,22 @@
 {
- "v": 300,
+ "v": 301,
  "history": [
+  {
+   "v": 301,
+   "date": "2026-12-03",
+   "en": [
+    "Back swipe / back button now work inside the app: they close the open pop-up first, then go to the previous tab.",
+    "Buttons and settings use the same font everywhere; no more page zoom when tapping a box."
+   ],
+   "gu": [
+    "બેક સ્વાઇપ / બેક બટન હવે એપની અંદર ચાલે છે: પહેલા ખુલ્લું પૉપ-અપ બંધ કરે, પછી પાછલું ટૅબ બતાવે.",
+    "બટન અને સેટિંગ્સ હવે બધે એક જ ફૉન્ટમાં; બોક્સ દબાવતાં પેજ ઝૂમ નહીં થાય."
+   ],
+   "hi": [
+    "Back swipe / back button ab app ke andar chalta hai: pehle khula popup band karta hai, phir pichhla tab dikhata hai.",
+    "Buttons aur settings ab har jagah ek hi font me; box dabane par page zoom nahi hoga."
+   ]
+  },
   {
    "v": 300,
    "date": "2026-12-03",
