@@ -102,6 +102,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-04
 
+**v307**
+
+- A light floral design behind the reminder banner on the home page.
+
 **v306**
 
 - The app-update pop-up no longer closes when you tap outside it.

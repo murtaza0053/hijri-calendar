@@ -23,9 +23,9 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://murtaza0053.github.io/hijri-calendar/og-image.png">
-<link rel="stylesheet" href="themes.css?v=306">
-<script src="theme-init.js?v=306"></script>
-<script src="nozoom.js?v=306"></script>
+<link rel="stylesheet" href="themes.css?v=307">
+<script src="theme-init.js?v=307"></script>
+<script src="nozoom.js?v=307"></script>
 <style>
 
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -294,6 +294,10 @@ nav.tabs button.on{color:var(--brand);font-weight:700}
 .sheet .grab{width:40px;height:5px;border-radius:3px;background:var(--line);margin:-6px auto 10px}
 .install{display:none}
 .banner{border-left:4px solid var(--gold);cursor:pointer}
+/* very light floral behind the reminder banner (same art as the quote card, much fainter so the text stays clear) */
+.banner{position:relative;overflow:hidden}.banner>*{position:relative;z-index:1}
+.banner::before,.banner::after{content:"";position:absolute;width:92px;aspect-ratio:300/410;background:var(--brand);opacity:.16;pointer-events:none;-webkit-mask:url(quotes/corner.webp) 0 0/100% 100% no-repeat;mask:url(quotes/corner.webp) 0 0/100% 100% no-repeat}
+.banner::before{left:0;top:0}.banner::after{right:0;bottom:0;transform:rotate(180deg)}
 .banner .when{font-size:12px;color:var(--brand);font-weight:700;text-transform:uppercase;letter-spacing:.03em}
 .banner{padding:9px 12px}.banner .mq{display:flex;align-items:baseline;gap:8px;padding:3px 0;white-space:nowrap;overflow:hidden}.banner .when{flex:none;font-size:11px}.banner .t{font-weight:600;font-size:14px;margin:0;min-width:0;overflow:hidden;text-overflow:ellipsis}
 .banner .tw{flex:1;min-width:0;overflow:hidden}.banner .ts{display:flex;gap:16px;white-space:nowrap;width:max-content}.banner .ts .t{flex:none;overflow:visible;text-overflow:clip}.banner .tw.run{-webkit-mask:linear-gradient(90deg,#000 94%,transparent);mask:linear-gradient(90deg,#000 94%,transparent)}.banner .tw.run .ts{animation:bnMq var(--mqt,10s) linear infinite alternate}@keyframes bnMq{0%,14%{transform:none}86%,100%{transform:translateX(calc(-1 * var(--mqd,0px)))}}@media (prefers-reduced-motion:reduce){.banner .tw.run .ts{animation:none}}
@@ -826,10 +830,10 @@ html.ui-modern #modeSet,html.ui-modern h3[data-i18n=modeH]{display:none}   /* Mo
 <div class="sheet-bg" id="sheetBg"></div>
 <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Details" tabindex="-1"><button class="sr-only" id="sheetX" aria-label="Close">×</button><div class="grab"></div><div id="sheetBody"></div></div>
 
-<script src="hijri.js?v=306"></script>
-<script src="i18n.js?v=306"></script>
-<script src="cities.js?v=306"></script>
-<script src="haptic.js?v=306"></script>
+<script src="hijri.js?v=307"></script>
+<script src="i18n.js?v=307"></script>
+<script src="cities.js?v=307"></script>
+<script src="haptic.js?v=307"></script>
 <script>
 "use strict";
 
@@ -1666,7 +1670,7 @@ document.addEventListener("keydown", e => {
   setInterval(() => { if (bar.classList.contains("on")) fill(); }, 30000);
   window.addEventListener("hashchange", upd); document.addEventListener("click", () => setTimeout(upd, 50));
 })();
-const APP_V = 306, APP_VERSION = vName(APP_V) + " (2026-11-25)";
+const APP_V = 307, APP_VERSION = vName(APP_V) + " (2026-11-25)";
 $("appVer").textContent = APP_VERSION;
 applyStatic(); applyTheme(); setupConv(); setupSubscribe(); renderAll(); salaatSync();
 /* ---------- Azaan (plays the bundled Bohra azaan while the app is open) ---------- */
