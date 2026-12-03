@@ -102,6 +102,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-03
 
+**v304**
+
+- iPhone: a quick double tap no longer zooms the app — both taps still work (two-finger zoom stays).
+
 **v303**
 
 - Miqaat reminders at the top now use the same text size on iPhone.

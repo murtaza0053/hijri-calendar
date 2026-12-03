@@ -1,6 +1,19 @@
 {
- "v": 303,
+ "v": 304,
  "history": [
+  {
+   "v": 304,
+   "date": "2026-12-03",
+   "en": [
+    "iPhone: a quick double tap no longer zooms the app — both taps still work (two-finger zoom stays)."
+   ],
+   "gu": [
+    "iPhone: ઝડપી બે ટૅપથી હવે એપ ઝૂમ નહીં થાય — બંને ટૅપ કામ કરે છે (બે આંગળીથી ઝૂમ ચાલુ રહે છે)."
+   ],
+   "hi": [
+    "iPhone: jaldi do baar tap karne se ab app zoom nahi hogi — dono tap kaam karte hain (do ungli se zoom chalu rahega)."
+   ]
+  },
   {
    "v": 303,
    "date": "2026-12-03",
