@@ -102,6 +102,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-04
 
+**v309**
+
+- The top header now has a light grape-vine design, like the vine work on Moula Ali's (AS) zarih.
+
 **v308**
 
 - The light floral design now sits across the whole top header instead of the reminder banner.
