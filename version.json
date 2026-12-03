@@ -1,6 +1,19 @@
 {
- "v": 302,
+ "v": 303,
  "history": [
+  {
+   "v": 303,
+   "date": "2026-12-03",
+   "en": [
+    "Miqaat reminders at the top now use the same text size on iPhone."
+   ],
+   "gu": [
+    "ઉપરના મિકાત રીમાઇન્ડર હવે iPhone પર એક જ સાઇઝમાં દેખાય છે."
+   ],
+   "hi": [
+    "Upar ke miqaat reminders ab iPhone par ek hi size me dikhte hain."
+   ]
+  },
   {
    "v": 302,
    "date": "2026-12-03",

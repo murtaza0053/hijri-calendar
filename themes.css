@@ -147,5 +147,7 @@ button,input,select,textarea{font-family:inherit}   /* browsers give form contro
    so html{touch-action:manipulation} misses sheets, lists and pop-ups that scroll on their own. Every element gets it;
    explicit pan / none rules elsewhere are more specific and still win. Pinch-zoom stays (accessibility). */
 *{touch-action:manipulation}
+/* iOS "text autosizing": text in a box wider than the screen (the scrolling banner rows) was blown up to a bigger font than its neighbours */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 button,[role=button],nav.tabs a,.chip{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 @media (pointer:coarse){input:not([type=range]):not([type=checkbox]):not([type=radio]):not([type=file]),select,textarea{font-size:16px}}
