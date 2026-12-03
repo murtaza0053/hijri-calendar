@@ -102,6 +102,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-04
 
+**v310**
+
+- The header's grape-vine design now follows the zarih panels more closely: curling vines, pointed leaves and hanging grape bunches.
+
 **v309**
 
 - The top header now has a light grape-vine design, like the vine work on Moula Ali's (AS) zarih.
