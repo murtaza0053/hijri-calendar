@@ -1,6 +1,19 @@
 {
- "v": 301,
+ "v": 302,
  "history": [
+  {
+   "v": 302,
+   "date": "2026-12-03",
+   "en": [
+    "Double-tapping no longer zooms the app (also inside pop-ups, lists and Dua pages)."
+   ],
+   "gu": [
+    "બે વાર ટૅપ કરવાથી હવે એપ ઝૂમ નહીં થાય (પૉપ-અપ, લિસ્ટ અને દુઆ પેજમાં પણ)."
+   ],
+   "hi": [
+    "Do baar tap karne se ab app zoom nahi hogi (popup, list aur Dua pages me bhi)."
+   ]
+  },
   {
    "v": 301,
    "date": "2026-12-03",
