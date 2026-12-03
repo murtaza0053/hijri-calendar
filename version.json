@@ -1,6 +1,19 @@
 {
- "v": 304,
+ "v": 305,
  "history": [
+  {
+   "v": 305,
+   "date": "2026-12-03",
+   "en": [
+    "The app no longer zooms with two fingers and text can't be selected by long-press — like a real app. Book pages, Dua e Kamil and Quran can still be zoomed for reading."
+   ],
+   "gu": [
+    "એપ હવે બે આંગળીથી ઝૂમ નહીં થાય અને લાંબું દબાવતાં લખાણ સિલેક્ટ નહીં થાય — સાચી એપ જેવું. પુસ્તકના પાના, દુઆ-એ-કામિલ અને કુરઆન વાંચવા માટે ઝૂમ થઈ શકે છે."
+   ],
+   "hi": [
+    "App ab do ungli se zoom nahi hogi aur lamba dabane par text select nahi hoga — asli app jaisa. Kitab ke pages, Dua e Kamil aur Quran padhne ke liye zoom ho sakte hain."
+   ]
+  },
   {
    "v": 304,
    "date": "2026-12-03",

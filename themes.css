@@ -149,5 +149,8 @@ button,input,select,textarea{font-family:inherit}   /* browsers give form contro
 *{touch-action:manipulation}
 /* iOS "text autosizing": text in a box wider than the screen (the scrolling banner rows) was blown up to a bigger font than its neighbours */
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+/* app-like: no text selection / copy callout on long-press (owner's request); typing fields stay selectable */
+body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+input,textarea,[contenteditable]{-webkit-user-select:text;user-select:text;-webkit-touch-callout:default}
 button,[role=button],nav.tabs a,.chip{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 @media (pointer:coarse){input:not([type=range]):not([type=checkbox]):not([type=radio]):not([type=file]),select,textarea{font-size:16px}}

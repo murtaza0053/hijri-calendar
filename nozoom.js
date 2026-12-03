@@ -2,7 +2,10 @@
    touch-action:manipulation (themes.css) is the standard fix, but the installed app on iOS still zoomed on a double tap.
    So a second one-finger tap within 350 ms at the same spot is turned into a plain click: preventDefault on touchend stops
    iOS from zooming, and el.click() re-sends the click it swallowed (counters such as the tasbeeh use pointerdown, so nothing
-   counts twice). Pinch-zoom (two fingers) is left alone for accessibility; text fields keep their own double-tap (select word). */
+   counts twice). Text fields keep their own double-tap (select word).
+   Pinch-zoom is also blocked (owner's request: the app should not zoom), except on reading pages marked <html data-zoom="on">
+   (scanned books, Dua e Kamil, Quran) where pinch is the only way to read small print. iOS ignores user-scalable=no, but its
+   WebKit gesture events and two-finger touchmove can still be cancelled; Android follows the viewport meta. */
 (function () {
   if (window.__noDblZoom) return;
   window.__noDblZoom = true;
@@ -17,4 +20,9 @@
     e.preventDefault();
     el.click();
   }, { passive: false });
+  if (document.documentElement.hasAttribute("data-zoom")) return;
+  var stop = function (e) { e.preventDefault(); };
+  document.addEventListener("gesturestart", stop, { passive: false });
+  document.addEventListener("gesturechange", stop, { passive: false });
+  document.addEventListener("touchmove", function (e) { if (e.touches.length > 1) e.preventDefault(); }, { passive: false });
 })();

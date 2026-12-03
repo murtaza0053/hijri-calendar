@@ -102,6 +102,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-03
 
+**v305**
+
+- The app no longer zooms with two fingers and text can't be selected by long-press — like a real app. Book pages, Dua e Kamil and Quran can still be zoomed for reading.
+
 **v304**
 
 - iPhone: a quick double tap no longer zooms the app — both taps still work (two-finger zoom stays).
