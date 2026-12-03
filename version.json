@@ -1,6 +1,19 @@
 {
- "v": 298,
+ "v": 299,
  "history": [
+  {
+   "v": 299,
+   "date": "2026-12-03",
+   "en": [
+    "Tap the city name at the top to change it. Without location access it now says the city is the default."
+   ],
+   "gu": [
+    "ઉપરના શહેરના નામ પર ટૅપ કરી બદલો. લોકેશન વગર હવે બતાવે છે કે શહેર ડિફૉલ્ટ છે."
+   ],
+   "hi": [
+    "Upar city ke naam par tap karke city badlo. Location band ho to ab likha aata hai ki ye default city hai."
+   ]
+  },
   {
    "v": 298,
    "date": "2026-12-03",

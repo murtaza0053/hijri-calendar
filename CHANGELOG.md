@@ -102,6 +102,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-03
 
+**v299**
+
+- Tap the city name at the top to change it. Without location access it now says the city is the default.
+
 **v298**
 
 - All pop-ups (notifications, update, tour, image viewer, book contents) now work properly with screen readers and keyboards.
