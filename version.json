@@ -1,6 +1,19 @@
 {
- "v": 311,
+ "v": 312,
  "history": [
+  {
+   "v": 312,
+   "date": "2026-12-04",
+   "en": [
+    "The header corners now have a fine line drawing of a grapevine in your theme colour."
+   ],
+   "gu": [
+    "હેડરના ખૂણામાં હવે તમારી થીમના રંગમાં દ્રાક્ષની વેલનું બારીક રેખાચિત્ર છે."
+   ],
+   "hi": [
+    "Header ke kono me ab aapki theme ke rang me angoor ki bel ki baareek line drawing hai."
+   ]
+  },
   {
    "v": 311,
    "date": "2026-12-04",

@@ -102,6 +102,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-04
 
+**v312**
+
+- The header corners now have a fine line drawing of a grapevine in your theme colour.
+
 **v311**
 
 - The top header now has the carved zarih design (grape vine and Ya Ali) in all four corners, fading towards the middle.
