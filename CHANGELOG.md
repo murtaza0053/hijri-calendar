@@ -102,6 +102,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-03
 
+**v300**
+
+- Smoother on phones: search boxes no longer zoom the page on iPhone, buttons don't select their text on long-press, and the Tasbeeh page can be zoomed again.
+
 **v299**
 
 - Tap the city name at the top to change it. Without location access it now says the city is the default.

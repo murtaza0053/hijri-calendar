@@ -138,3 +138,9 @@ html.dark[data-theme=gold]{
 /* gold accents inside the header: readable on every header (pastel light headers get a dark gold) */
 html[data-theme=gold]{--hdr-gold:var(--gold)}
 html[data-theme=rose]:not(.dark),html[data-theme=sky]:not(.dark),html[data-theme=lavender]:not(.dark){--hdr-gold:#7a5410}
+
+/* Mobile baseline (Emil Kowalski "mobile-native" skill), shared by every page that loads this file:
+   - controls: no long-press text selection / callout, no double-tap-zoom delay
+   - iOS zooms into inputs under 16px and doesn't zoom back; touch screens only, so desktop sizes stay */
+button,[role=button],nav.tabs a,.chip{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;touch-action:manipulation}
+@media (pointer:coarse){input:not([type=range]):not([type=checkbox]):not([type=radio]):not([type=file]),select,textarea{font-size:16px}}

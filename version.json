@@ -1,6 +1,19 @@
 {
- "v": 299,
+ "v": 300,
  "history": [
+  {
+   "v": 300,
+   "date": "2026-12-03",
+   "en": [
+    "Smoother on phones: search boxes no longer zoom the page on iPhone, buttons don't select their text on long-press, and the Tasbeeh page can be zoomed again."
+   ],
+   "gu": [
+    "ફોન પર વધુ સરળ: iPhone પર સર્ચ બોક્સ દબાવતાં પેજ ઝૂમ નહીં થાય, બટન લાંબું દબાવતાં લખાણ સિલેક્ટ નહીં થાય, અને તસ્બીહ પેજ ફરી ઝૂમ થઈ શકે છે."
+   ],
+   "hi": [
+    "Phone par aur smooth: iPhone par search box dabane se page zoom nahi hoga, button lamba dabane par text select nahi hoga, aur Tasbeeh page ab zoom ho sakta hai."
+   ]
+  },
   {
    "v": 299,
    "date": "2026-12-03",
