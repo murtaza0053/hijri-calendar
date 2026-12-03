@@ -1,6 +1,19 @@
 {
- "v": 295,
+ "v": 296,
  "history": [
+  {
+   "v": 296,
+   "date": "2026-12-03",
+   "en": [
+    "Pop-up sheets work better with screen readers and keyboards."
+   ],
+   "gu": [
+    "પૉપ-અપ શીટ હવે સ્ક્રીન રીડર અને કીબોર્ડ સાથે વધુ સારી રીતે ચાલે છે."
+   ],
+   "hi": [
+    "Popup sheets ab screen reader aur keyboard ke saath behtar chalti hain."
+   ]
+  },
   {
    "v": 295,
    "date": "2026-12-02",

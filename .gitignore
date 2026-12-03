@@ -2,3 +2,6 @@ push/.vapid.json
 push/node_modules
 push/.wrangler
 push/.dev.vars
+.agents/
+.claude/skills/
+skills-lock.json

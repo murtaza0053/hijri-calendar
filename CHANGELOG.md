@@ -100,6 +100,12 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ## Web app
 
+### 2026-12-03
+
+**v296**
+
+- Pop-up sheets work better with screen readers and keyboards.
+
 ### 2026-12-02
 
 **v295**
