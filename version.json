@@ -1,6 +1,19 @@
 {
- "v": 310,
+ "v": 311,
  "history": [
+  {
+   "v": 311,
+   "date": "2026-12-04",
+   "en": [
+    "The top header now has the carved zarih design (grape vine and Ya Ali) in all four corners, fading towards the middle."
+   ],
+   "gu": [
+    "ઉપરના હેડરના ચારેય ખૂણામાં હવે ઝરીહની કોતરણી (દ્રાક્ષની વેલ અને યા અલી) છે, જે વચ્ચે તરફ ઝાંખી થાય છે."
+   ],
+   "hi": [
+    "Upar ke header ke chaaron kono me ab zarih ki nakkashi (angoor ki bel aur Ya Ali) hai, jo beech ki taraf halki hoti jaati hai."
+   ]
+  },
   {
    "v": 310,
    "date": "2026-12-04",
