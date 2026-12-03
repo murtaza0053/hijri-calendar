@@ -23,8 +23,8 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://murtaza0053.github.io/hijri-calendar/og-image.png">
-<link rel="stylesheet" href="themes.css?v=297">
-<script src="theme-init.js?v=297"></script>
+<link rel="stylesheet" href="themes.css?v=298">
+<script src="theme-init.js?v=298"></script>
 <style>
 
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -815,16 +815,16 @@ html.ui-modern #modeSet,html.ui-modern h3[data-i18n=modeH]{display:none}   /* Mo
   <button data-v="set"><span class="i"><svg viewBox="0 0 24 24"><path d="M4 7h8.800M17.200 7H20M4 12h2M10.400 12H20M4 17h8.800M17.200 17H20"/><circle class="f" cx="15" cy="7" r="2.200"/><circle class="f" cx="8.200" cy="12" r="2.200"/><circle class="f" cx="15" cy="17" r="2.200"/></svg></span><span data-i18n="tabSet"></span></button>
 </nav>
 
-<div id="tour"><div class="th" id="tourHole"></div><div class="tb" id="tourBox"></div></div>
+<div id="tour" role="dialog" aria-modal="true" aria-label="Tour"><div class="th" id="tourHole"></div><div class="tb" id="tourBox" aria-live="polite"></div></div>
 <div class="upd" id="upd"></div>
-<div id="imgView"><button aria-label="Close">×</button><img alt=""></div>
+<div id="imgView" role="dialog" aria-modal="true" aria-label="Image"><button aria-label="Close">×</button><img alt=""></div>
 <div class="sheet-bg" id="sheetBg"></div>
 <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Details" tabindex="-1"><button class="sr-only" id="sheetX" aria-label="Close">×</button><div class="grab"></div><div id="sheetBody"></div></div>
 
-<script src="hijri.js?v=297"></script>
-<script src="i18n.js?v=297"></script>
-<script src="cities.js?v=297"></script>
-<script src="haptic.js?v=297"></script>
+<script src="hijri.js?v=298"></script>
+<script src="i18n.js?v=298"></script>
+<script src="cities.js?v=298"></script>
+<script src="haptic.js?v=298"></script>
 <script>
 "use strict";
 
@@ -1660,7 +1660,7 @@ document.addEventListener("keydown", e => {
   setInterval(() => { if (bar.classList.contains("on")) fill(); }, 30000);
   window.addEventListener("hashchange", upd); document.addEventListener("click", () => setTimeout(upd, 50));
 })();
-const APP_V = 297, APP_VERSION = vName(APP_V) + " (2026-11-25)";
+const APP_V = 298, APP_VERSION = vName(APP_V) + " (2026-11-25)";
 $("appVer").textContent = APP_VERSION;
 applyStatic(); applyTheme(); setupConv(); setupSubscribe(); renderAll(); salaatSync();
 /* ---------- Azaan (plays the bundled Bohra azaan while the app is open) ---------- */
@@ -1842,15 +1842,18 @@ function renderQuote() {
   qFull = `<div class="qcard qsheet" style="--af:${af}px;--uf:${uf}px">${hd}${QJ.a && QJ.a[i] ? `<div class="qar" lang="ar" dir="rtl">${esc(QJ.a[i])}</div>` : im("a", 0, "qa")}<div class="qd"></div>${QJ.u && QJ.u[i] ? `<div class="qur" lang="ur" dir="rtl">${esc(QJ.u[i])}</div>` : im("u", 2, "qu")}${en}<div class="qn">${t("qSrc")}${kind ? " · " + kind : ""}</div></div>`;
 }
 
-// a11y for both bottom sheets: while open, the rest of the page is inert (no focus / screen reader), focus moves in and returns on close
-for (const id of ["sheet", "citySheet"]) {
-  const sh = $(id); let back = null;
+// a11y for every hand-built pop-up: while one is open the rest of the page is inert (no focus / screen reader), focus moves in and returns on close
+const DLG = ["apkPrompt", "imgView", "tour", "pushPrompt", "citySheet", "sheet"], DLG_BACK = new Map();   // top-most first (z-order)
+const dlgInert = () => { const top = DLG.map($).find(d => d.classList.contains("on")); [...document.body.children].forEach(el => { if (el.tagName !== "SCRIPT" && !/^(sheetBg|cityBg)$/.test(el.id)) el.inert = !!top && el !== top; }); };
+for (const id of DLG) {
+  const d = $(id);
   new MutationObserver(() => {
-    const on = sh.classList.contains("on"); if (on === !!back) return;
-    [...document.body.children].forEach(el => { if (el !== sh && !/^(sheetBg|cityBg)$/.test(el.id) && el.tagName !== "SCRIPT") el.inert = on; });
-    if (on) { back = document.activeElement || document.body; sh.focus({ preventScroll: true }); } else { const b = back; back = null; if (b && b.focus) b.focus({ preventScroll: true }); }
-  }).observe(sh, { attributes: true, attributeFilter: ["class"] });
+    const on = d.classList.contains("on"); if (on === DLG_BACK.has(d)) return;
+    if (on) { DLG_BACK.set(d, document.activeElement); dlgInert(); (d.hasAttribute("tabindex") ? d : d.querySelector("button") || d).focus({ preventScroll: true }); }
+    else { const b = DLG_BACK.get(d); DLG_BACK.delete(d); dlgInert(); if (b && b !== document.body && b.isConnected && !b.closest("[inert]")) b.focus({ preventScroll: true }); else if (d.contains(document.activeElement)) document.activeElement.blur(); }
+  }).observe(d, { attributes: true, attributeFilter: ["class"] });
 }
+document.addEventListener("keydown", e => { if (e.key === "Escape" && $("imgView").classList.contains("on")) $("imgView").classList.remove("on"); });
 $("sheetX").onclick = () => dismissSheet();
 fetch("eclipses.json").then(r => r.json()).then(a => { a.forEach(e => (ECL[e.d] = ECL[e.d] || []).push(e)); renderMiqUi(); }).catch(() => {});
 fetch("quotes.json").then(r => r.json()).then(q => { QJ = q; renderQuote(); nativeSync(); azAlDraw(); }).catch(() => { $("qCard").hidden = true; });
@@ -2060,7 +2063,7 @@ function tourShow() {
     box.innerHTML = `<div class="ti">${st.i}</div><h4>${t("tr" + st.k + "T")}</h4><p>${t("tr" + st.k + "B")}</p><div class="tf"><div class="dots">${TOUR.map((_, n) => `<i class="${n === tourI ? "on" : ""}"></i>`).join("")}</div>` +
       `${last ? "" : `<button class="g" id="trSkip">${t("tourSkip")}</button>`}${tourI ? `<button class="g" id="trBack">${t("tourBack")}</button>` : ""}<button id="trNext">${last ? t("tourDone") : t("tourNext")}</button></div>`;
     $("trNext").onclick = () => last ? tourEnd() : (tourI++, tourShow()); if ($("trSkip")) $("trSkip").onclick = tourEnd; if ($("trBack")) $("trBack").onclick = () => { tourI--; tourShow(); };
-    tourPlace(); box.style.visibility = "";
+    tourPlace(); box.style.visibility = ""; $("trNext").focus({ preventScroll: true });
   };
   const el = st.sel && document.querySelector(st.sel);
   if (el && !el.closest("nav")) { const r = el.getBoundingClientRect(); if (r.top < 0 || r.bottom > innerHeight - 80) window.scrollTo({ top: Math.max(0, window.scrollY + r.top - 90), behavior: "auto" }); }

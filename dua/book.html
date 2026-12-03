@@ -34,7 +34,7 @@ header b{flex:1;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:
 #backJump{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom) + 16px);transform:translateX(-50%);z-index:6;border:0;border-radius:22px;padding:10px 16px;font:inherit;font-weight:700;background:var(--brand);color:var(--on-brand);box-shadow:0 4px 14px rgba(0,0,0,.25);display:none}
 #msg{text-align:center;color:var(--muted);padding:40px 16px}
 .sheet-bg{position:fixed;inset:0;background:rgba(0,0,0,.4);display:none;z-index:9}
-.sheet{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-radius:18px 18px 0 0;padding:14px 14px calc(18px + env(safe-area-inset-bottom));max-height:75vh;overflow:auto;transform:translateY(100%);transition:transform .22s;z-index:10;max-width:640px;margin:0 auto}
+.sheet [tabindex="0"]:focus-visible{outline:2px solid var(--brand,#8a6d1c);outline-offset:-2px;border-radius:6px}.sheet{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-radius:18px 18px 0 0;padding:14px 14px calc(18px + env(safe-area-inset-bottom));max-height:75vh;overflow:auto;transform:translateY(100%);transition:transform .22s;z-index:10;max-width:640px;margin:0 auto}
 .sheet.on{transform:none}
 .sheet h3{margin:0 0 8px}
 .sheet .grab{width:40px;height:4px;border-radius:2px;background:var(--line);margin:0 auto 8px}
@@ -97,7 +97,7 @@ header b{flex:1;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:
 <div id="pages"><p id="msg">Loading…</p></div>
 <button id="backJump"></button>
 <div class="sheet-bg" id="sbg"></div>
-<div class="sheet" id="sheet"></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Contents" tabindex="-1"></div>
 <script>if(!/[?&]b=(hafti|azam)\b/.test(location.search))document.write('<script src="vendor/pdf.min.js"><\/script>')</script>
 <script src="../i18n.js?v=135"></script>
 <script src="../wakelock.js?v=135"></script>
@@ -502,6 +502,21 @@ $("sheet").onclick = e => {
 })();
 // Hafti: do not start the Dua SW's ~3 MB precache on a first visit (it slows the first pages); an already installed SW still caches viewed pages
 if ("serviceWorker" in navigator && !B.data) navigator.serviceWorker.register("sw.js").catch(() => {});
+
+// a11y: contents sheet is a modal dialog — page behind is inert, focus in/out, Esc closes; clickable div rows get keyboard focus + Enter/Space
+(() => {
+  const sh = $("sheet"), CL = "[data-p]:not(button):not(a):not(canvas),.ph,.xp:not(button),[data-bx]:not(button),[data-off]:not(button)";
+  let back = null;
+  const mark = () => sh.querySelectorAll(CL).forEach(el => { if (!el.hasAttribute("tabindex")) { el.tabIndex = 0; el.setAttribute("role", "button"); } });
+  new MutationObserver(ms => {
+    mark();
+    const on = sh.classList.contains("on"); if (on === !!back) return;
+    [...document.body.children].forEach(el => { if (el !== sh && el.id !== "sbg" && el.tagName !== "SCRIPT") el.inert = on; });
+    if (on) { back = document.activeElement || document.body; sh.focus({ preventScroll: true }); } else { const b = back; back = null; if (b && b !== document.body && b.isConnected) b.focus({ preventScroll: true }); }
+  }).observe(sh, { attributes: true, attributeFilter: ["class"], childList: true, subtree: true });
+  sh.addEventListener("keydown", e => { if ((e.key === "Enter" || e.key === " ") && e.target !== sh && e.target.matches(CL)) { e.preventDefault(); e.target.click(); } });
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && sh.classList.contains("on")) closeSheet(); });
+})();
 </script>
 </body>
 </html>

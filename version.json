@@ -1,6 +1,19 @@
 {
- "v": 297,
+ "v": 298,
  "history": [
+  {
+   "v": 298,
+   "date": "2026-12-03",
+   "en": [
+    "All pop-ups (notifications, update, tour, image viewer, book contents) now work properly with screen readers and keyboards."
+   ],
+   "gu": [
+    "બધા પૉપ-અપ (નોટિફિકેશન, અપડેટ, ટૂર, ફોટો, પુસ્તકની અનુક્રમણિકા) હવે સ્ક્રીન રીડર અને કીબોર્ડ સાથે બરાબર ચાલે છે."
+   ],
+   "hi": [
+    "Saare popup (notification, update, tour, photo, kitab ki fehrist) ab screen reader aur keyboard ke saath sahi chalte hain."
+   ]
+  },
   {
    "v": 297,
    "date": "2026-12-03",
