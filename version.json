@@ -1,6 +1,19 @@
 {
- "v": 305,
+ "v": 306,
  "history": [
+  {
+   "v": 306,
+   "date": "2026-12-04",
+   "en": [
+    "The app-update pop-up no longer closes when you tap outside it."
+   ],
+   "gu": [
+    "એપ અપડેટનું પૉપ-અપ હવે બહાર ટૅપ કરવાથી બંધ નહીં થાય."
+   ],
+   "hi": [
+    "App update wala popup ab bahar tap karne se band nahi hoga."
+   ]
+  },
   {
    "v": 305,
    "date": "2026-12-03",
