@@ -1,6 +1,22 @@
 {
- "v": 315,
+ "v": 316,
  "history": [
+  {
+   "v": 316,
+   "date": "2026-12-04",
+   "en": [
+    "Friday Reminder: tap an item to tick it as done (tap again to untick). Ticks reset every Friday.",
+    "About now shows the developer's name and email."
+   ],
+   "gu": [
+    "જુમ્મા રિમાઇન્ડર: કામ થઈ જાય તો તેના પર ટેપ કરીને ટિક કરો (ફરી ટેપ કરવાથી ટિક હટે). દરેક જુમ્માએ ટિક નવા થાય છે.",
+    "About માં હવે ડેવલપરનું નામ અને ઇમેઇલ છે."
+   ],
+   "hi": [
+    "Friday Reminder: kaam ho jaaye to us par tap karke tick karo (dobara tap se tick hatega). Har Friday tick naye ho jaate hain.",
+    "About me ab developer ka naam aur email hai."
+   ]
+  },
   {
    "v": 315,
    "date": "2026-12-04",

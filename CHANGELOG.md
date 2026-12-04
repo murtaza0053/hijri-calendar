@@ -102,6 +102,11 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-04
 
+**v316**
+
+- Friday Reminder: tap an item to tick it as done (tap again to untick). Ticks reset every Friday.
+- About now shows the developer's name and email.
+
 **v315**
 
 - The header is plain again: the gold line under it has been removed.
