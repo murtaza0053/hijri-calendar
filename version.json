@@ -1,6 +1,22 @@
 {
- "v": 316,
+ "v": 317,
  "history": [
+  {
+   "v": 317,
+   "date": "2026-12-04",
+   "en": [
+    "Faint grape bunches in your theme colour now sit behind the header.",
+    "Friday Reminder ticks are a simple ✔: light when not done, dark when done."
+   ],
+   "gu": [
+    "હેડરની પાછળ હવે તમારી થીમના રંગમાં આછા દ્રાક્ષના ઝૂમખા છે.",
+    "જુમ્મા રિમાઇન્ડરના ટિક હવે સાદા ✔ છે: બાકી હોય તો આછા, થઈ જાય તો ઘાટા."
+   ],
+   "hi": [
+    "Header ke peeche ab theme ke rang me halke angoor ke guchhe hain.",
+    "Friday Reminder ke tick ab simple ✔ hain: baaki ho to halka, ho gaya to gehra."
+   ]
+  },
   {
    "v": 316,
    "date": "2026-12-04",

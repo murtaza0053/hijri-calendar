@@ -102,6 +102,11 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-04
 
+**v317**
+
+- Faint grape bunches in your theme colour now sit behind the header.
+- Friday Reminder ticks are a simple ✔: light when not done, dark when done.
+
 **v316**
 
 - Friday Reminder: tap an item to tick it as done (tap again to untick). Ticks reset every Friday.

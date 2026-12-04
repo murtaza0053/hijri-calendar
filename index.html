@@ -23,9 +23,9 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://murtaza0053.github.io/hijri-calendar/og-image.png">
-<link rel="stylesheet" href="themes.css?v=316">
-<script src="theme-init.js?v=316"></script>
-<script src="nozoom.js?v=316"></script>
+<link rel="stylesheet" href="themes.css?v=317">
+<script src="theme-init.js?v=317"></script>
+<script src="nozoom.js?v=317"></script>
 <style>
 
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -34,6 +34,9 @@ html{touch-action:manipulation}
 body{padding:env(safe-area-inset-top) 0 calc(80px + env(safe-area-inset-bottom));min-height:100vh}
 .ar{font-family:"Geeza Pro","Noto Naskh Arabic","Traditional Arabic",serif}
 header.top{background:var(--hdr);color:var(--hdr-ink);padding:14px 0 0}
+/* faint silhouette grape bunches behind the header (tools/make-grapes-bg.py), in the theme gold */
+header.top{position:relative;overflow:hidden}header.top>*{position:relative;z-index:1}
+header.top::before{content:"";position:absolute;inset:0;background:var(--hdr-gold);opacity:.12;pointer-events:none;-webkit-mask:url(quotes/grapes-bg.webp) center/cover no-repeat;mask:url(quotes/grapes-bg.webp) center/cover no-repeat}
 .top .hd{display:flex;justify-content:space-between;align-items:flex-end;padding:4px 18px 12px;gap:10px}
 .top .wdn{font-size:11px;letter-spacing:.14em;text-transform:uppercase;opacity:.8}
 .top .big{font-size:44px;font-weight:600;line-height:1;color:var(--hdr-gold,var(--gold));font-variant-numeric:tabular-nums;margin:2px 0}
@@ -108,7 +111,7 @@ table.cal{width:100%;border-collapse:separate;border-spacing:2px;table-layout:fi
 .mrow .tt .sub{font-size:11px;color:var(--muted)}
 .legend{display:flex;gap:12px;flex-wrap:wrap;font-size:11px;color:var(--muted);margin-top:6px;justify-content:center}
 h3{margin:4px 0 8px;font-size:15px}
-.frc{padding:12px 14px}#friCard{padding:11px 14px;cursor:pointer}.frc .fh{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}.frc .fh b{font-size:15px}.frc .fs{font-size:12px;color:var(--brand);font-weight:600}.frc .fk{font-size:12px;color:var(--muted);margin:10px 0 5px}.frc .fr{display:grid;grid-template-columns:1fr 1fr;gap:8px}.frc .c{display:flex;align-items:center;gap:8px;min-height:42px;background:var(--chip);border-radius:12px;padding:8px 11px;font-size:13.5px;line-height:1.25;color:var(--ink);text-decoration:none}.frc button.c{border:0;font:inherit;text-align:left;width:100%;cursor:pointer}.frc .ckb{border:0;background:none;padding:0;margin:-8px 0 -8px -4px;min-width:30px;min-height:42px;display:flex;align-items:center;justify-content:center;cursor:pointer}.frc .ck{font-style:normal;flex:none;width:20px;height:20px;border-radius:50%;border:2px solid var(--brand);display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;color:var(--on-brand)}.frc .ck.on{background:var(--brand)}.frc .dn span,.frc .dn a{text-decoration:line-through;opacity:.6}.frc .c a{color:var(--brand);font-weight:600;text-decoration:none;flex:1;display:flex;align-items:center;min-height:26px}.frc .c a::after{content:"›";margin-left:auto;color:var(--muted);font-size:16px}.frc .fd{font-size:13px;color:var(--muted);margin-top:10px}
+.frc{padding:12px 14px}#friCard{padding:11px 14px;cursor:pointer}.frc .fh{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}.frc .fh b{font-size:15px}.frc .fs{font-size:12px;color:var(--brand);font-weight:600}.frc .fk{font-size:12px;color:var(--muted);margin:10px 0 5px}.frc .fr{display:grid;grid-template-columns:1fr 1fr;gap:8px}.frc .c{display:flex;align-items:center;gap:8px;min-height:42px;background:var(--chip);border-radius:12px;padding:8px 11px;font-size:13.5px;line-height:1.25;color:var(--ink);text-decoration:none}.frc button.c{border:0;font-family:inherit;text-align:left;width:100%;cursor:pointer}.frc .ckb{border:0;background:none;padding:0;margin:-8px 0 -8px -4px;min-width:30px;min-height:42px;display:flex;align-items:center;justify-content:center;cursor:pointer}.frc .ck{font-style:normal;flex:none;width:16px;text-align:center;font-weight:700;color:var(--muted);opacity:.35}.frc .ck.on{color:var(--brand);opacity:1}.frc .dn span,.frc .dn a{text-decoration:line-through;opacity:.6}.frc .c a{color:var(--brand);font-weight:600;text-decoration:none;flex:1;display:flex;align-items:center;min-height:26px}.frc .c a::after{content:"›";margin-left:auto;color:var(--muted);font-size:16px}.frc .fd{font-size:13px;color:var(--muted);margin-top:10px}
 .mq{padding:8px 0;border-top:1px solid var(--line)}
 .mq:first-of-type{border-top:0}
 .mq .t{font-weight:600}
@@ -825,10 +828,10 @@ html.ui-modern #modeSet,html.ui-modern h3[data-i18n=modeH]{display:none}   /* Mo
 <div class="sheet-bg" id="sheetBg"></div>
 <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Details" tabindex="-1"><button class="sr-only" id="sheetX" aria-label="Close">×</button><div class="grab"></div><div id="sheetBody"></div></div>
 
-<script src="hijri.js?v=316"></script>
-<script src="i18n.js?v=316"></script>
-<script src="cities.js?v=316"></script>
-<script src="haptic.js?v=316"></script>
+<script src="hijri.js?v=317"></script>
+<script src="i18n.js?v=317"></script>
+<script src="cities.js?v=317"></script>
+<script src="haptic.js?v=317"></script>
 <script>
 "use strict";
 
@@ -1283,7 +1286,7 @@ function renderFri() {
 const FRI = [["Cutting nails"], ["Do Gusul"], ["Wear nice cloth"], ["Apply Ittar"], ["Imamat si Namaz"], ["Dua-e-Kaamil", "dua/"], ["Suratul Kehaf", "dua/quran.html?s=18"], ["Qardan Hasana"]];
 function openFri() {   // bottom sheet, same as the quote card; also opened by the Friday notification (#fri). Ticks are kept for today only.
   const day = ymd(todayIn()), got = store.get("friDone", {}), done = got.d === day ? got.l : [];
-  const cell = ([l, h]) => { const on = done.includes(l), ck = `<i class="ck${on ? " on" : ""}">${on ? "✔" : ""}</i>`;
+  const cell = ([l, h]) => { const on = done.includes(l), ck = `<i class="ck${on ? " on" : ""}">✔</i>`;
     return h ? `<div class="c${on ? " dn" : ""}"><button class="ckb" data-fk="${l}" aria-pressed="${on}" aria-label="${l}">${ck}</button><a href="${h}">${l}</a></div>`
       : `<button class="c${on ? " dn" : ""}" data-fk="${l}" aria-pressed="${on}">${ck}<span>${l}</span></button>`; };
   $("sheetBody").innerHTML = `<div class="frc" style="padding:2px 0 8px"><div style="font-size:20px;font-weight:700;text-align:center;margin-bottom:4px">🕌 Friday Reminder</div>
@@ -1675,7 +1678,7 @@ document.addEventListener("keydown", e => {
   setInterval(() => { if (bar.classList.contains("on")) fill(); }, 30000);
   window.addEventListener("hashchange", upd); document.addEventListener("click", () => setTimeout(upd, 50));
 })();
-const APP_V = 316, APP_VERSION = vName(APP_V) + " (2026-12-04)";
+const APP_V = 317, APP_VERSION = vName(APP_V) + " (2026-12-04)";
 applyStatic(); applyTheme(); setupConv(); setupSubscribe(); renderAll(); salaatSync();
 /* ---------- Azaan (plays the bundled Bohra azaan while the app is open) ---------- */
 const AZ = [["faj", "tFajr", 1], ["zaw", "azZohr", 3], ["mag", "tMaghrib", 6]];
