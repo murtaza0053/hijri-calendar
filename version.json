@@ -3847,5 +3847,9 @@
  "android": {
   "code": 23,
   "name": "2.12"
+ },
+ "rn": {
+  "v": "1.32.0",
+  "url": "https://github.com/murtaza0053/hijri-calendar/releases"
  }
 }
