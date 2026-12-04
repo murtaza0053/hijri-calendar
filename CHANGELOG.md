@@ -102,6 +102,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-04
 
+**v313**
+
+- Cleaner header: the grapevine drawing behind the date and timings has been removed so everything reads clearly.
+
 **v312**
 
 - The header corners now have a fine line drawing of a grapevine in your theme colour.
