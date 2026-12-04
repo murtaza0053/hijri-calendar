@@ -102,6 +102,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-04
 
+**v318**
+
+- The grape drawing behind the header is smaller, so more grape bunches show.
+
 **v317**
 
 - Faint grape bunches in your theme colour now sit behind the header.
