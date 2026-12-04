@@ -1,6 +1,19 @@
 {
- "v": 319,
+ "v": 320,
  "history": [
+  {
+   "v": 320,
+   "date": "2026-12-04",
+   "en": [
+    "Settings → About now shows a short description of the app and its version."
+   ],
+   "gu": [
+    "સેટિંગ્સ → માહિતીમાં હવે એપનું ટૂંકું વર્ણન અને વર્ઝન દેખાય છે."
+   ],
+   "hi": [
+    "Settings → About me ab app ka short description aur version dikhta hai."
+   ]
+  },
   {
    "v": 319,
    "date": "2026-12-04",
