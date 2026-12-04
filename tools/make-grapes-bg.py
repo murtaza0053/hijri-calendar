@@ -5,7 +5,7 @@ shows it faintly. Out: quotes/grapes-bg.webp (PWA) and, if the RN repo is next d
 import math, os, random
 from PIL import Image, ImageDraw
 
-S, W, H = 3, 1000, 600          # about the shape of a phone header, drawn at 3x then reduced
+S, W, H = 3, 1200, 600          # 2:1, drawn at 3x then reduced
 m = Image.new("L", (W * S, H * S), 0)
 d = ImageDraw.Draw(m)
 rnd = random.Random(7)
@@ -59,10 +59,11 @@ def cluster(cx, top, r, rows, lead, tilt=0.0):
     tendril(cx + 8, top - 26, -1.1, lead * 1.2, 1)
     bunch(cx, top, r, rows, tilt)
 
-# many smallish bunches in two staggered rows
-ROWS = ((4, 5, 5, 4, 3, 2, 1), (4, 4, 5, 4, 3, 2, 1))
-for x in (125, 375, 625, 875): cluster(x + rnd.randint(-12, 12), 55 + rnd.randint(-8, 8), 11, ROWS[0], 52, rnd.uniform(-.06, .06))
-for x in (0, 250, 500, 750, 1000): cluster(x + rnd.randint(-12, 12), 345 + rnd.randint(-8, 8), 11, ROWS[1], 52, rnd.uniform(-.06, .06))
+# one large bunch on the right, a smaller one on the left, a lone leaf and tendril between them
+cluster(1010, 150, 17, (6, 7, 7, 6, 6, 5, 4, 3, 2, 1), 90, .05)
+cluster(170, 260, 13, (5, 6, 5, 5, 4, 3, 2, 1), 66, -.05)
+leaf(600, 520, 55, -1.9)
+tendril(640, 470, -.4, 120, -1)
 
 m = m.resize((W, H), Image.LANCZOS)
 img = Image.new("RGBA", (W, H), (255, 255, 255, 0)); img.putalpha(m)
