@@ -27,8 +27,8 @@ a{color:#f0cb6a}
 <main>
 <img class="logo" src="icons/icon-512.png" alt="">
 <h1>Mumin <span style="font-size:15px;color:#d8c58a">beta</span></h1>
-<p class="sub">New Android app (test build) · v1.32.0</p>
-<a class="btn" href="https://github.com/murtaza0053/hijri-calendar/releases/download/rn-v1.32.0/mumin-rn.apk">⬇ Download test APK</a>
+<p class="sub">New Android app (test build) · <span id="ver">v1.33.0</span></p>
+<a class="btn" id="dl" href="https://github.com/murtaza0053/hijri-calendar/releases/download/rn-v1.33.0/mumin-rn.apk">⬇ Download test APK</a>
 <small>APK · about 52 MB · Android 7+</small>
 <div class="card"><h2>Install on Android</h2><ol>
 <li>Tap Download, then open the file.</li>
@@ -37,5 +37,7 @@ a{color:#f0cb6a}
 <div class="card"><h2>Note</h2>
 This is a test build. It installs next to the current Mumin app (it does not replace it). The stable app is on the <a href="download.html">main download page</a>.</div>
 </main>
+<script>// always the newest RN APK (version.json rn {v,url}, set with each release)
+fetch("version.json?t=" + Date.now()).then(r => r.json()).then(j => { if (j.rn && j.rn.url) { dl.href = j.rn.url; ver.textContent = "v" + j.rn.v; } }).catch(() => {});</script>
 </body>
 </html>
