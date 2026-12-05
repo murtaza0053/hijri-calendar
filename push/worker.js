@@ -61,7 +61,8 @@ const TXT = {
   hi: { sih: "Sihori", faj: "Fajr", fe: "Fajr end", zaw: "Zawaal", ze: "Zohr end", ae: "Asr end", mag: "Maghrib", nis: "Nisful Layl", now: "{n} ka waqt ho gaya.", soon: "{n} me {m} minute baaki.",
         rozi: "📖 Rozi amal: Surat {s}", roziB: "Hijri {d} — rozi me barakat ke liye ek baar padho.", tas: "📿 Aaj ki tasbeeh", tasB: "{t} — 100 baar.",
         sdq: "🤲 Aaj ka sadaqah", sdqB: "Aaj sadaqah do: {i}.", miq: "🕌 Miqaat", miqN: "🌙 Aaj raat: {t}", miqT: "📅 Kal: {t}", miq2: "📅 2 din baad: {t}", wsq: "🌙 Washeq raat {n} din me", wsqB: "{t} — {d}. Taiyari ka waqt.", left30: "30 minute baaki.", endedB: "{n} — waqt khatam ho gaya.",
-        qt: "✨ Aaj ka quote ✨", qtG: "Raudat Hidayaat ka aaj ka quote padhne ke liye Mumin kholo.", kum: "🌙 Shab-e-Juma", kumB: "Aaj raat, Maghrib ke baad: Dua e Kumail padho.", test: "🔔 Alerts on hain", testB: "Is device par aapko Salaat aur amal ke alerts milenge." }
+        qt: "✨ Aaj ka quote ✨", qtG: "Raudat Hidayaat ka aaj ka quote padhne ke liye Mumin kholo.", kum: "🌙 Shab-e-Juma", kumB: "Aaj raat, Maghrib ke baad: Dua e Kumail padho.", test: "🔔 Alerts on hain", testB: "Is device par aapko Salaat aur amal ke alerts milenge." },
+  ld: { sih: "سحوري", faj: "فجر", fe: "فجر نو آخر", zaw: "زوال", ze: "ظهر نو آخر", ae: "عصر نو آخر", mag: "مغرب", nis: "نصف الليل", now: "{n} نو وقت تھيو.", soon: "{m} منٹ ما {n}.", rozi: "📖 روزي عمل: سورة {s}", roziB: "هجري {d} — روزي ما بركة واسطے ايك وار پڑھو.", tas: "📿 آج ني تسبيح", tasB: "{t} — 100 وار.", sdq: "🤲 آج نو صدقة", sdqB: "آج صدقة آپو: {i}.", miq: "🕌 ميقات", miqN: "🌙 آج رات: {t}", miqT: "📅 كال: {t}", miq2: "📅 2 دن پچھي: {t}", wsq: "🌙 واشق رات {n} دن ما", wsqB: "{t} — {d}. تياري نو وقت.", left30: "30 منٹ باقي.", endedB: "{n} — وقت پورو تھيو.", qt: "✨ آج نو قول ✨", qtG: "روضة الهداية نو آج نو قول پڑھوا واسطے Mumin كھولو.", kum: "🌙 شب جمعة", kumB: "آج رات، مغرب پچھي: دعاء كميل پڑھو.", test: "🔔 ياد ديهاني چالو چھے", testB: "تمنے آ ڈيوائس پر صلاة انے عمل ني ياد ديهاني ملشے." }
 };
 const ROZI = [[2, "Yaseen"], [3, "ar-Rahman"], [4, "al-Waqiah"], [5, "al-Hashr"], [6, "al-Jumuah"], [7, "al-Jinn"]];
 const WEEK = ["Iyyaka Na'budu Wa Iyyaka Nasta'een", "Ya Ghafoor, Ya Raheem", "SubhanAllahi wal Hamdu Lillah", "Ya Rahman, Ya Raheem", "HasbunAllahu Wa Ni'mal Wakeel", "Ya Zal Jalali Wal Ikram", "Ya Hayyu, Ya Qayyum"];
@@ -162,7 +163,7 @@ async function handle(req, env) {
     const sub = b.subscription || {}, k = sub.keys || {};
     if (!okEndpoint(sub.endpoint) || !k.p256dh || !k.auth) return json(req, { error: "subscription" }, 400);
     const lat = +b.lat, lng = +b.lng; if (!(Math.abs(lat) <= 90 && Math.abs(lng) <= 180)) return json(req, { error: "location" }, 400);
-    const id = await sha(sub.endpoint), tz = String(b.tz || "UTC").slice(0, 60), city = String(b.city || "").slice(0, 60), lang = ["en", "gu", "hi"].includes(b.lang) ? b.lang : "en";
+    const id = await sha(sub.endpoint), tz = String(b.tz || "UTC").slice(0, 60), city = String(b.city || "").slice(0, 60), lang = ["en", "gu", "hi", "ld"].includes(b.lang) ? b.lang : "en";
     try { new Intl.DateTimeFormat("en", { timeZone: tz }); } catch { return json(req, { error: "tz" }, 400); }
     await env.DB.prepare("INSERT INTO subs(id,endpoint,p256dh,auth,prefs,lat,lng,tz,city,lang,created,last_tick) VALUES(?,?,?,?,?,?,?,?,?,?,?,?) ON CONFLICT(id) DO UPDATE SET p256dh=excluded.p256dh,auth=excluded.auth,prefs=excluded.prefs,lat=excluded.lat,lng=excluded.lng,tz=excluded.tz,city=excluded.city,lang=excluded.lang")
       .bind(id, sub.endpoint, k.p256dh, k.auth, JSON.stringify(cleanPrefs(b.prefs)), lat, lng, tz, city, lang, Date.now(), Math.floor(Date.now() / 60000) * 60000).run();
