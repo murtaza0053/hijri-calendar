@@ -154,3 +154,7 @@ body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 input,textarea,[contenteditable]{-webkit-user-select:text;user-select:text;-webkit-touch-callout:default}
 button,[role=button],nav.tabs a,.chip{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 @media (pointer:coarse){input:not([type=range]):not([type=checkbox]):not([type=radio]):not([type=file]),select,textarea{font-size:16px}}
+
+/* Lisan ud-Dawat (lang "ld"): keep the layout, but let every text block take its direction from its own text,
+   so Lisan lines run right-to-left (and right-aligned where text-align is start) while numbers/English stay LTR */
+html.ld :where(p,div,span,b,i,small,h1,h2,h3,h4,li,label,button,a,td,th,summary,strong,em){unicode-bidi:plaintext}

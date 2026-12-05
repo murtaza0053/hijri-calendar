@@ -100,6 +100,13 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ## Web app
 
+### 2026-12-06
+
+**v321**
+
+- New language: Lisan ud-Dawat (Settings → Language). Text runs right-to-left; corrections welcome.
+- Miqaat reminder now also comes 2 days before, at 8 in the morning.
+
 ### 2026-12-04
 
 **v320**

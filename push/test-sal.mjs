@@ -22,3 +22,6 @@ const miq = {}; for (const [k, v] of miqRows) miq[k] = JSON.parse(v.data);
 const sm = { ...s, prefs: JSON.stringify({ miq: 1, t: { miq: "20:00" } }) }; let mq = 0;
 for (let d = 0; d < 60; d++) { const w = Date.UTC(2026, 10, 26) - 19800000 + d * 864e5 + 20 * 3600e3; for (const e of dueEvents(sm, w, cache, miq)) { mq++; if (mq <= 6) console.log(new Date(w + 19800000).toISOString().slice(0, 10), e.title, "|", e.body); } }
 console.log("miqaat months loaded:", miqRows.size, "alerts in 60 days:", mq, mq > 0 ? "PASS" : "FAIL");
+// 08:00 two days before
+let m2 = 0; for (let d = 0; d < 60; d++) { const w = Date.UTC(2026, 10, 26) - 19800000 + d * 864e5 + 8 * 3600e3; for (const e of dueEvents(sm, w, cache, miq)) if (e.tag === "miq-2d") { m2++; if (m2 <= 3) console.log(new Date(w + 19800000).toISOString().slice(0, 10), "08:00", e.title, "|", e.body); } }
+console.log("2-day morning alerts in 60 days:", m2, m2 > 0 ? "PASS" : "FAIL");
