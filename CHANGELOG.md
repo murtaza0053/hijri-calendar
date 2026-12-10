@@ -102,6 +102,11 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-10
 
+**v323**
+
+- Ziyarat: the mannat taken at each mazaar and with each Dai (from a community blog) is now shown.
+- Quote of the day: 23 more Hadees and Kalaam added from the book (now 97 Hadees + 100 Kalaam).
+
 **v322**
 
 - Quote of the day: Hadees and Kalaam now come in a shuffled mix. A quote comes back only after all the others have been shown.

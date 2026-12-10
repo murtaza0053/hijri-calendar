@@ -36,6 +36,28 @@
     32,
     33,
     48
+   ],
+   "mannat": [
+    {
+     "w": "Syedna Jalal Shamshuddin",
+     "t": "studies"
+    },
+    {
+     "w": "Maulana Aminji bin Jalal Saheb",
+     "t": "memory - for children who cannot retain their lessons"
+    },
+    {
+     "w": "Sutuk Bibi Saheba",
+     "t": "areca nut (supari) is offered, for a lost item to be found"
+    },
+    {
+     "w": "Maulai Yusufji Tayyebji Saheb",
+     "t": "marriage"
+    },
+    {
+     "w": "Maulai Khwaja Mohammed bin Ishaq, Kalupur (Maula Shaikh Saheb)",
+     "t": "easy delivery - water rinsed off the chain is given to drink"
+    }
    ]
   },
   {
@@ -48,7 +70,13 @@
    "address": "GANJ E SHAHID SAHEB DARGAH 511,Shukrawar Bazaar, Bhingar, Ahmednagar, Maharashtra 414002",
    "phone": "+91 94059 25253",
    "maps": "https://www.google.com/maps/search/?api=1&query=Mazaar%20Ganj%20E%20Shohada%2C%20GANJ%20E%20SHAHID%20SAHEB%20DARGAH%20511%2CShukrawar%20Bazaar%2C%20Bhingar%2C%20Ahmednagar%2C%20Maharashtra%20414002",
-   "src": "https://zaereen.com/ahmednagar-mazaar/mazaar-ganj-e-shohada"
+   "src": "https://zaereen.com/ahmednagar-mazaar/mazaar-ganj-e-shohada",
+   "mannat": [
+    {
+     "w": "Ganje Shohoda",
+     "t": "passport, children, marriage, visa, livelihood"
+    }
+   ]
   },
   {
    "id": "amreli-mazaar__mazar-e-jafari-amreli",
@@ -111,6 +139,12 @@
     41,
     0,
     0
+   ],
+   "mannat": [
+    {
+     "w": "Syedi Hakimuddin Maula",
+     "t": "memorising the Quran"
+    }
    ]
   },
   {
@@ -137,7 +171,13 @@
    "address": "E MAISAHEBA, DARGAH, HAJIANI DARGAH, VRR3+VFX ,MAZAR, Dandi, Gujarat 396439",
    "phone": "+91 26372 23214",
    "maps": "https://www.google.com/maps/search/?api=1&query=Mazaar%20E%20Maisaheba%20Dandi%2C%20E%20MAISAHEBA%2C%20DARGAH%2C%20HAJIANI%20DARGAH%2C%20VRR3%2BVFX%20%2CMAZAR%2C%20Dandi%2C%20Gujarat%20396439",
-   "src": "https://zaereen.com/dandi-mazaar/mazaar-e-maisaheba-dandi"
+   "src": "https://zaereen.com/dandi-mazaar/mazaar-e-maisaheba-dandi",
+   "mannat": [
+    {
+     "w": "Maisaheb (Navsari)",
+     "t": "for children - an egg is offered"
+    }
+   ]
   },
   {
    "id": "delmal-mazaar__mazaar-e-hasani-hasanpeer",
@@ -151,7 +191,17 @@
    "address": "Hasanfeer Saheb Dargah, P.O. - Delmal,  Taluka -  Chanasma,  Dist. - Patan (Gujarat)  384230",
    "phone": "+91 78620 77052",
    "maps": "https://www.google.com/maps/search/?api=1&query=Mazaar%20E%20Hasani%20Hasanpeer%2C%20Hasanfeer%20Saheb%20Dargah%2C%20P.O.%20-%20Delmal%2C%20%20Taluka%20-%20%20Chanasma%2C%20%20Dist.%20-%20Patan%20%28Gujarat%29%20%20384230",
-   "src": "https://zaereen.com/delmal-mazaar/mazaar-e-hasani-hasanpeer"
+   "src": "https://zaereen.com/delmal-mazaar/mazaar-e-hasani-hasanpeer",
+   "mannat": [
+    {
+     "w": "Syedi Hasanpeer Shaheed",
+     "t": "foot / leg ailments"
+    },
+    {
+     "w": "Mujpur (near Delmal), the 7 Shuhada",
+     "t": "epilepsy - a cloth and a coconut are offered"
+    }
+   ]
   },
   {
    "id": "dongaon-mazaar__mazar-e-moulai-nooruddin-dongam",
@@ -165,7 +215,13 @@
    "address": "MAZAR-E-MOULAYA NOORUDDIN SAHEB DARGAH SHAREEF, DONGAON, TALUKA-AMBAD, DISTRICT-JALNA, MAHARASHTRA,MUMBAI-431121",
    "phone": "+91 9131535331",
    "maps": "https://www.google.com/maps/search/?api=1&query=Mazar%20e%20Moulai%20Nooruddin%20Dongam%2C%20MAZAR-E-MOULAYA%20NOORUDDIN%20SAHEB%20DARGAH%20SHAREEF%2C%20DONGAON%2C%20TALUKA-AMBAD%2C%20DISTRICT-JALNA%2C%20MAHARASHTRA%2CMUMBAI-431121",
-   "src": "https://zaereen.com/dongaon-mazaar/mazar-e-moulai-nooruddin-dongam"
+   "src": "https://zaereen.com/dongaon-mazaar/mazar-e-moulai-nooruddin-dongam",
+   "mannat": [
+    {
+     "w": "Maula Nooruddin Saheb",
+     "t": "livelihood - a cloth covered with coins is offered"
+    }
+   ]
   },
   {
    "id": "galiakot-mazaar__mazar-e-fakhri",
@@ -181,7 +237,13 @@
    "address": "G2J9+9J3, Galiakot, Rajasthan 314026",
    "phone": "+91 29662 30052",
    "maps": "https://www.google.com/maps/search/?api=1&query=Mazar%20E%20Fakhri%2C%20G2J9%2B9J3%2C%20Galiakot%2C%20Rajasthan%20314026",
-   "src": "https://zaereen.com/galiakot-mazaar/mazar-e-fakhri"
+   "src": "https://zaereen.com/galiakot-mazaar/mazar-e-fakhri",
+   "mannat": [
+    {
+     "w": "Syedi Fakhruddin Shaheed Maula",
+     "t": "passport and documents"
+    }
+   ]
   },
   {
    "id": "godhra-mazaar__mazaar-e-syedi-ismailji-shaheed",
@@ -227,7 +289,17 @@
    "address": "saifee tower, Nageshwar, Zakavi Mohalla, Nageshwar Colony, Jamnagar, Gujarat 361001",
    "phone": "+91 28826 74452",
    "maps": "https://www.google.com/maps/search/?api=1&query=Mazar%20E%20Badri%20Jamnagar%2C%20saifee%20tower%2C%20Nageshwar%2C%20Zakavi%20Mohalla%2C%20Nageshwar%20Colony%2C%20Jamnagar%2C%20Gujarat%20361001",
-   "src": "https://zaereen.com/jamnagar-mazaar/mazar-e-badri-jamnagar"
+   "src": "https://zaereen.com/jamnagar-mazaar/mazar-e-badri-jamnagar",
+   "mannat": [
+    {
+     "w": "Syedi Shaikh Adam Safiyuddin",
+     "t": "eye problems"
+    },
+    {
+     "w": "Syedna Ismail Badruddin (Mohta Bawaji Saheb)",
+     "t": "fever"
+    }
+   ]
   },
   {
    "id": "kalavad-mazaar__mazar-e-ganipir-shahid",
@@ -244,7 +316,13 @@
    "address": "MAULAI GANIPIR SAHEB DARGAH  MURILA,KALAWAD- 361160",
    "phone": "+91 89800 71853",
    "maps": "https://www.google.com/maps/search/?api=1&query=Mazar%20E%20Ganipir%20Shahid%2C%20MAULAI%20GANIPIR%20SAHEB%20DARGAH%20%20MURILA%2CKALAWAD-%20361160",
-   "src": "https://zaereen.com/kalavad-mazaar/mazar-e-ganipir-shahid"
+   "src": "https://zaereen.com/kalavad-mazaar/mazar-e-ganipir-shahid",
+   "mannat": [
+    {
+     "w": "Mulla Ghaniphir Saheb",
+     "t": "children and livelihood"
+    }
+   ]
   },
   {
    "id": "kamlapur-mazaar__mazar-e-syedi-aliji-shaheed",
@@ -258,7 +336,13 @@
    "address": "Mazar Syedi Aliji Shaheed Dist. -  Dewas Kamlapur. 455227",
    "phone": "+91 8871365253",
    "maps": "https://www.google.com/maps/search/?api=1&query=Mazar%20E%20Syedi%20Aliji%20Shaheed%2C%20Mazar%20Syedi%20Aliji%20Shaheed%20Dist.%20-%20%20Dewas%20Kamlapur.%20455227",
-   "src": "https://zaereen.com/kamlapur-mazaar/mazar-e-syedi-aliji-shaheed"
+   "src": "https://zaereen.com/kamlapur-mazaar/mazar-e-syedi-aliji-shaheed",
+   "mannat": [
+    {
+     "w": "Ali bin Shaheed",
+     "t": "marriage"
+    }
+   ]
   },
   {
    "id": "kapadvanj-mazaar__mazar-e-syedi-khoj-bin-malak-sahab",
@@ -274,7 +358,17 @@
    "address": "23Q6+6PX, Sultanpur, Gujarat 387620",
    "phone": "",
    "maps": "https://www.google.com/maps/search/?api=1&query=Mazar%20E%20Syedi%20Khoj%20Bin%20Malak%20Sahab%2C%2023Q6%2B6PX%2C%20Sultanpur%2C%20Gujarat%20387620",
-   "src": "https://zaereen.com/kapadvanj-mazaar/mazar-e-syedi-khoj-bin-malak-sahab"
+   "src": "https://zaereen.com/kapadvanj-mazaar/mazar-e-syedi-khoj-bin-malak-sahab",
+   "mannat": [
+    {
+     "w": "Syedi Khojbin Malik Saheb",
+     "t": "marriage; for something lost"
+    },
+    {
+     "w": "Bobra Motamji",
+     "t": "for a child who does not learn to speak"
+    }
+   ]
   },
   {
    "id": "khambhat-mazaar__mazaar-e-maulaya-ahmed-saheb",
@@ -345,6 +439,12 @@
     52,
     0,
     0
+   ],
+   "mannat": [
+    {
+     "w": "Sakina Ben Saheb",
+     "t": "cough - salawat is recited over chickpeas"
+    }
    ]
   },
   {
@@ -357,7 +457,13 @@
    "address": "MAZAR-E-RANI BAI SAHEBA, OUTSIDE NADIWALA NAKA,  MUNDRA,  KUTCH. PIN CODE - 370421",
    "phone": "+91 82098 36351",
    "maps": "https://www.google.com/maps/search/?api=1&query=Mazaar%20E%20Rani%20Baisaheba%20Mundra%2C%20MAZAR-E-RANI%20BAI%20SAHEBA%2C%20OUTSIDE%20NADIWALA%20NAKA%2C%20%20MUNDRA%2C%20%20KUTCH.%20PIN%20CODE%20-%20370421",
-   "src": "https://zaereen.com/mundra-mazaar/mazaar-e-rani-baisaheba-mundra"
+   "src": "https://zaereen.com/mundra-mazaar/mazaar-e-rani-baisaheba-mundra",
+   "mannat": [
+    {
+     "w": "Rani Aisaheba",
+     "t": "for those without children - millet bread and fish are offered"
+    }
+   ]
   },
   {
    "id": "pisawada-mazaar__mazar-e-burhani-pisawada",
@@ -399,7 +505,13 @@
    "address": "Mazar Syedi Bawa Mulla Khan Saheb (qs)  Dist Nimach 458118 Rampura,Madhya Paradesh",
    "phone": "+91 74212 38244",
    "maps": "https://www.google.com/maps/search/?api=1&query=Mazaar%20E%20Syedi%20Bawa%20Mulla%20Khan%2C%20Mazar%20Syedi%20Bawa%20Mulla%20Khan%20Saheb%20%28qs%29%20%20Dist%20Nimach%20458118%20Rampura%2CMadhya%20Paradesh",
-   "src": "https://zaereen.com/rampura-mazaar/mazaar-e-syedi-bawa-mulla-khan"
+   "src": "https://zaereen.com/rampura-mazaar/mazaar-e-syedi-bawa-mulla-khan",
+   "mannat": [
+    {
+     "w": "Syedi Bawa Mulla Khan Saheb",
+     "t": "livelihood (rozi)"
+    }
+   ]
   },
   {
    "id": "ranpur-mazaar__mazar-e-maulaya-sheikhfeer-saheb-ranpur",
@@ -428,7 +540,13 @@
    "address": "TALUKA CHANASMA DIST. PATAN,  GUJARAT P.O  384235",
    "phone": "+91 27342 63360",
    "maps": "https://www.google.com/maps/search/?api=1&query=Maulaya%20E%20Mulla%20Nooh%20Saheb%2C%20TALUKA%20CHANASMA%20DIST.%20PATAN%2C%20%20GUJARAT%20P.O%20%20384235",
-   "src": "https://zaereen.com/selavi-mazaar/maulaya-e-mulla-nooh-saheb"
+   "src": "https://zaereen.com/selavi-mazaar/maulaya-e-mulla-nooh-saheb",
+   "mannat": [
+    {
+     "w": "Selavi",
+     "t": "eyes"
+    }
+   ]
   },
   {
    "id": "shajapur-mazaar__mazar-e-yusufi-shajapur",
@@ -511,6 +629,24 @@
     0,
     0,
     0
+   ],
+   "mannat": [
+    {
+     "w": "Syedna Abdeali Saifuddin",
+     "t": "children's studies and admission to Jamea"
+    },
+    {
+     "w": "Amatullah Aai Saheba",
+     "t": "in any difficulty, when unsure what to do, recite Yaseen"
+    },
+    {
+     "w": "Wahid Bhai Saheb",
+     "t": "marriage - 7 coins of 1 rupee are thrown"
+    },
+    {
+     "w": "Syedi Sadikali Saheb",
+     "t": "wish for a child - Yaseen is recited"
+    }
    ]
   },
   {
@@ -555,6 +691,16 @@
     0,
     0,
     0
+   ],
+   "mannat": [
+    {
+     "w": "Hasanji Badshah Maula",
+     "t": "livelihood, and for corns - aubergine and pepper are offered"
+    },
+    {
+     "w": "Habibullah Saheb",
+     "t": "marriage"
+    }
    ]
   },
   {
@@ -569,7 +715,13 @@
    "address": "MAZAR SYEDI MIYAJI TAJ SAHEB  NR. BUS STAND UMRETH - 388220 GUJARAT",
    "phone": "+91 26922 78872",
    "maps": "https://www.google.com/maps/search/?api=1&query=Mazar%20E%20Syedi%20Miyaji%20bin%20Taj%2C%20MAZAR%20SYEDI%20MIYAJI%20TAJ%20SAHEB%20%20NR.%20BUS%20STAND%20UMRETH%20-%20388220%20GUJARAT",
-   "src": "https://zaereen.com/umreth-mazaar/mazar-e-syedi-miyaji-bin-taj"
+   "src": "https://zaereen.com/umreth-mazaar/mazar-e-syedi-miyaji-bin-taj",
+   "mannat": [
+    {
+     "w": "Miyaji Taj Saheb",
+     "t": "white patches on the skin"
+    }
+   ]
   },
   {
    "id": "vadodara-mazaar__mazar-e-musanji-taj-saheb",
@@ -583,7 +735,17 @@
    "address": "Panigate Rd, Syedwada, Moghul Wada, Vadodara, Gujarat 390017",
    "phone": "+91 26525 61649",
    "maps": "https://www.google.com/maps/search/?api=1&query=Mazar%20E%20Musanji%20Taj%20Saheb%2C%20Panigate%20Rd%2C%20Syedwada%2C%20Moghul%20Wada%2C%20Vadodara%2C%20Gujarat%20390017",
-   "src": "https://zaereen.com/vadodara-mazaar/mazar-e-musanji-taj-saheb"
+   "src": "https://zaereen.com/vadodara-mazaar/mazar-e-musanji-taj-saheb",
+   "mannat": [
+    {
+     "w": "Syedi Musanji bin Taj Saheb",
+     "t": "the chain (sakal) water is drunk for cure; for a child who cries and holds breath (fast on the 14th); visa and passport"
+    },
+    {
+     "w": "Faizullah Bhaisaheb",
+     "t": "for a child to start walking - salawat is recited at the footprint stone"
+    }
+   ]
   },
   {
    "id": "wankaner-mazaar__mazar-e-syedi-lukmanji-saheb",
@@ -597,7 +759,13 @@
    "address": "SYEDI LUKMANJI SAHEB MAZAR PROPERTY TRUST Mazar mubarak . Palace Road Nr .Statue WANKANER-363621.Dist .Morbi (GUJ)",
    "phone": "+91 28282 21388",
    "maps": "https://www.google.com/maps/search/?api=1&query=Mazar%20E%20Syedi%20Lukmanji%20Saheb%2C%20SYEDI%20LUKMANJI%20SAHEB%20MAZAR%20PROPERTY%20TRUST%20Mazar%20mubarak%20.%20Palace%20Road%20Nr%20.Statue%20WANKANER-363621.Dist%20.Morbi%20%28GUJ%29",
-   "src": "https://zaereen.com/wankaner-mazaar/mazar-e-syedi-lukmanji-saheb"
+   "src": "https://zaereen.com/wankaner-mazaar/mazar-e-syedi-lukmanji-saheb",
+   "mannat": [
+    {
+     "w": "Maulaya Lookmanji Saheb bin Mulla Alibhai",
+     "t": "TB"
+    }
+   ]
   },
   {
    "id": "cairo-mazaar__faiz-e-haakimi",
@@ -859,7 +1027,8 @@
    "period": "1567–1568 (974–975)",
    "rest": "Ahmedabad",
    "mz": "",
-   "yemen": false
+   "yemen": false,
+   "mannat": "studies"
   },
   {
    "no": 26,
@@ -883,7 +1052,8 @@
    "period": "1612–1621 (1021–1030)",
    "rest": "Ahmedabad",
    "mz": "",
-   "yemen": false
+   "yemen": false,
+   "mannat": "eye problems"
   },
   {
    "no": 29,
@@ -931,7 +1101,8 @@
    "period": "1657–1676",
    "rest": "Jamnagar",
    "mz": "jamnagar-mazaar__mazar-e-badri-jamnagar",
-   "yemen": false
+   "yemen": false,
+   "mannat": "fever"
   },
   {
    "no": 35,
@@ -1003,7 +1174,8 @@
    "period": "1799–1817",
    "rest": "Surat",
    "mz": "surat-mazaar__mazar-e-saifee",
-   "yemen": false
+   "yemen": false,
+   "mannat": "children's studies and admission to Jamea"
   },
   {
    "no": 44,
