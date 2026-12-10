@@ -102,6 +102,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-10
 
+**v329**
+
+- Home: Today's miqaats, Today's timings and Ghadi can be folded and opened by tapping their title.
+
 **v328**
 
 - A pulsing dot on a tab and a NEW tag now show where something new was added.
