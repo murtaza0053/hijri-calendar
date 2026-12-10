@@ -574,6 +574,7 @@ html.ui-modern #modeSet,html.ui-modern h3[data-i18n=modeH]{display:none}   /* Mo
       <div class="dua-go">›</div>
     </a>
     <div class="hfq"><a href="dua/book.html?b=hafti&p=242" data-i18n="hfFajrA"></a><a href="dua/book.html?b=hafti&p=246" data-i18n="hfFajrD"></a><a href="dua/book.html?b=hafti&p=249" data-i18n="hfZA"></a><a href="dua/book.html?b=hafti&p=251" data-i18n="hfRaat"></a></div>
+    <div id="duaSurahs"></div>   <!-- Yaseen + Al-Fath, just above Dua e Kamil -->
     <a class="card dua-item" href="dua/">
       <div class="dua-ic"><span class="ic" style="--m:var(--i-heart)"></span></div>
       <div style="flex:1"><b data-i18n="duaKamil"></b><div class="muted" data-i18n="duaKamilDesc"></div></div>
@@ -1486,7 +1487,7 @@ function setupSubscribe() {
 }
 
 /* ---------- Dua tab: Quran list, Rozi amal, weekly tasbih ---------- */
-const SURAHS = [[36, "يٰسٓ", "Yaseen"], [18, "📖", "al-Kahf"], [55, "📖", "ar-Rahman"], [56, "📖", "al-Waqiah"], [59, "📖", "al-Hashr"], [62, "📖", "al-Jumuah"], [72, "📖", "al-Jinn"]];
+const SURAHS = [[36, "يٰسٓ", "Yaseen"], [18, "📖", "al-Kahf"], [48, "📖", "al-Fath"], [55, "📖", "ar-Rahman"], [56, "📖", "al-Waqiah"], [59, "📖", "al-Hashr"], [62, "📖", "al-Jumuah"], [72, "📖", "al-Jinn"]];
 const WEEK_TASBIH = ["Iyyaka Na'budu Wa Iyyaka Nasta'een", "Ya Ghafoor, Ya Raheem", "SubhanAllahi wal Hamdu Lillah", "Ya Rahman, Ya Raheem", "HasbunAllahu Wa Ni'mal Wakeel", "Ya Zal Jalali Wal Ikram", "Ya Hayyu, Ya Qayyum"];
 const surahName = n => `${t("surahPrefix")} ${(SURAHS.find(x => x[0] === n) || [0, 0, n])[2]}`;
 // Daily sadaqah by weekday, as announced in the Dawoodi Bohra App "Day Today" notices (Dec 2023 – May 2024, consistent every week)
@@ -1498,6 +1499,7 @@ function renderSadaqah() {
 }
 function renderDuaTab() {
   renderSadaqah();
+  $("duaSurahs").innerHTML = [36, 48].map(n => `<a class="card dua-item" href="dua/quran.html?s=${n}"><div class="dua-ic ar">📖</div><div style="flex:1"><b>${surahName(n)}</b><div class="muted">${t("sDesc")}</div></div><div class="dua-go">›</div></a>`).join("");
   $("quranList").innerHTML = SURAHS.filter(x => x[0] === 18).map(([n, ic]) => `<a class="card dua-item" href="dua/quran.html?s=${n}"><div class="dua-ic ar">${ic}</div><div style="flex:1"><b>${surahName(n)}</b><div class="muted">${t("sDesc")}</div></div><div class="dua-go">›</div></a>`).join("");
   $("roziList").innerHTML = ROZI.map(([d, n]) => `<a class="rz ${todayH.d === d ? "today" : ""}" href="dua/quran.html?s=${n}"><span class="d ar">${arNum(d)}</span><span class="n">${surahName(n)}</span>${todayH.d === d ? `<span class="tag">${t("today")}</span>` : ""}<span class="go">›</span></a>`).join("");
   $("weekToday").textContent = `${t("tToday")}: ${WEEK_TASBIH[H.dow(todayAJD)]} · 100×`;
