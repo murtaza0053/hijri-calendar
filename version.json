@@ -1,7 +1,7 @@
 {
  "v": 325,
  "history": [
-  {"v": 325, "date": "2026-12-10", "en": ["New: Washeq counter — tap once per rakat; it shows the surah for each rakat and when to give Salam. Open it from the Washeq miqaat or its reminder."], "gu": ["નવું: વાશિક કાઉન્ટર — દરેક રકાતે એક ટેપ; દરેક રકાતની સૂરત અને સલામ ક્યારે ફેરવવો તે બતાવે છે. વાશિક મીકાત અથવા તેના રિમાઇન્ડરથી ખોલો."], "hi": ["Naya: Washeq counter — har rakat par ek tap; har rakat ki surat aur salam kab pherna hai ye dikhata hai. Washeq miqaat ya uske reminder se kholo."], "ld": ["نوو: وشيق كاؤنٹر — دركه ركعة اے ايك ٹيپ؛ دركه ركعة ني سورة انے سلام كيواري پھيرو تے دكھاڑے چھے. وشيق ميقات يا تينا ياد ديهاني تھي كھولو."]},
+  {"v": 325, "date": "2026-12-10", "en": ["New: Washeq counter — tap once per rakat; it shows the surah for each rakat and when to give Salam. Open it from the Washeq miqaat or its reminder.", "Dua tab: Surat Yaseen and Surat al-Fath added above Dua e Kamil."], "gu": ["નવું: વાશિક કાઉન્ટર — દરેક રકાતે એક ટેપ; દરેક રકાતની સૂરત અને સલામ ક્યારે ફેરવવો તે બતાવે છે. વાશિક મીકાત અથવા તેના રિમાઇન્ડરથી ખોલો.", "દુઆ ટૅબ: દુઆ એ કામિલની ઉપર સૂરત યાસીન અને સૂરત અલ-ફતહ ઉમેર્યા."], "hi": ["Naya: Washeq counter — har rakat par ek tap; har rakat ki surat aur salam kab pherna hai ye dikhata hai. Washeq miqaat ya uske reminder se kholo.", "Dua tab: Dua e Kamil ke upar Surat Yaseen aur Surat al-Fath jodi."], "ld": ["نوو: وشيق كاؤنٹر — دركه ركعة اے ايك ٹيپ؛ دركه ركعة ني سورة انے سلام كيواري پھيرو تے دكھاڑے چھے. وشيق ميقات يا تينا ياد ديهاني تھي كھولو.", "دعاء ٹيب: دعاء كامل نا اوپر سورة يس انے سورة الفتح اضافو كيدو."]},
   {
    "v": 324,
    "date": "2026-12-10",

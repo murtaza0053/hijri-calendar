@@ -105,6 +105,7 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 **v325**
 
 - New: Washeq counter — tap once per rakat; it shows the surah for each rakat and when to give Salam. Open it from the Washeq miqaat or its reminder.
+- Dua tab: Surat Yaseen and Surat al-Fath added above Dua e Kamil.
 
 **v324**
 
