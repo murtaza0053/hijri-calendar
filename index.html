@@ -480,6 +480,10 @@ html.ui-modern .dua-ic{border-radius:50%}
 html.ui-modern .duapills{display:flex;gap:4px;background:var(--chip);border-radius:999px;padding:4px;margin:6px 0 14px}
 html.ui-modern .duapills button{flex:1;border:0;background:none;color:var(--muted);font:inherit;font-size:14px;font-weight:600;padding:9px 6px;border-radius:999px;transition:background .2s,color .2s}
 html.ui-modern .duapills button.on{background:var(--brand);color:var(--on-brand);box-shadow:0 4px 12px color-mix(in srgb,var(--brand) 40%,transparent)}
+.duaq{width:100%;font:inherit;font-size:16px;border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:2px 0 10px;background:var(--card);color:var(--ink)}
+#v-dua[data-q] .duapills,#v-dua[data-q]>h3.sec{display:none}
+html.ui-modern #v-dua[data-q]>[data-g]{display:block}
+#v-dua .qhide{display:none!important}
 html.ui-modern #v-dua>h3.sec{display:none}
 html.ui-modern #v-dua[data-gs="0"]>[data-g]:not([data-g="0"]),html.ui-modern #v-dua[data-gs="1"]>[data-g]:not([data-g="1"]),html.ui-modern #v-dua[data-gs="2"]>[data-g]:not([data-g="2"]){display:none}
 html.ui-modern .slring .bg{stroke-width:9;stroke:color-mix(in srgb,currentColor 18%,transparent)}
@@ -566,6 +570,7 @@ html.ui-modern #modeSet,html.ui-modern h3[data-i18n=modeH]{display:none}   /* Mo
 
   <!-- DUA -->
   <section class="view" id="v-dua">
+    <input id="duaQ" class="duaq" data-i18n-ph="duaQ" type="search" autocomplete="off" enterkeyhint="search">
     <div class="duapills" id="duaPills"><button data-g="0" class="on" data-i18n="secDuas"></button><button data-g="1" data-i18n="secAmal"></button><button data-g="2" data-i18n="secQuran"></button></div>
     <h3 class="sec" data-i18n="secDuas"></h3>
     <a class="card dua-item" href="dua/book.html?b=hafti" style="margin-bottom:8px">
@@ -923,6 +928,18 @@ function applyUi() { document.documentElement.classList.toggle("ui-modern", ui =
 $("uiSet").onclick = e => { const b = e.target.closest("[data-ui-k]"); if (b && styleOpen()) { if (ui === "modern" && MODERN_TH.includes(theme)) store.set("themeModern", theme); ui = b.dataset.uiK; store.set("ui", ui); if (ui === "classic") { const c = store.get("themeClassic", null); if (c && THEMES[c] && !MODERN_TH.includes(c) && MODERN_TH.includes(theme)) { theme = c; store.set("theme", c); } } applyTheme(); } };
 (() => { const v = $("v-dua"); let g = -1; [...v.children].forEach(el => { if (el.matches("h3.sec")) g++; if (g >= 0) el.dataset.g = g; }); v.dataset.gs = "0";
   $("duaPills").onclick = e => { const b = e.target.closest("[data-g]"); if (!b) return; v.dataset.gs = b.dataset.g; $("duaPills").querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b)); window.scrollTo({ top: 0 }); }; })();
+// Dua search: filters every item of all three groups at once (spelling-tolerant: yasin = yaseen, kumail = kumayl)
+(() => { const v = $("v-dua"), q = $("duaQ"), none = document.createElement("p"); none.className = "muted"; none.style.textAlign = "center"; none.hidden = true; v.append(none);
+  const norm = s => s.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f'’‘`\-\s]/g, "").replace(/ee|ii/g, "i").replace(/oo|uu/g, "u").replace(/aa/g, "a").replace(/ay/g, "i").replace(/th|dh/g, m => m[0]);
+  const units = () => [...v.children].filter(el => el.dataset.g != null && !el.matches("h3.sec")).flatMap(el => el.id === "duaSurahs" || el.id === "quranList" ? [...el.children] : [el]);
+  function run() {
+    const k = norm(q.value); none.hidden = true;
+    if (!k) { delete v.dataset.q; units().forEach(u => u.classList.remove("qhide")); return; }
+    v.dataset.q = "1"; let n = 0;
+    units().forEach(u => { const hit = norm(u.textContent).includes(k); u.classList.toggle("qhide", !hit); if (hit) n++; });
+    none.textContent = t("duaNone"); none.hidden = n > 0;
+  }
+  q.addEventListener("input", run); window.duaSearchRefresh = run; })();
 darkMQ.addEventListener?.("change", applyTheme);
 document.addEventListener("click", e => {
   const a = e.target.closest("[data-theme-k]"); if (a) { theme = a.dataset.themeK; store.set("theme", theme); if (ui === "modern") store.set("themeModern", theme); applyTheme(); }
@@ -1501,6 +1518,7 @@ function renderDuaTab() {
   renderSadaqah();
   $("duaSurahs").innerHTML = [36, 48].map(n => `<a class="card dua-item" href="dua/quran.html?s=${n}"><div class="dua-ic ar">📖</div><div style="flex:1"><b>${surahName(n)}</b><div class="muted">${t("sDesc")}</div></div><div class="dua-go">›</div></a>`).join("");
   $("quranList").innerHTML = SURAHS.filter(x => x[0] === 18).map(([n, ic]) => `<a class="card dua-item" href="dua/quran.html?s=${n}"><div class="dua-ic ar">${ic}</div><div style="flex:1"><b>${surahName(n)}</b><div class="muted">${t("sDesc")}</div></div><div class="dua-go">›</div></a>`).join("");
+  if (window.duaSearchRefresh) window.duaSearchRefresh();
   $("roziList").innerHTML = ROZI.map(([d, n]) => `<a class="rz ${todayH.d === d ? "today" : ""}" href="dua/quran.html?s=${n}"><span class="d ar">${arNum(d)}</span><span class="n">${surahName(n)}</span>${todayH.d === d ? `<span class="tag">${t("today")}</span>` : ""}<span class="go">›</span></a>`).join("");
   $("weekToday").textContent = `${t("tToday")}: ${WEEK_TASBIH[H.dow(todayAJD)]} · 100×`;
 }
