@@ -100,6 +100,12 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ## Web app
 
+### 2026-12-10
+
+**v322**
+
+- Quote of the day: Hadees and Kalaam now come in a shuffled mix. A quote comes back only after all the others have been shown.
+
 ### 2026-12-06
 
 **v321**

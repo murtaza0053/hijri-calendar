@@ -85,7 +85,8 @@ const ymd = (y, m, d, add) => { const x = new Date(Date.UTC(y, m, d + add)); ret
 /** English text of the day's quote ("" when that quote has no proof-read text); same day→quote rule as the app */
 function quoteOn(p) {
   const [y, m, d] = QUOTES.start.split("-").map(Number), n = QUOTES.q.length;
-  return QUOTES.q[((Math.floor((Date.UTC(p.y, p.m, p.d) - Date.UTC(y, m - 1, d)) / 864e5) % n) + n) % n];
+  const k = ((Math.floor((Date.UTC(p.y, p.m, p.d) - Date.UTC(y, m - 1, d)) / 864e5) % n) + n) % n;
+  return QUOTES.q[QUOTES.o && QUOTES.o.length === n ? QUOTES.o[k] : k];
 }
 /** Friday reminder text (the user\'s own wording). Today is a Friday, so it is the ((day-1)/7+1)th Friday of the Hijri month. */
 const ORD = n => n + (["th", "st", "nd", "rd"][n % 100 > 10 && n % 100 < 14 ? 0 : n % 10] || "th");
