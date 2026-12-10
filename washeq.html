@@ -11,9 +11,9 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="icon" href="icons/icon-192.png">
-<link rel="stylesheet" href="themes.css?v=336">
-<script src="theme-init.js?v=336"></script>
-<script src="nozoom.js?v=336"></script>
+<link rel="stylesheet" href="themes.css?v=337">
+<script src="theme-init.js?v=337"></script>
+<script src="nozoom.js?v=337"></script>
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font:15px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
@@ -41,6 +41,8 @@ main{max-width:460px;margin:0 auto;padding:22px 20px calc(env(safe-area-inset-bo
 .card::after{right:0;bottom:0;transform:rotate(180deg)}
 .plus{font-size:12px;color:var(--muted,#777);margin-top:2px;min-height:18px}
 .ar{font:700 46px/1.5 "Amiri","Scheherazade New","Noto Naskh Arabic",serif;direction:rtl;margin:2px 0 0;background:none;border:0;color:inherit;cursor:pointer;padding:0 6px;border-radius:12px}
+@font-face{font-family:"ArefRuqaa";src:url(fonts/ArefRuqaa-mubarak.woff2) format("woff2");font-weight:700;font-display:block}
+.ar.mb{font:700 84px/1.35 "ArefRuqaa","Amiri",serif;cursor:default;padding:0 10px 8px;background:linear-gradient(135deg,var(--gold,#c9962b) 10%,var(--brand,#6b1824) 90%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;filter:drop-shadow(0 3px 6px color-mix(in srgb,var(--gold,#c9962b) 40%,transparent))}
 .ar:active{background:color-mix(in srgb,var(--brand) 10%,transparent)}
 button{font:inherit;border:0;cursor:pointer}
 #next{width:100%;border-radius:999px;background:var(--brand,#6b1824);color:var(--on-brand,#fff);font-size:19px;font-weight:700;padding:21px;margin-top:22px;touch-action:manipulation;user-select:none;box-shadow:0 8px 22px color-mix(in srgb,var(--brand,#6b1824) 32%,transparent)}
@@ -76,7 +78,6 @@ body.lock{overflow:hidden}
 <main>
   <div class="hero">
     <div class="num"><b id="rn"></b><span id="of"></span></div>
-    <div class="sub" id="sl"></div>   <!-- only used for the finished message -->
   </div>
   <div class="seg" id="seg"></div>
   <div class="card">
@@ -89,8 +90,8 @@ body.lock{overflow:hidden}
 </main>
 <canvas id="fx" aria-hidden="true"></canvas>
 <div id="sheetBg" hidden><div id="sheet" role="dialog" aria-modal="true"><div class="sh"><b id="shT"></b><button id="shX" aria-label="Close">✕</button></div><div id="shB"></div></div></div>
-<script src="haptic.js?v=336"></script>
-<script src="wakelock.js?v=336"></script>
+<script src="haptic.js?v=337"></script>
+<script src="wakelock.js?v=337"></script>
 <script>
 const ls = { get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
 const TX = {
@@ -115,10 +116,9 @@ function render() {
   const fin = st.d >= st.n, r = fin ? st.n : st.d + 1;
   $("tt").textContent = L.t; document.title = L.t;
   $("rn").textContent = fin ? "✓" : r; $("of").textContent = "/ " + st.n;
-  $("sl").textContent = fin ? f(L.doneS, { n: st.n }) : "";
   $("seg").innerHTML = Array.from({ length: st.n / 2 }, (_, k) => `<i>${[0, 1].map(h => { const i = k * 2 + h; return `<u class="${i < st.d ? "on" : i === st.d && !fin ? "cur" : ""}"></u>`; }).join("")}</i>`).join("");
   $("plus").textContent = fin ? "" : L.read;
-  $("ar").textContent = fin ? "🤲" : surah(r).a;
+  $("ar").textContent = fin ? "مُبَارَك" : surah(r).a; $("ar").classList.toggle("mb", fin);   // finished: "Mubarak" in Ruqaa calligraphy
   $("next").textContent = fin ? L.reset : L.next;
   $("undo").textContent = "↶ " + L.undo; $("undo").disabled = st.d === 0;
   $("reset").textContent = L.reset; $("reset").hidden = fin;   // when finished the big button already says Start over
