@@ -102,6 +102,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-10
 
+**v331**
+
+- Surah pages (Yaseen, al-Fath, al-Kahf …): new minimal design, and an ayat now starts playing only when you hold your finger on it — a tap or scroll no longer starts it.
+
 **v330**
 
 - Washeq counter: new minimal design with a big rakat number and a 12-salam progress strip.
