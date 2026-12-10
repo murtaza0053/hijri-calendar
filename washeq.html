@@ -71,15 +71,11 @@ const TX = {
 };
 const L = TX[ls.get("lang", "en")] || TX.en, $ = id => document.getElementById(id);
 const f = (s, v) => s.replace(/\{(\w+)\}/g, (_, k) => v[k]);
-// rakat r (1-based) reads Al-Hamd + surah (115 − r): An-Naas (114), Al-Falaq (113), Al-Ikhlas (112) … up to Al-Qiyamah (75)
-const S = ["البلد|Al-Balad","الشمس|Ash-Shams","الليل|Al-Layl","الضحى|Ad-Duha","الشرح|Ash-Sharh","التين|At-Tin","العلق|Al-Alaq","القدر|Al-Qadr","البينة|Al-Bayyinah","الزلزلة|Az-Zalzalah","العاديات|Al-Adiyat","القارعة|Al-Qariah","التكاثر|At-Takathur","العصر|Al-Asr","الهمزة|Al-Humazah","الفيل|Al-Fil","قريش|Quraysh","الماعون|Al-Maun","الكوثر|Al-Kawthar","الكافرون|Al-Kafirun","النصر|An-Nasr","المسد|Al-Masad","الإخلاص|Al-Ikhlas"];   // surah 90 … 112
-const MAX = 24;   // a Washeq is at most 24 rakat
-// rakat 1: Al-Hamd + An-Naas + Al-Falaq together; rakat r (2…24): Al-Hamd + surah (114 − r), so rakat 24 ends with Al-Balad (90)
-const surah = r => {
-  if (r === 1) return { a: "سورة الناس + سورة الفلق", e: "An-Nas (114) + Al-Falaq (113)" };
-  const [a, e] = S[MAX - r].split("|");
-  return { a: "سورة " + a, e: `${e} (${114 - r})` };
-};
+const NM = {114:"الناس|An-Nas",113:"الفلق|Al-Falaq",112:"الإخلاص|Al-Ikhlas",111:"المسد|Al-Masad",110:"النصر|An-Nasr",109:"الكافرون|Al-Kafirun",108:"الكوثر|Al-Kawthar",107:"الماعون|Al-Maun",106:"قريش|Quraysh",105:"الفيل|Al-Fil",104:"الهمزة|Al-Humazah",103:"العصر|Al-Asr",102:"التكاثر|At-Takathur",101:"القارعة|Al-Qariah",100:"العاديات|Al-Adiyat",99:"الزلزلة|Az-Zalzalah",98:"البينة|Al-Bayyinah",97:"القدر|Al-Qadr",95:"التين|At-Tin",94:"الشرح|Ash-Sharh",93:"الضحى|Ad-Duha",92:"الليل|Al-Layl",91:"الشمس|Ash-Shams",90:"البلد|Al-Balad"};
+// one surah per rakat (with Al-Hamd): An-Naas (114) down to Al-Balad (90), Al-Alaq (96, "Iqra bismi") is left out → exactly 24 rakat
+const SEQ = Object.keys(NM).map(Number).sort((x, y) => y - x);
+const MAX = SEQ.length;   // 24 — a Washeq is at most 24 rakat
+const surah = r => { const n = SEQ[r - 1], [a, e] = NM[n].split("|"); return { a: "سورة " + a, e: `${e} (${n})` }; };
 let st = ls.get("washeq", { n: 24, d: 0 });
 if (!(st.n >= 2 && st.n <= MAX && st.n % 2 === 0)) st = { n: 24, d: 0 };
 st.d = Math.min(st.d, st.n);

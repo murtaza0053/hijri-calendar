@@ -105,6 +105,7 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 **v326**
 
 - Washeq counter: the Done button no longer moves between rakats; "Start over" asks with a second tap.
+- Washeq counter: one surah per rakat (An-Nas, Al-Falaq, Al-Ikhlas …), Al-Alaq left out; the 24th rakat is Al-Balad.
 
 **v325**
 
