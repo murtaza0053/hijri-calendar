@@ -102,6 +102,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-10
 
+**v334**
+
+- Washeq counter: floral design on the surah block and pop-up (like the quotes), and a confetti celebration when all 24 rakat are done.
+
 **v333**
 
 - Washeq counter: tap the surah name to read the full surah in a pop-up; a clearer Undo button; the extra lines are gone.

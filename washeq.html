@@ -11,9 +11,9 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="icon" href="icons/icon-192.png">
-<link rel="stylesheet" href="themes.css?v=333">
-<script src="theme-init.js?v=333"></script>
-<script src="nozoom.js?v=333"></script>
+<link rel="stylesheet" href="themes.css?v=334">
+<script src="theme-init.js?v=334"></script>
+<script src="nozoom.js?v=334"></script>
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font:15px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
@@ -34,7 +34,11 @@ main{max-width:460px;margin:0 auto;padding:22px 20px calc(env(safe-area-inset-bo
 .seg i u{border-radius:4px;background:var(--line,#ddd);transition:background .2s}
 .seg i u.on{background:var(--brand,#6b1824)}
 .seg i u.cur{background:var(--gold,#c9962b)}
-.card{background:var(--card,#fff);border:1px solid var(--line,#e6e0d4);border-radius:22px;padding:22px 14px;min-height:196px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.card{position:relative;overflow:hidden;background:var(--card,#fff);border:1px solid var(--line,#e6e0d4);border-radius:22px;padding:22px 14px;min-height:196px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.card>*{position:relative;z-index:1}
+.card::before,.card::after{content:"";position:absolute;width:92px;aspect-ratio:300/410;background:var(--brand);opacity:.65;pointer-events:none;-webkit-mask:url(quotes/corner.webp) 0 0/100% 100% no-repeat;mask:url(quotes/corner.webp) 0 0/100% 100% no-repeat}
+.card::before{left:0;top:0}
+.card::after{right:0;bottom:0;transform:rotate(180deg)}
 .plus{font-size:12px;color:var(--muted,#777);margin-top:2px;min-height:18px}
 .ar{font:700 46px/1.5 "Amiri","Scheherazade New","Noto Naskh Arabic",serif;direction:rtl;margin:2px 0 0;background:none;border:0;color:inherit;cursor:pointer;padding:0 6px;border-radius:12px}
 .ar:active{background:color-mix(in srgb,var(--brand) 10%,transparent)}
@@ -47,10 +51,15 @@ button{font:inherit;border:0;cursor:pointer}
 .ubtn:active{background:color-mix(in srgb,var(--brand,#6b1824) 18%,transparent)}
 .ubtn:disabled{opacity:.35}
 .up{color:var(--muted,#777);font-size:14px;margin-top:8px;min-height:20px}
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:30}
 #sheetBg{position:fixed;inset:0;z-index:20;background:rgba(0,0,0,.45);display:flex;align-items:flex-end;justify-content:center}
 #sheetBg[hidden]{display:none}
-#sheet{width:100%;max-width:520px;max-height:86vh;max-height:86dvh;background:var(--bg);border-radius:24px 24px 0 0;display:flex;flex-direction:column;animation:up .22s ease-out}
+#sheet{position:relative;overflow:hidden;width:100%;max-width:520px;max-height:86vh;max-height:86dvh;background:var(--bg);border-radius:24px 24px 0 0;display:flex;flex-direction:column;animation:up .22s ease-out}
 @keyframes up{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
+#sheet::before,#sheet::after{content:"";position:absolute;width:84px;aspect-ratio:300/410;background:var(--brand);opacity:.32;pointer-events:none;-webkit-mask:url(quotes/corner.webp) 0 0/100% 100% no-repeat;mask:url(quotes/corner.webp) 0 0/100% 100% no-repeat;z-index:0}
+#sheet::before{left:0;top:0}
+#sheet::after{right:0;bottom:0;transform:rotate(180deg)}
+.sh,#shB{position:relative;z-index:1}
 .sh{display:flex;align-items:center;justify-content:space-between;padding:14px 18px 10px;border-bottom:1px solid var(--line,#e6e0d4)}
 .sh b{font-size:17px}
 #shX{background:var(--chip,#eee);color:var(--ink);width:34px;height:34px;border-radius:50%;font-size:15px}
@@ -78,9 +87,10 @@ body.lock{overflow:hidden}
   <div class="acts"><button class="ubtn" id="undo"></button><button class="txt" id="reset"></button></div>
   <div class="up" id="up"></div>
 </main>
+<canvas id="fx" aria-hidden="true"></canvas>
 <div id="sheetBg" hidden><div id="sheet" role="dialog" aria-modal="true"><div class="sh"><b id="shT"></b><button id="shX" aria-label="Close">✕</button></div><div id="shB"></div></div></div>
-<script src="haptic.js?v=333"></script>
-<script src="wakelock.js?v=333"></script>
+<script src="haptic.js?v=334"></script>
+<script src="wakelock.js?v=334"></script>
 <script>
 const ls = { get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
 const TX = {
@@ -112,12 +122,27 @@ function render() {
   $("ar").textContent = fin ? "🤲" : surah(r).a;
   $("next").textContent = fin ? L.reset : L.next;
   $("undo").textContent = "↶ " + L.undo; $("undo").disabled = st.d === 0;
-  $("reset").textContent = L.reset;
+  $("reset").textContent = L.reset; $("reset").hidden = fin;   // when finished the big button already says Start over
   $("up").textContent = !fin && r < st.n ? f(L.up, { s: surah(r + 1).a }) : "";
+}
+// confetti when the 24th rakat is done: paper pieces in the theme colours fall for ~4 s (skipped when the phone asks for reduced motion)
+function confetti() {
+  if (matchMedia("(prefers-reduced-motion:reduce)").matches) return;
+  const c = $("fx"), x = c.getContext("2d"), dpr = devicePixelRatio || 1, W = c.width = innerWidth * dpr, H = c.height = innerHeight * dpr;
+  const cs = getComputedStyle(document.documentElement), cols = [cs.getPropertyValue("--brand"), cs.getPropertyValue("--gold"), "#e2b84a", "#2e9e5b", "#ffffff", "#e0687a"].map(v => v.trim() || "#c9962b");
+  const P = Array.from({ length: 170 }, (_, i) => ({ x: W * (.15 + Math.random() * .7), y: H * .42, vx: (Math.random() - .5) * 15 * dpr, vy: -(7 + Math.random() * 13) * dpr,
+    w: (6 + Math.random() * 7) * dpr, h: (9 + Math.random() * 9) * dpr, r: Math.random() * 6.28, vr: (Math.random() - .5) * .35, c: cols[i % cols.length], d: Math.random() * 6.28 }));
+  const t0 = performance.now();
+  (function frame(now) {
+    const k = now - t0; x.clearRect(0, 0, W, H);
+    P.forEach(p => { p.vy += .42 * dpr; p.vx *= .992; p.x += p.vx + Math.sin(p.d + k / 300) * .6 * dpr; p.y += p.vy; p.r += p.vr;
+      x.save(); x.globalAlpha = Math.max(0, Math.min(1, (4200 - k) / 900)); x.translate(p.x, p.y); x.rotate(p.r); x.scale(1, Math.cos(p.r * 1.7)); x.fillStyle = p.c; x.fillRect(-p.w / 2, -p.h / 2, p.w, p.h); x.restore(); });
+    if (k < 4200) requestAnimationFrame(frame); else x.clearRect(0, 0, W, H);
+  })(t0);
 }
 function next() {
   if (st.d >= st.n) { st.d = 0; pendH = "tap"; }
-  else { st.d++; pendH = st.d >= st.n ? "done" : st.d % 2 === 0 ? "done" : "tap"; }   // longer buzz at each salam
+  else { st.d++; pendH = st.d >= st.n ? "done" : st.d % 2 === 0 ? "done" : "tap"; if (st.d >= st.n) setTimeout(confetti, 120); }   // longer buzz at each salam
   save(); render();
 }
 $("next").addEventListener("pointerdown", e => { e.preventDefault(); next(); if (e.pointerType === "mouse" && pendH) haptic(pendH); });
