@@ -102,6 +102,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-10
 
+**v330**
+
+- Washeq counter: new minimal design with a big rakat number and a 12-salam progress strip.
+
 **v329**
 
 - Home: Today's miqaats, Today's timings and Ghadi can be folded and opened by tapping their title.
