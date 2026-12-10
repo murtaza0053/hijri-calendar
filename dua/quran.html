@@ -117,25 +117,23 @@ body.fs main{padding-top:calc(env(safe-area-inset-top) + 10px);padding-bottom:ca
 @supports ((-webkit-backdrop-filter:blur(1px)) or (backdrop-filter:blur(1px))){
   header{background:color-mix(in srgb,var(--hdr) 78%,transparent)!important;-webkit-backdrop-filter:blur(14px) saturate(1.5);backdrop-filter:blur(14px) saturate(1.5)}
 }
-/* ---- modern minimal look: no ornate frame, a quiet title, generous spacing (overrides the mushaf styling above) ---- */
+/* ---- two looks: Madani mushaf (default: green/gold frame, ornamental banner, tajweed colours, colour key) and a modern minimal Indo-Pak look (body.ip) ---- */
 header,html.dark header{background:color-mix(in srgb,var(--bg) 84%,transparent)!important;color:var(--ink)}
 header .tt span{opacity:.6}
 #pdfBtn{background:var(--chip)!important}
-.page,html.dark .page,body.ip .page,html:not(.dark) body.ip .page{border:0;border-image:none;border-radius:0;box-shadow:none;background:transparent;color:var(--ink);padding:0;margin:0 0 8px}
-.page .in,body.ip .page .in{border:0;padding:0}
-.page:has(.mlines),html.dark .page:has(.mlines){background:#fffefb;color:#111;border-radius:18px;padding:10px 6px}   /* the real-mushaf fonts need a light page */
-.banner,body.ip .banner{display:block;background:none;border:0;border-radius:0;padding:0;margin:4px 0 6px;text-align:center}
-.banner .med{display:none}
-.banner .nm,body.ip .banner .nm{display:block;height:auto;background:none;border:0;box-shadow:none;border-radius:0;color:var(--ink);font-size:36px;line-height:1.5;padding:4px 0 0}
-.banner .nm::after{content:"";display:block;width:34px;height:3px;border-radius:2px;background:var(--gold,#c9962b);margin:8px auto 0}
-.bism,body.ip .bism{font-size:27px;margin:12px 0 4px;color:var(--ink)}
-#verses{font-size:25px;line-height:2.5}
+body.ip .page,html:not(.dark) body.ip .page,html.dark body.ip .page{border:0;border-image:none;border-radius:0;box-shadow:none;background:transparent;color:var(--ink);padding:0;margin:0 0 8px}
+body.ip .page .in{border:0;padding:0}
+body.ip .banner{display:block;background:none;border:0;border-radius:0;padding:0;margin:4px 0 6px;text-align:center}
+body.ip .banner .med{display:none}
+body.ip .banner .nm{display:block;height:auto;background:none;border:0;box-shadow:none;border-radius:0;color:var(--ink);font-size:36px;line-height:1.5;padding:4px 0 0}
+body.ip .banner .nm::after{content:"";display:block;width:34px;height:3px;border-radius:2px;background:var(--gold,#c9962b);margin:8px auto 0}
+body.ip .bism{font-size:27px;margin:12px 0 4px;color:var(--ink)}
 body.ip #verses{font-size:27px;line-height:2.3}
 .v{padding:3px 0;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
-.v.cur{background:color-mix(in srgb,var(--brand) 9%,transparent)}
+body.ip .v.cur{background:color-mix(in srgb,var(--brand) 9%,transparent)}
 .v.hp,.w.hp,.e.hp{background:color-mix(in srgb,var(--gold,#c9962b) 30%,transparent)}   /* while the finger is being held on an ayat */
-.w.on{background:color-mix(in srgb,var(--brand) 18%,transparent);color:inherit;box-shadow:0 2px 0 var(--brand)}
-.num,body.ip .num,html.dark .num{background:none;border:1px solid var(--line);border-radius:50%;box-shadow:none;width:1.7em;height:1.7em;font-size:13px;font-weight:600;color:var(--muted);margin:0 4px 0 8px}
+body.ip .w.on{background:color-mix(in srgb,var(--brand) 18%,transparent);color:inherit;box-shadow:0 2px 0 var(--brand)}
+body.ip .num,html.dark body.ip .num{background:none;border:1px solid var(--line);border-radius:50%;box-shadow:none;width:1.7em;height:1.7em;font-size:13px;font-weight:600;color:var(--muted);margin:0 4px 0 8px}
 .hint{text-align:center;color:var(--muted);font-size:12px;margin:2px 0 16px}
 #scriptBtn{margin-bottom:6px}
 #bar{background:color-mix(in srgb,var(--card) 86%,transparent);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border-top:0;border-radius:22px 22px 0 0;box-shadow:0 -8px 28px rgba(0,0,0,.1)}
@@ -194,7 +192,7 @@ const fmt = s => { s = Math.max(0, Math.floor(s || 0)); return Math.floor(s / 60
 const AUDIO_CACHE = "quran-audio-v1";
 const audio = $("audio");
 const sn = +(new URLSearchParams(location.search).get("s") || 36);
-const SCRIPT = ls.get("qscript", "indopak");   // "indopak" (like the Yaseen PDF) | "madani"
+const SCRIPT = ls.get("qscript", "madani");   // "madani" (default: real Madani-mushaf pages, tajweed colours) | "indopak" (like the Yaseen PDF, minimal look)
 let D = null, M = null, vEls = [], wEls = [], curV = -1, curW = null, followUntil = 0, repeatV = -1;
 
 async function cachedAudio(url) {

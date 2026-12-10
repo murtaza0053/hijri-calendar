@@ -102,6 +102,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-10
 
+**v341**
+
+- Surah pages (Yaseen, al-Fath, al-Kahf, ar-Rahman, al-Waqiah, al-Hashr, al-Jumuah, al-Jinn) now open as real Madani-mushaf pages by default: green/gold frame, ornamental banner and tajweed colours. The minimal Indo-Pak look is still one tap away (Script button).
+
 **v340**
 
 - Washeq counter: the surah pop-up has no cross button any more — the surah name is centred and you close it by swiping down.
