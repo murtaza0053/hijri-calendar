@@ -136,7 +136,7 @@ body.ip #verses{font-size:27px;line-height:2.3}
 .v.hp,.w.hp,.e.hp{background:color-mix(in srgb,var(--gold,#c9962b) 30%,transparent)}   /* while the finger is being held on an ayat */
 .w.on{background:color-mix(in srgb,var(--brand) 18%,transparent);color:inherit;box-shadow:0 2px 0 var(--brand)}
 .num,body.ip .num,html.dark .num{background:none;border:1px solid var(--line);border-radius:50%;box-shadow:none;width:1.7em;height:1.7em;font-size:13px;font-weight:600;color:var(--muted);margin:0 4px 0 8px}
-.hint{text-align:center;color:var(--muted);font-size:12px;margin:2px 0 14px}
+.hint{text-align:center;color:var(--muted);font-size:12px;margin:2px 0 16px}
 #scriptBtn{margin-bottom:6px}
 #bar{background:color-mix(in srgb,var(--card) 86%,transparent);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border-top:0;border-radius:22px 22px 0 0;box-shadow:0 -8px 28px rgba(0,0,0,.1)}
 #ctrl button{color:var(--muted)}
@@ -156,11 +156,11 @@ body.ip #verses{font-size:27px;line-height:2.3}
 <main>
   <div id="yt"><div class="ytrow" id="ytRow"></div><div class="ytbox" id="ytBox"></div></div>
   <button id="scriptBtn"></button>
-  <div class="hint" id="hint"></div>
   <div id="pagesWrap"><div class="page"><div class="in">
     <div class="banner" dir="rtl"><div class="med"><span>ترتيبها<b id="bNo"></b></span></div><div class="nm" id="bName"></div><div class="med"><span>آياتها<b id="bCnt"></b></span></div></div>
     <div class="bism" id="bism" dir="rtl">بِسۡـــــــمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</div>
     <div class="bism-t" id="bismT"></div>
+    <div class="hint" id="hint"></div>
     <div id="verses"></div>
   </div></div></div>
   <div class="tjkey" id="tjkey"></div>
