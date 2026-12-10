@@ -102,6 +102,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-10
 
+**v328**
+
+- A pulsing dot on a tab and a NEW tag now show where something new was added.
+
 **v327**
 
 - Calendar is now its own tab. Home shows today's reminders, quote and timings.

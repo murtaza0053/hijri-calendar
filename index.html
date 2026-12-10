@@ -23,9 +23,9 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://murtaza0053.github.io/hijri-calendar/og-image.png">
-<link rel="stylesheet" href="themes.css?v=327">
-<script src="theme-init.js?v=327"></script>
-<script src="nozoom.js?v=327"></script>
+<link rel="stylesheet" href="themes.css?v=328">
+<script src="theme-init.js?v=328"></script>
+<script src="nozoom.js?v=328"></script>
 <style>
 
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -118,6 +118,17 @@ h3{margin:4px 0 8px;font-size:15px}
 .mq .d{font-size:13px;color:var(--muted)}
 .mq .mqr{display:flex;gap:9px;align-items:flex-start;padding:2px 0}.mq .mqr .mk{flex:none;width:18px;height:18px;margin-top:3px;background:var(--brand);-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat}.mq .mqr .mk.m{background:var(--muted)}.mq .mqr .mtx{flex:1;min-width:0}.mq .mqr+.d{padding-left:27px}
 .mq .when{font-size:12px;color:var(--brand);font-weight:600}
+/* "What's new" markers: a pulsing dot on the tab + a NEW chip on the new items; cleared when the user leaves that tab */
+nav.tabs button{position:relative}
+nav.tabs button.nw::before,nav.tabs button.nw::after{content:"";position:absolute;top:5px;left:56%;width:9px;height:9px;border-radius:50%;background:var(--gold,#e2b84a);pointer-events:none}
+nav.tabs button.nw::after{border:1.5px solid var(--card);box-sizing:border-box}
+nav.tabs button.nw::before{animation:nwpulse 1.5s ease-out infinite}
+nav.tabs button.on.nw::before,nav.tabs button.on.nw::after{display:none}   /* the open tab shows no dot */
+@keyframes nwpulse{0%{transform:scale(1);opacity:.7}100%{transform:scale(3.2);opacity:0}}
+@media (prefers-reduced-motion:reduce){nav.tabs button.nw::before{animation:none;opacity:0}}
+.newc{display:inline-block;margin-left:6px;padding:1px 6px;border-radius:8px;background:var(--brand);color:var(--on-brand,#fff);font-size:10px;font-weight:800;letter-spacing:.5px;vertical-align:middle}
+.newc::before{content:attr(data-t)}
+html:not(.nw-dua) .newc[data-new=dua]{display:none}
 .wq{display:inline-block;font-size:12px;padding:2px 9px;border-radius:10px;background:var(--brand);color:var(--on-brand,#fff);margin-left:6px;text-decoration:none;vertical-align:middle}
 .tag{display:inline-block;font-size:10px;padding:1px 6px;border-radius:6px;background:var(--chip);color:var(--muted);margin-left:4px;vertical-align:middle}
 .times{display:grid;grid-template-columns:repeat(auto-fit,minmax(90px,1fr));gap:8px}
@@ -629,7 +640,7 @@ html.ui-modern #modeSet,html.ui-modern h3[data-i18n=modeH]{display:none}   /* Mo
     </a>
     <a class="card dua-item" href="washeq.html">
       <div class="dua-ic"><span class="ic" style="--m:var(--i-beads)"></span></div>
-      <div style="flex:1"><b data-i18n="wqH"></b><div class="muted" data-i18n="wqD"></div></div>
+      <div style="flex:1"><b><span data-i18n="wqH"></span><span class="newc" data-new="dua"></span></b><div class="muted" data-i18n="wqD"></div></div>
       <div class="dua-go">›</div>
     </a>
 
@@ -845,10 +856,10 @@ html.ui-modern #modeSet,html.ui-modern h3[data-i18n=modeH]{display:none}   /* Mo
 <div class="sheet-bg" id="sheetBg"></div>
 <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Details" tabindex="-1"><button class="sr-only" id="sheetX" aria-label="Close">×</button><div class="grab"></div><div id="sheetBody"></div></div>
 
-<script src="hijri.js?v=327"></script>
-<script src="i18n.js?v=327"></script>
-<script src="cities.js?v=327"></script>
-<script src="haptic.js?v=327"></script>
+<script src="hijri.js?v=328"></script>
+<script src="i18n.js?v=328"></script>
+<script src="cities.js?v=328"></script>
+<script src="haptic.js?v=328"></script>
 <script>
 "use strict";
 
@@ -1519,7 +1530,8 @@ function renderSadaqah() {
 }
 function renderDuaTab() {
   renderSadaqah();
-  $("duaSurahs").innerHTML = [36, 48].map(n => `<a class="card dua-item" href="dua/quran.html?s=${n}"><div class="dua-ic ar">📖</div><div style="flex:1"><b>${surahName(n)}</b><div class="muted">${t("sDesc")}</div></div><div class="dua-go">›</div></a>`).join("");
+  $("duaSurahs").innerHTML = [36, 48].map(n => `<a class="card dua-item" href="dua/quran.html?s=${n}"><div class="dua-ic ar">📖</div><div style="flex:1"><b>${surahName(n)}<span class="newc" data-new="dua"></span></b><div class="muted">${t("sDesc")}</div></div><div class="dua-go">›</div></a>`).join("");
+  setNewChips();
   $("quranList").innerHTML = SURAHS.filter(x => x[0] === 18).map(([n, ic]) => `<a class="card dua-item" href="dua/quran.html?s=${n}"><div class="dua-ic ar">${ic}</div><div style="flex:1"><b>${surahName(n)}</b><div class="muted">${t("sDesc")}</div></div><div class="dua-go">›</div></a>`).join("");
   if (window.duaSearchRefresh) window.duaSearchRefresh();
   $("roziList").innerHTML = ROZI.map(([d, n]) => `<a class="rz ${todayH.d === d ? "today" : ""}" href="dua/quran.html?s=${n}"><span class="d ar">${arNum(d)}</span><span class="n">${surahName(n)}</span>${todayH.d === d ? `<span class="tag">${t("today")}</span>` : ""}<span class="go">›</span></a>`).join("");
@@ -1580,7 +1592,19 @@ function shiftMonth(k) {
   if (m < 0) { m = 11; y--; } if (m > 11) { m = 0; y++; }
   view = { y, m }; selAJD = null; renderCal();
 }
+// NEWS = [id, tab]: add one with each release. A fresh install (tour not seen yet) starts with everything seen.
+const NEWS = [["home", "home"], ["cal", "cal"], ["dua", "dua"], ["mannat", "zy"]];
+let newSeen = store.get("newSeen", null) || (store.get("tourSeen", 0) ? [] : NEWS.map(n => n[0]));
+if (!store.get("newSeen", null)) store.set("newSeen", newSeen);
+function setNewChips() { document.querySelectorAll(".newc").forEach(c => { c.dataset.t = t("newTag"); }); }
+function paintNew() {
+  document.querySelectorAll("nav.tabs button").forEach(b => b.classList.toggle("nw", NEWS.some(([id, tab]) => tab === b.dataset.v && !newSeen.includes(id))));
+  NEWS.forEach(([id]) => document.documentElement.classList.toggle("nw-" + id, !newSeen.includes(id)));
+}
+function markTab(tab) { const ids = NEWS.filter(n => n[1] === tab).map(n => n[0]).filter(id => !newSeen.includes(id)); if (ids.length) { newSeen = [...newSeen, ...ids]; store.set("newSeen", newSeen); paintNew(); } }
+paintNew(); setNewChips();
 function switchView(v, fromPop) {
+  if (v !== curView) markTab(curView);   // leaving a tab counts as having seen what was new in it
   if (!fromPop && v !== curView && !window.tourOn) history.pushState({ v }, "");   // each tab switch is a step the back gesture can undo
   curView = v;
   document.documentElement.dataset.view = v;
@@ -1588,6 +1612,7 @@ function switchView(v, fromPop) {
   document.documentElement.classList.toggle("zyon", v === "zy");
   document.querySelectorAll("nav.tabs button").forEach(b => b.classList.toggle("on", b.dataset.v === v));
   if (v === "up") renderUpcoming();
+  setNewChips();
   if (v === "sl") { slOff = 0; renderSalatPage(); }
   if (v === "zy") { const f = $("zyFrame"); document.documentElement.style.setProperty("--navh", document.querySelector("nav.tabs").offsetHeight + "px"); if (!f.src) f.src = f.dataset.src; else { const top = () => { try { f.contentWindow.resetScroll ? f.contentWindow.resetScroll() : f.contentWindow.scrollTo(0, 0); } catch {} }; top(); requestAnimationFrame(top); } }
   window.scrollTo(0, 0);
@@ -1711,7 +1736,7 @@ document.addEventListener("keydown", e => {
   setInterval(() => { if (bar.classList.contains("on")) fill(); }, 30000);
   window.addEventListener("hashchange", upd); document.addEventListener("click", () => setTimeout(upd, 50));
 })();
-const APP_V = 327, APP_VERSION = vName(APP_V) + " (2026-12-10)";
+const APP_V = 328, APP_VERSION = vName(APP_V) + " (2026-12-10)";
 document.getElementById("appVer").textContent = APP_VERSION;
 applyStatic(); applyTheme(); setupConv(); setupSubscribe(); renderAll(); salaatSync();
 /* ---------- Azaan (plays the bundled Bohra azaan while the app is open) ---------- */
