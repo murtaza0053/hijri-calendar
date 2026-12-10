@@ -11,9 +11,9 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="icon" href="icons/icon-192.png">
-<link rel="stylesheet" href="themes.css?v=331">
-<script src="theme-init.js?v=331"></script>
-<script src="nozoom.js?v=331"></script>
+<link rel="stylesheet" href="themes.css?v=332">
+<script src="theme-init.js?v=332"></script>
+<script src="nozoom.js?v=332"></script>
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font:15px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
@@ -37,11 +37,8 @@ main{max-width:460px;margin:0 auto;padding:22px 20px calc(env(safe-area-inset-bo
 .card{background:var(--card,#fff);border:1px solid var(--line,#e6e0d4);border-radius:22px;padding:22px 14px;min-height:196px;display:flex;flex-direction:column;align-items:center;justify-content:center}
 .plus{font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--muted,#777);text-transform:uppercase}
 .ar{font:700 46px/1.5 "Amiri","Scheherazade New","Noto Naskh Arabic",serif;direction:rtl;margin:2px 0 0}
-.rm{font-size:16px;font-weight:600;color:var(--muted,#777)}
-.salam{display:inline-block;margin:14px 0 12px;padding:5px 14px;border-radius:999px;background:color-mix(in srgb,var(--gold,#c9962b) 18%,transparent);font-size:13px;font-weight:600;visibility:hidden}
-.salam.on{visibility:visible}
 button{font:inherit;border:0;cursor:pointer}
-#next{width:100%;border-radius:999px;background:var(--brand,#6b1824);color:var(--on-brand,#fff);font-size:19px;font-weight:700;padding:21px;margin-top:6px;touch-action:manipulation;user-select:none;box-shadow:0 8px 22px color-mix(in srgb,var(--brand,#6b1824) 32%,transparent)}
+#next{width:100%;border-radius:999px;background:var(--brand,#6b1824);color:var(--on-brand,#fff);font-size:19px;font-weight:700;padding:21px;margin-top:22px;touch-action:manipulation;user-select:none;box-shadow:0 8px 22px color-mix(in srgb,var(--brand,#6b1824) 32%,transparent)}
 #next:active{transform:scale(.98)}
 .acts{display:flex;justify-content:center;gap:22px;margin-top:10px}
 .txt{background:none;color:var(--muted,#777);font-size:14px;font-weight:600;padding:10px 6px}
@@ -63,16 +60,14 @@ button{font:inherit;border:0;cursor:pointer}
   <div class="card">
     <div class="plus" id="plus"></div>
     <div class="ar" id="ar"></div>
-    <div class="rm" id="rm"></div>
   </div>
-  <div class="salam" id="sm"></div>
   <button id="next"></button>
   <div class="acts"><button class="txt" id="undo"></button><button class="txt" id="reset"></button></div>
   <div class="up" id="up"></div>
   <div class="tot"><span id="totL"></span><select id="tot"></select></div>
 </main>
-<script src="haptic.js?v=331"></script>
-<script src="wakelock.js?v=331"></script>
+<script src="haptic.js?v=332"></script>
+<script src="wakelock.js?v=332"></script>
 <script>
 const ls = { get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
 const TX = {
@@ -98,16 +93,14 @@ function render() {
   $("tt").textContent = L.t; document.title = L.t;
   $("rkw").textContent = L.rkw.toUpperCase();
   $("rn").textContent = fin ? "✓" : r; $("of").textContent = "/ " + st.n;
-  $("sl").textContent = fin ? L.done : f(L.salam, { a: pair, b: st.n / 2 }) + " · " + f(L.rk, { r: inPair });
+  $("sl").textContent = fin ? f(L.doneS, { n: st.n }) : f(L.salam, { a: pair, b: st.n / 2 }) + " · " + f(L.rk, { r: inPair });
   $("seg").innerHTML = Array.from({ length: st.n / 2 }, (_, k) => `<i>${[0, 1].map(h => { const i = k * 2 + h; return `<u class="${i < st.d ? "on" : i === st.d && !fin ? "cur" : ""}"></u>`; }).join("")}</i>`).join("");
   $("plus").textContent = fin ? "" : L.plus;
   $("ar").textContent = fin ? "🤲" : surah(r).a;
-  $("rm").textContent = fin ? f(L.doneS, { n: st.n }) : surah(r).e;
-  $("sm").textContent = L.sm; $("sm").classList.toggle("on", !fin && inPair === 2);
   $("next").textContent = fin ? L.reset : L.next;
   $("undo").textContent = L.undo; $("undo").disabled = st.d === 0;
   $("reset").textContent = L.reset;
-  $("up").textContent = !fin && r < st.n ? f(L.up, { s: surah(r + 1).e }) : "";
+  $("up").textContent = !fin && r < st.n ? f(L.up, { s: surah(r + 1).a }) : "";
   $("totL").textContent = L.tot;
 }
 function next() {
