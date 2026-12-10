@@ -11,9 +11,9 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="icon" href="icons/icon-192.png">
-<link rel="stylesheet" href="themes.css?v=332">
-<script src="theme-init.js?v=332"></script>
-<script src="nozoom.js?v=332"></script>
+<link rel="stylesheet" href="themes.css?v=333">
+<script src="theme-init.js?v=333"></script>
+<script src="nozoom.js?v=333"></script>
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font:15px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
@@ -35,17 +35,30 @@ main{max-width:460px;margin:0 auto;padding:22px 20px calc(env(safe-area-inset-bo
 .seg i u.on{background:var(--brand,#6b1824)}
 .seg i u.cur{background:var(--gold,#c9962b)}
 .card{background:var(--card,#fff);border:1px solid var(--line,#e6e0d4);border-radius:22px;padding:22px 14px;min-height:196px;display:flex;flex-direction:column;align-items:center;justify-content:center}
-.plus{font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--muted,#777);text-transform:uppercase}
-.ar{font:700 46px/1.5 "Amiri","Scheherazade New","Noto Naskh Arabic",serif;direction:rtl;margin:2px 0 0}
+.plus{font-size:12px;color:var(--muted,#777);margin-top:2px;min-height:18px}
+.ar{font:700 46px/1.5 "Amiri","Scheherazade New","Noto Naskh Arabic",serif;direction:rtl;margin:2px 0 0;background:none;border:0;color:inherit;cursor:pointer;padding:0 6px;border-radius:12px}
+.ar:active{background:color-mix(in srgb,var(--brand) 10%,transparent)}
 button{font:inherit;border:0;cursor:pointer}
 #next{width:100%;border-radius:999px;background:var(--brand,#6b1824);color:var(--on-brand,#fff);font-size:19px;font-weight:700;padding:21px;margin-top:22px;touch-action:manipulation;user-select:none;box-shadow:0 8px 22px color-mix(in srgb,var(--brand,#6b1824) 32%,transparent)}
 #next:active{transform:scale(.98)}
-.acts{display:flex;justify-content:center;gap:22px;margin-top:10px}
+.acts{display:flex;justify-content:center;align-items:center;gap:18px;margin-top:14px}
 .txt{background:none;color:var(--muted,#777);font-size:14px;font-weight:600;padding:10px 6px}
-.txt:disabled{opacity:.35}
+.ubtn{border:1.5px solid var(--brand,#6b1824)!important;color:var(--brand,#6b1824);background:color-mix(in srgb,var(--brand,#6b1824) 8%,transparent);border-radius:999px;font-size:16px;font-weight:700;padding:11px 24px}
+.ubtn:active{background:color-mix(in srgb,var(--brand,#6b1824) 18%,transparent)}
+.ubtn:disabled{opacity:.35}
 .up{color:var(--muted,#777);font-size:14px;margin-top:8px;min-height:20px}
-.tot{margin-top:20px;color:var(--muted,#777);font-size:13px}
-.tot select{font:inherit;color:var(--ink);background:transparent;border:1px solid var(--line,#ccc);border-radius:999px;padding:6px 10px;margin-left:6px}
+#sheetBg{position:fixed;inset:0;z-index:20;background:rgba(0,0,0,.45);display:flex;align-items:flex-end;justify-content:center}
+#sheetBg[hidden]{display:none}
+#sheet{width:100%;max-width:520px;max-height:86vh;max-height:86dvh;background:var(--bg);border-radius:24px 24px 0 0;display:flex;flex-direction:column;animation:up .22s ease-out}
+@keyframes up{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
+.sh{display:flex;align-items:center;justify-content:space-between;padding:14px 18px 10px;border-bottom:1px solid var(--line,#e6e0d4)}
+.sh b{font-size:17px}
+#shX{background:var(--chip,#eee);color:var(--ink);width:34px;height:34px;border-radius:50%;font-size:15px}
+#shB{overflow-y:auto;padding:14px 18px calc(env(safe-area-inset-bottom) + 22px);direction:rtl;text-align:center;font-family:"AmiriQuran","Amiri","Noto Naskh Arabic",serif;font-size:28px;line-height:2.4;-webkit-overflow-scrolling:touch}
+#shB .bs{font-size:26px;margin-bottom:6px}
+#shB .an{display:inline-grid;place-items:center;width:1.55em;height:1.55em;margin:0 6px;font-size:14px;font-weight:600;line-height:1;color:var(--muted,#777);border:1px solid var(--line,#ccc);border-radius:50%;font-family:-apple-system,"Segoe UI",Roboto,sans-serif}
+body.lock{overflow:hidden}
+@font-face{font-family:"AmiriQuran";src:url(dua/fonts/AmiriQuran-arabic.woff2) format("woff2");font-display:swap}
 </style>
 </head>
 <body>
@@ -58,23 +71,23 @@ button{font:inherit;border:0;cursor:pointer}
   </div>
   <div class="seg" id="seg"></div>
   <div class="card">
+    <button class="ar" id="ar" type="button"></button>
     <div class="plus" id="plus"></div>
-    <div class="ar" id="ar"></div>
   </div>
   <button id="next"></button>
-  <div class="acts"><button class="txt" id="undo"></button><button class="txt" id="reset"></button></div>
+  <div class="acts"><button class="ubtn" id="undo"></button><button class="txt" id="reset"></button></div>
   <div class="up" id="up"></div>
-  <div class="tot"><span id="totL"></span><select id="tot"></select></div>
 </main>
-<script src="haptic.js?v=332"></script>
-<script src="wakelock.js?v=332"></script>
+<div id="sheetBg" hidden><div id="sheet" role="dialog" aria-modal="true"><div class="sh"><b id="shT"></b><button id="shX" aria-label="Close">✕</button></div><div id="shB"></div></div></div>
+<script src="haptic.js?v=333"></script>
+<script src="wakelock.js?v=333"></script>
 <script>
 const ls = { get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
 const TX = {
-  en: { rkw: "Rakat", t: "Washeq counter", salam: "Salam {a} of {b}", rk: "Rakat {r} of 2", plus: "Al-Hamd +", next: "Done · next rakat", undo: "Undo", reset: "Start over", tot: "Rakat in this Washeq:", done: "Washeq complete ✓", doneS: "Mubarak! All {n} rakat are done.", sm: "Give Salam after this rakat", up: "Next: {s}", cnt: "{d} of {n} rakat done", ask: "Tap again to start over" },
-  gu: { rkw: "રકાત", t: "વાશિક કાઉન્ટર", salam: "સલામ {a} / {b}", rk: "રકાત {r} / 2", plus: "અલ-હમ્દ +", next: "થઈ ગયું · આગલી રકાત", undo: "પાછું", reset: "ફરીથી શરૂ કરો", tot: "આ વાશિકની રકાત:", done: "વાશિક પૂરું ✓", doneS: "મુબારક! બધી {n} રકાત પૂરી થઈ.", sm: "આ રકાત પછી સલામ ફેરવો", up: "આગળ: {s}", cnt: "{n} માંથી {d} રકાત થઈ", ask: "ફરી શરૂ કરવા ફરીથી ટેપ કરો" },
-  hi: { rkw: "Rakat", t: "Washeq counter", salam: "Salam {a} / {b}", rk: "Rakat {r} / 2", plus: "Alhamd +", next: "Ho gaya · agli rakat", undo: "Peeche", reset: "Phir se shuru", tot: "Is Washeq ki rakat:", done: "Washeq mukammal ✓", doneS: "Mubarak! Saari {n} rakat ho gayi.", sm: "Is rakat ke baad salam pherna hai", up: "Aage: {s}", cnt: "{n} me se {d} rakat ho gayi", ask: "Phir se shuru karne ke liye dobara dabao" },
-  ld: { rkw: "ركعة", t: "وشيق كاؤنٹر", salam: "سلام {a} / {b}", rk: "ركعة {r} / 2", plus: "الحمد +", next: "تھئي گيو · آگل ركعة", undo: "پاچھا", reset: "پھر شروع كرو", tot: "آ وشيق ني ركعتو:", done: "وشيق تمام ✓", doneS: "مبارك! سگلي {n} ركعتو تھئي گئي.", sm: "آ ركعة پچھي سلام پھيرو", up: "آگل: {s}", cnt: "{n} ما تھي {d} ركعتو تھئي", ask: "پھر شروع كرواں بيجي واري دباؤ" },
+  en: { read: "Tap the name to read the surah", rkw: "Rakat", t: "Washeq counter", salam: "Salam {a} of {b}", rk: "Rakat {r} of 2", plus: "Al-Hamd +", next: "Done · next rakat", undo: "Undo", reset: "Start over", tot: "Rakat in this Washeq:", done: "Washeq complete ✓", doneS: "Mubarak! All {n} rakat are done.", sm: "Give Salam after this rakat", up: "Next: {s}", cnt: "{d} of {n} rakat done", ask: "Tap again to start over" },
+  gu: { read: "સૂરત વાંચવા નામ પર ટેપ કરો", rkw: "રકાત", t: "વાશિક કાઉન્ટર", salam: "સલામ {a} / {b}", rk: "રકાત {r} / 2", plus: "અલ-હમ્દ +", next: "થઈ ગયું · આગલી રકાત", undo: "પાછું", reset: "ફરીથી શરૂ કરો", tot: "આ વાશિકની રકાત:", done: "વાશિક પૂરું ✓", doneS: "મુબારક! બધી {n} રકાત પૂરી થઈ.", sm: "આ રકાત પછી સલામ ફેરવો", up: "આગળ: {s}", cnt: "{n} માંથી {d} રકાત થઈ", ask: "ફરી શરૂ કરવા ફરીથી ટેપ કરો" },
+  hi: { read: "Surat padhne ke liye naam par tap karo", rkw: "Rakat", t: "Washeq counter", salam: "Salam {a} / {b}", rk: "Rakat {r} / 2", plus: "Alhamd +", next: "Ho gaya · agli rakat", undo: "Peeche", reset: "Phir se shuru", tot: "Is Washeq ki rakat:", done: "Washeq mukammal ✓", doneS: "Mubarak! Saari {n} rakat ho gayi.", sm: "Is rakat ke baad salam pherna hai", up: "Aage: {s}", cnt: "{n} me se {d} rakat ho gayi", ask: "Phir se shuru karne ke liye dobara dabao" },
+  ld: { read: "سورة پڑهوا نام پر ٹيپ كرو", rkw: "ركعة", t: "وشيق كاؤنٹر", salam: "سلام {a} / {b}", rk: "ركعة {r} / 2", plus: "الحمد +", next: "تھئي گيو · آگل ركعة", undo: "پاچھا", reset: "پھر شروع كرو", tot: "آ وشيق ني ركعتو:", done: "وشيق تمام ✓", doneS: "مبارك! سگلي {n} ركعتو تھئي گئي.", sm: "آ ركعة پچھي سلام پھيرو", up: "آگل: {s}", cnt: "{n} ما تھي {d} ركعتو تھئي", ask: "پھر شروع كرواں بيجي واري دباؤ" },
 };
 const L = TX[ls.get("lang", "en")] || TX.en, $ = id => document.getElementById(id);
 const f = (s, v) => s.replace(/\{(\w+)\}/g, (_, k) => v[k]);
@@ -84,7 +97,7 @@ const SEQ = Object.keys(NM).map(Number).sort((x, y) => y - x);
 const MAX = SEQ.length;   // 24 — a Washeq is at most 24 rakat
 const surah = r => { const n = SEQ[r - 1], [a, e] = NM[n].split("|"); return { a: "سورة " + a, e: `${e} (${n})` }; };
 let st = ls.get("washeq", { n: 24, d: 0 });
-if (!(st.n >= 2 && st.n <= MAX && st.n % 2 === 0)) st = { n: 24, d: 0 };
+st.n = MAX;   // a Washeq is always the full 24 rakat
 st.d = Math.min(st.d, st.n);
 const save = () => ls.set("washeq", st);
 let pendH = null;   // iOS only allows the haptic from a touchend/click
@@ -95,13 +108,12 @@ function render() {
   $("rn").textContent = fin ? "✓" : r; $("of").textContent = "/ " + st.n;
   $("sl").textContent = fin ? f(L.doneS, { n: st.n }) : f(L.salam, { a: pair, b: st.n / 2 }) + " · " + f(L.rk, { r: inPair });
   $("seg").innerHTML = Array.from({ length: st.n / 2 }, (_, k) => `<i>${[0, 1].map(h => { const i = k * 2 + h; return `<u class="${i < st.d ? "on" : i === st.d && !fin ? "cur" : ""}"></u>`; }).join("")}</i>`).join("");
-  $("plus").textContent = fin ? "" : L.plus;
+  $("plus").textContent = fin ? "" : L.read;
   $("ar").textContent = fin ? "🤲" : surah(r).a;
   $("next").textContent = fin ? L.reset : L.next;
-  $("undo").textContent = L.undo; $("undo").disabled = st.d === 0;
+  $("undo").textContent = "↶ " + L.undo; $("undo").disabled = st.d === 0;
   $("reset").textContent = L.reset;
   $("up").textContent = !fin && r < st.n ? f(L.up, { s: surah(r + 1).a }) : "";
-  $("totL").textContent = L.tot;
 }
 function next() {
   if (st.d >= st.n) { st.d = 0; pendH = "tap"; }
@@ -116,11 +128,19 @@ $("reset").onclick = () => {
   if (st.d === 0 || rt) { clearTimeout(rt); rt = 0; st.d = 0; save(); render(); return; }
   $("reset").textContent = L.ask; rt = setTimeout(() => { rt = 0; render(); }, 3000);
 };
+let TXT = null;
+async function openSheet() {
+  if (st.d >= st.n) return;
+  const n = SEQ[st.d], an = a => String(a).replace(/\d/g, d => "٠١٢٣٤٥٦٧٨٩"[d]);
+  $("shT").textContent = surah(st.d + 1).a; $("shB").innerHTML = ""; $("sheetBg").hidden = false; document.body.classList.add("lock");
+  try { TXT = TXT || await fetch("washeq-text.json").then(r => r.json()); } catch { $("shB").textContent = "…"; return; }
+  if (!$("sheetBg").hidden) $("shB").innerHTML = `<div class="bs">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>` + TXT[n].map((v, i) => `${v}<span class="an">${an(i + 1)}</span>`).join(" ");
+}
+const closeSheet = () => { $("sheetBg").hidden = true; document.body.classList.remove("lock"); };
+$("ar").onclick = openSheet; $("shX").onclick = closeSheet;
+$("sheetBg").onclick = e => { if (e.target === $("sheetBg")) closeSheet(); };
+document.addEventListener("keydown", e => { if (e.key === "Escape") closeSheet(); });
 $("back").onclick = e => { if (history.length > 1) { e.preventDefault(); history.back(); } };   // back to wherever it was opened from (Dua list or Miqaat)
-const sel = $("tot");
-for (let n = 2; n <= MAX; n += 2) sel.add(new Option(n + " / " + n / 2, n));
-sel.value = st.n;
-sel.onchange = () => { st.n = +sel.value; st.d = Math.min(st.d, st.n); save(); render(); };
 render();
 </script>
 </body>
