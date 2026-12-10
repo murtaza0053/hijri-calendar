@@ -102,6 +102,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-10
 
+**v336**
+
+- Washeq counter: colourful surah pop-up (each letter takes the colour of its zabar/zer/pesh/shadda), slower and more natural confetti, and the Salam/Rakat text lines are gone.
+
 **v335**
 
 - Surah pages: the "hold to play" hint now sits under the surah title.
