@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Washeq counter</title>
+<meta name="theme-color" content="#6b1824">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="themes.css?v=325">
+<script src="theme-init.js?v=325"></script>
+<script src="nozoom.js?v=325"></script>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font:15px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+header{position:sticky;top:0;z-index:5;background:var(--hdr);color:var(--hdr-ink);padding:calc(env(safe-area-inset-top) + 8px) 10px 8px;display:flex;align-items:center;gap:6px}
+header a{color:inherit;text-decoration:none;font-size:26px;width:40px;height:40px;display:grid;place-items:center}
+header b{flex:1;font-size:17px}
+main{max-width:480px;margin:0 auto;padding:16px 16px calc(env(safe-area-inset-bottom) + 24px);text-align:center}
+.bar{height:8px;border-radius:4px;background:var(--line,#ddd);overflow:hidden;margin:4px 0 6px}
+.bar i{display:block;height:100%;background:var(--brand,#6b1824);width:0;transition:width .25s}
+.cnt{color:var(--muted,#777);font-size:14px}
+.sl{font-size:22px;font-weight:700;margin:14px 0 2px}
+.card{background:var(--card,#fff);border-radius:18px;padding:22px 14px;margin:12px 0;box-shadow:0 1px 6px rgba(0,0,0,.08)}
+.rk{color:var(--muted,#777);font-size:14px}
+.ar{font:700 44px/1.5 "Amiri","Scheherazade New","Noto Naskh Arabic",serif;direction:rtl;margin:6px 0 0}
+.rm{font-size:17px;font-weight:600}
+.plus{color:var(--muted,#777);font-size:14px;margin-top:6px}
+button{font:inherit;border:0;cursor:pointer}
+#next{width:100%;border-radius:18px;background:var(--brand,#6b1824);color:#fff;font-size:20px;font-weight:700;padding:22px;margin-top:6px;touch-action:manipulation;user-select:none}
+#next:active{transform:scale(.98)}
+.sec{border:1px solid var(--line,#ccc);border-radius:24px;background:transparent;color:var(--ink);padding:10px 18px;margin:12px 4px 0}
+.up{color:var(--muted,#777);font-size:14px;margin-top:12px;min-height:20px}
+.tot{margin-top:18px;color:var(--muted,#777);font-size:13px}
+.tot select{font:inherit;color:var(--ink);background:var(--card,#fff);border:1px solid var(--line,#ccc);border-radius:10px;padding:6px 8px;margin-left:6px}
+.salam{display:inline-block;background:var(--card,#fff);border:1px dashed var(--brand,#6b1824);border-radius:12px;padding:4px 12px;margin-top:8px;font-size:14px;visibility:hidden}
+.salam.on{visibility:visible}
+</style>
+</head>
+<body>
+<header><a href="./#mq" id="back" aria-label="Back">‹</a><b id="tt"></b></header>
+<main>
+  <div class="cnt" id="cnt"></div>
+  <div class="bar"><i id="pg"></i></div>
+  <div class="sl" id="sl"></div>
+  <div class="card">
+    <div class="rk" id="rk"></div>
+    <div class="plus" id="plus"></div>
+    <div class="ar" id="ar"></div>
+    <div class="rm" id="rm"></div>
+    <div class="salam" id="sm"></div>
+  </div>
+  <button id="next"></button>
+  <div><button class="sec" id="undo"></button><button class="sec" id="reset"></button></div>
+  <div class="up" id="up"></div>
+  <div class="tot"><span id="totL"></span><select id="tot"></select></div>
+</main>
+<script src="haptic.js?v=325"></script>
+<script src="wakelock.js?v=325"></script>
+<script>
+const ls = { get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
+const TX = {
+  en: { t: "Washeq counter", salam: "Salam {a} of {b}", rk: "Rakat {r} of 2", plus: "Al-Hamd +", next: "Done · next rakat", undo: "Undo", reset: "Start over", tot: "Rakat in this Washeq:", done: "Washeq complete ✓", doneS: "Mubarak! All {n} rakat are done.", sm: "Give Salam after this rakat", up: "Next: {s}", cnt: "{d} of {n} rakat done", ask: "Start over from the beginning?" },
+  gu: { t: "વાશિક કાઉન્ટર", salam: "સલામ {a} / {b}", rk: "રકાત {r} / 2", plus: "અલ-હમ્દ +", next: "થઈ ગયું · આગલી રકાત", undo: "પાછું", reset: "ફરીથી શરૂ કરો", tot: "આ વાશિકની રકાત:", done: "વાશિક પૂરું ✓", doneS: "મુબારક! બધી {n} રકાત પૂરી થઈ.", sm: "આ રકાત પછી સલામ ફેરવો", up: "આગળ: {s}", cnt: "{n} માંથી {d} રકાત થઈ", ask: "શરૂઆતથી ફરી શરૂ કરવું?" },
+  hi: { t: "Washeq counter", salam: "Salam {a} / {b}", rk: "Rakat {r} / 2", plus: "Alhamd +", next: "Ho gaya · agli rakat", undo: "Peeche", reset: "Phir se shuru", tot: "Is Washeq ki rakat:", done: "Washeq mukammal ✓", doneS: "Mubarak! Saari {n} rakat ho gayi.", sm: "Is rakat ke baad salam pherna hai", up: "Aage: {s}", cnt: "{n} me se {d} rakat ho gayi", ask: "Shuru se dobara shuru karna hai?" },
+  ld: { t: "وشيق كاؤنٹر", salam: "سلام {a} / {b}", rk: "ركعة {r} / 2", plus: "الحمد +", next: "تھئي گيو · آگل ركعة", undo: "پاچھا", reset: "پھر شروع كرو", tot: "آ وشيق ني ركعتو:", done: "وشيق تمام ✓", doneS: "مبارك! سگلي {n} ركعتو تھئي گئي.", sm: "آ ركعة پچھي سلام پھيرو", up: "آگل: {s}", cnt: "{n} ما تھي {d} ركعتو تھئي", ask: "شروعات تھي پھر شروع كرو؟" },
+};
+const L = TX[ls.get("lang", "en")] || TX.en, $ = id => document.getElementById(id);
+const f = (s, v) => s.replace(/\{(\w+)\}/g, (_, k) => v[k]);
+// rakat r (1-based) reads Al-Hamd + surah (115 − r): An-Naas (114), Al-Falaq (113), Al-Ikhlas (112) … up to Al-Qiyamah (75)
+const S = ["القيامة|Al-Qiyamah","الإنسان|Al-Insan","المرسلات|Al-Mursalat","النبأ|An-Naba","النازعات|An-Naziat","عبس|Abasa","التكوير|At-Takwir","الانفطار|Al-Infitar","المطففين|Al-Mutaffifin","الانشقاق|Al-Inshiqaq","البروج|Al-Buruj","الطارق|At-Tariq","الأعلى|Al-Ala","الغاشية|Al-Ghashiyah","الفجر|Al-Fajr","البلد|Al-Balad","الشمس|Ash-Shams","الليل|Al-Layl","الضحى|Ad-Duha","الشرح|Ash-Sharh","التين|At-Tin","العلق|Al-Alaq","القدر|Al-Qadr","البينة|Al-Bayyinah","الزلزلة|Az-Zalzalah","العاديات|Al-Adiyat","القارعة|Al-Qariah","التكاثر|At-Takathur","العصر|Al-Asr","الهمزة|Al-Humazah","الفيل|Al-Fil","قريش|Quraysh","الماعون|Al-Maun","الكوثر|Al-Kawthar","الكافرون|Al-Kafirun","النصر|An-Nasr","المسد|Al-Masad","الإخلاص|Al-Ikhlas","الفلق|Al-Falaq","الناس|An-Nas"];
+const MAX = S.length;   // 40
+const surah = r => { const [a, e] = S[MAX - r].split("|"); return { a: "سورة " + a, e: `${e} (${115 - r})` }; };
+let st = ls.get("washeq", { n: 24, d: 0 });
+if (!(st.n >= 2 && st.n <= MAX && st.n % 2 === 0)) st = { n: 24, d: 0 };
+st.d = Math.min(st.d, st.n);
+const save = () => ls.set("washeq", st);
+let pendH = null;   // iOS only allows the haptic from a touchend/click
+function render() {
+  const fin = st.d >= st.n, r = fin ? st.n : st.d + 1, pair = Math.ceil(r / 2), inPair = (r - 1) % 2 + 1;
+  $("tt").textContent = L.t; document.title = L.t;
+  $("cnt").textContent = f(L.cnt, { d: st.d, n: st.n });
+  $("pg").style.width = (st.d / st.n * 100) + "%";
+  $("sl").textContent = fin ? L.done : f(L.salam, { a: pair, b: st.n / 2 });
+  $("rk").textContent = fin ? "" : f(L.rk, { r: inPair });
+  $("plus").textContent = fin ? "" : L.plus;
+  $("ar").textContent = fin ? "🤲" : surah(r).a;
+  $("rm").textContent = fin ? f(L.doneS, { n: st.n }) : surah(r).e;
+  $("sm").textContent = L.sm; $("sm").classList.toggle("on", !fin && inPair === 2);
+  $("next").textContent = fin ? L.reset : L.next;
+  $("undo").textContent = L.undo; $("undo").disabled = st.d === 0; $("undo").style.opacity = st.d === 0 ? .4 : 1;
+  $("reset").textContent = L.reset;
+  $("up").textContent = !fin && r < st.n ? f(L.up, { s: surah(r + 1).e }) : "";
+  $("totL").textContent = L.tot;
+}
+function next() {
+  if (st.d >= st.n) { st.d = 0; pendH = "tap"; }
+  else { st.d++; pendH = st.d >= st.n ? "done" : st.d % 2 === 0 ? "done" : "tap"; }   // longer buzz at each salam
+  save(); render();
+}
+$("next").addEventListener("pointerdown", e => { e.preventDefault(); next(); if (e.pointerType === "mouse" && pendH) haptic(pendH); });
+$("next").addEventListener("touchend", () => { if (pendH) { haptic(pendH); pendH = null; } }, { passive: true });
+$("undo").onclick = () => { if (st.d > 0) { st.d--; save(); render(); } };
+$("reset").onclick = () => { if (st.d === 0 || confirm(L.ask)) { st.d = 0; save(); render(); } };
+const sel = $("tot");
+for (let n = 2; n <= MAX; n += 2) sel.add(new Option(n + " / " + n / 2, n));
+sel.value = st.n;
+sel.onchange = () => { st.n = +sel.value; st.d = Math.min(st.d, st.n); save(); render(); };
+render();
+</script>
+</body>
+</html>

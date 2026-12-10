@@ -120,7 +120,7 @@ export function dueEvents(s, ws, cache, miq) {
     // Washeq raat: a reminder every evening for the 7 days before it
     for (let n = 1; n <= 7; n++) {
       const [wy, wm, wd] = ymd(p.y, p.m, p.d, n), ws2 = miqOn(wy, wm, wd, miq).filter(q => q.washeq);
-      if (ws2.length) { const h2 = H.fromAJD(H.gToAJD(wy, wm, wd)); out.push({ title: fill(T.wsq, { n }), body: fill(T.wsqB, { t: ws2.map(q => q.title).join(" · "), d: `${h2.d} ${H.SHORT[h2.m]} ${h2.y}H` }), url: "./#mq", tag: "miq-washeq-" + n }); }
+      if (ws2.length) { const h2 = H.fromAJD(H.gToAJD(wy, wm, wd)); out.push({ title: fill(T.wsq, { n }), body: fill(T.wsqB, { t: ws2.map(q => q.title).join(" · "), d: `${h2.d} ${H.SHORT[h2.m]} ${h2.y}H` }), url: "./washeq.html", tag: "miq-washeq-" + n }); }
     }
   }
   if (at("miq2", "08:00") && pr.miq) {   // 08:00 two days before: that day's miqaats (Washeq raat has its own 7-day countdown)
