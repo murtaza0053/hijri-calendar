@@ -102,6 +102,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-10
 
+**v326**
+
+- Washeq counter: the Done button no longer moves between rakats; "Start over" asks with a second tap.
+
 **v325**
 
 - New: Washeq counter — tap once per rakat; it shows the surah for each rakat and when to give Salam. Open it from the Washeq miqaat or its reminder.

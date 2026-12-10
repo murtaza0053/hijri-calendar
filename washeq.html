@@ -11,9 +11,9 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="icon" href="icons/icon-192.png">
-<link rel="stylesheet" href="themes.css?v=325">
-<script src="theme-init.js?v=325"></script>
-<script src="nozoom.js?v=325"></script>
+<link rel="stylesheet" href="themes.css?v=326">
+<script src="theme-init.js?v=326"></script>
+<script src="nozoom.js?v=326"></script>
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font:15px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
@@ -25,7 +25,7 @@ main{max-width:480px;margin:0 auto;padding:16px 16px calc(env(safe-area-inset-bo
 .bar i{display:block;height:100%;background:var(--brand,#6b1824);width:0;transition:width .25s}
 .cnt{color:var(--muted,#777);font-size:14px}
 .sl{font-size:22px;font-weight:700;margin:14px 0 2px}
-.card{background:var(--card,#fff);border-radius:18px;padding:22px 14px;margin:12px 0;box-shadow:0 1px 6px rgba(0,0,0,.08)}
+.card{background:var(--card,#fff);border-radius:18px;padding:22px 14px;margin:12px 0;min-height:310px;display:flex;flex-direction:column;justify-content:center;box-shadow:0 1px 6px rgba(0,0,0,.08)}
 .rk{color:var(--muted,#777);font-size:14px}
 .ar{font:700 44px/1.5 "Amiri","Scheherazade New","Noto Naskh Arabic",serif;direction:rtl;margin:6px 0 0}
 .rm{font-size:17px;font-weight:600}
@@ -59,15 +59,15 @@ button{font:inherit;border:0;cursor:pointer}
   <div class="up" id="up"></div>
   <div class="tot"><span id="totL"></span><select id="tot"></select></div>
 </main>
-<script src="haptic.js?v=325"></script>
-<script src="wakelock.js?v=325"></script>
+<script src="haptic.js?v=326"></script>
+<script src="wakelock.js?v=326"></script>
 <script>
 const ls = { get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
 const TX = {
-  en: { t: "Washeq counter", salam: "Salam {a} of {b}", rk: "Rakat {r} of 2", plus: "Al-Hamd +", next: "Done · next rakat", undo: "Undo", reset: "Start over", tot: "Rakat in this Washeq:", done: "Washeq complete ✓", doneS: "Mubarak! All {n} rakat are done.", sm: "Give Salam after this rakat", up: "Next: {s}", cnt: "{d} of {n} rakat done", ask: "Start over from the beginning?" },
-  gu: { t: "વાશિક કાઉન્ટર", salam: "સલામ {a} / {b}", rk: "રકાત {r} / 2", plus: "અલ-હમ્દ +", next: "થઈ ગયું · આગલી રકાત", undo: "પાછું", reset: "ફરીથી શરૂ કરો", tot: "આ વાશિકની રકાત:", done: "વાશિક પૂરું ✓", doneS: "મુબારક! બધી {n} રકાત પૂરી થઈ.", sm: "આ રકાત પછી સલામ ફેરવો", up: "આગળ: {s}", cnt: "{n} માંથી {d} રકાત થઈ", ask: "શરૂઆતથી ફરી શરૂ કરવું?" },
-  hi: { t: "Washeq counter", salam: "Salam {a} / {b}", rk: "Rakat {r} / 2", plus: "Alhamd +", next: "Ho gaya · agli rakat", undo: "Peeche", reset: "Phir se shuru", tot: "Is Washeq ki rakat:", done: "Washeq mukammal ✓", doneS: "Mubarak! Saari {n} rakat ho gayi.", sm: "Is rakat ke baad salam pherna hai", up: "Aage: {s}", cnt: "{n} me se {d} rakat ho gayi", ask: "Shuru se dobara shuru karna hai?" },
-  ld: { t: "وشيق كاؤنٹر", salam: "سلام {a} / {b}", rk: "ركعة {r} / 2", plus: "الحمد +", next: "تھئي گيو · آگل ركعة", undo: "پاچھا", reset: "پھر شروع كرو", tot: "آ وشيق ني ركعتو:", done: "وشيق تمام ✓", doneS: "مبارك! سگلي {n} ركعتو تھئي گئي.", sm: "آ ركعة پچھي سلام پھيرو", up: "آگل: {s}", cnt: "{n} ما تھي {d} ركعتو تھئي", ask: "شروعات تھي پھر شروع كرو؟" },
+  en: { t: "Washeq counter", salam: "Salam {a} of {b}", rk: "Rakat {r} of 2", plus: "Al-Hamd +", next: "Done · next rakat", undo: "Undo", reset: "Start over", tot: "Rakat in this Washeq:", done: "Washeq complete ✓", doneS: "Mubarak! All {n} rakat are done.", sm: "Give Salam after this rakat", up: "Next: {s}", cnt: "{d} of {n} rakat done", ask: "Tap again to start over" },
+  gu: { t: "વાશિક કાઉન્ટર", salam: "સલામ {a} / {b}", rk: "રકાત {r} / 2", plus: "અલ-હમ્દ +", next: "થઈ ગયું · આગલી રકાત", undo: "પાછું", reset: "ફરીથી શરૂ કરો", tot: "આ વાશિકની રકાત:", done: "વાશિક પૂરું ✓", doneS: "મુબારક! બધી {n} રકાત પૂરી થઈ.", sm: "આ રકાત પછી સલામ ફેરવો", up: "આગળ: {s}", cnt: "{n} માંથી {d} રકાત થઈ", ask: "ફરી શરૂ કરવા ફરીથી ટેપ કરો" },
+  hi: { t: "Washeq counter", salam: "Salam {a} / {b}", rk: "Rakat {r} / 2", plus: "Alhamd +", next: "Ho gaya · agli rakat", undo: "Peeche", reset: "Phir se shuru", tot: "Is Washeq ki rakat:", done: "Washeq mukammal ✓", doneS: "Mubarak! Saari {n} rakat ho gayi.", sm: "Is rakat ke baad salam pherna hai", up: "Aage: {s}", cnt: "{n} me se {d} rakat ho gayi", ask: "Phir se shuru karne ke liye dobara dabao" },
+  ld: { t: "وشيق كاؤنٹر", salam: "سلام {a} / {b}", rk: "ركعة {r} / 2", plus: "الحمد +", next: "تھئي گيو · آگل ركعة", undo: "پاچھا", reset: "پھر شروع كرو", tot: "آ وشيق ني ركعتو:", done: "وشيق تمام ✓", doneS: "مبارك! سگلي {n} ركعتو تھئي گئي.", sm: "آ ركعة پچھي سلام پھيرو", up: "آگل: {s}", cnt: "{n} ما تھي {d} ركعتو تھئي", ask: "پھر شروع كرواں بيجي واري دباؤ" },
 };
 const L = TX[ls.get("lang", "en")] || TX.en, $ = id => document.getElementById(id);
 const f = (s, v) => s.replace(/\{(\w+)\}/g, (_, k) => v[k]);
@@ -110,7 +110,11 @@ function next() {
 $("next").addEventListener("pointerdown", e => { e.preventDefault(); next(); if (e.pointerType === "mouse" && pendH) haptic(pendH); });
 $("next").addEventListener("touchend", () => { if (pendH) { haptic(pendH); pendH = null; } }, { passive: true });
 $("undo").onclick = () => { if (st.d > 0) { st.d--; save(); render(); } };
-$("reset").onclick = () => { if (st.d === 0 || confirm(L.ask)) { st.d = 0; save(); render(); } };
+let rt = 0;   // two taps within 3 s: the first one only asks (no browser pop-up inside the app)
+$("reset").onclick = () => {
+  if (st.d === 0 || rt) { clearTimeout(rt); rt = 0; st.d = 0; save(); render(); return; }
+  $("reset").textContent = L.ask; rt = setTimeout(() => { rt = 0; render(); }, 3000);
+};
 $("back").onclick = e => { if (history.length > 1) { e.preventDefault(); history.back(); } };   // back to wherever it was opened from (Dua list or Miqaat)
 const sel = $("tot");
 for (let n = 2; n <= MAX; n += 2) sel.add(new Option(n + " / " + n / 2, n));
