@@ -102,6 +102,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-10
 
+**v344**
+
+- Washeq counter: the surah list now reads right to left — An-Naas on the right, Al-Falaq beside it, then the next row.
+
 **v343**
 
 - Washeq counter: Undo sits next to the Done button, and the 24 surahs are listed below in two columns — a tick appears on each one as you complete it.
