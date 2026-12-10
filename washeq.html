@@ -11,9 +11,9 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="icon" href="icons/icon-192.png">
-<link rel="stylesheet" href="themes.css?v=338">
-<script src="theme-init.js?v=338"></script>
-<script src="nozoom.js?v=338"></script>
+<link rel="stylesheet" href="themes.css?v=339">
+<script src="theme-init.js?v=339"></script>
+<script src="nozoom.js?v=339"></script>
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font:15px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
@@ -58,17 +58,26 @@ button{font:inherit;border:0;cursor:pointer}
 #sheetBg[hidden]{display:none}
 #sheet{position:relative;overflow:hidden;width:100%;max-width:520px;max-height:86vh;max-height:86dvh;background:var(--bg);border-radius:24px 24px 0 0;display:flex;flex-direction:column;animation:up .22s ease-out}
 @keyframes up{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
-#sheet::before,#sheet::after{content:"";position:absolute;width:84px;aspect-ratio:300/410;background:var(--brand);opacity:.32;pointer-events:none;-webkit-mask:url(quotes/corner.webp) 0 0/100% 100% no-repeat;mask:url(quotes/corner.webp) 0 0/100% 100% no-repeat;z-index:0}
-#sheet::before{left:0;top:0}
-#sheet::after{right:0;bottom:0;transform:rotate(180deg)}
 .sh,#shB{position:relative;z-index:1}
 .sh{display:flex;align-items:center;justify-content:space-between;padding:14px 18px 10px;border-bottom:1px solid var(--line,#e6e0d4)}
 .sh b{font-size:17px}
 #shX{background:var(--chip,#eee);color:var(--ink);width:34px;height:34px;border-radius:50%;font-size:15px}
-#shB{overflow-y:auto;padding:14px 18px calc(env(safe-area-inset-bottom) + 22px);direction:rtl;text-align:center;font-family:"AmiriQuran","Amiri","Noto Naskh Arabic",serif;font-size:28px;line-height:2.4;-webkit-overflow-scrolling:touch}
-#shB .bs{font-size:26px;margin-bottom:6px}
-#shB .an{display:inline-grid;place-items:center;width:1.55em;height:1.55em;margin:0 6px;font-size:14px;font-weight:600;line-height:1;color:var(--muted,#777);border:1px solid var(--line,#ccc);border-radius:50%;font-family:-apple-system,"Segoe UI",Roboto,sans-serif}
-#shB .hf{color:#1e88e5}#shB .hk{color:#e53935}#shB .hd{color:#2e9e44}#shB .hs{color:#8e24aa}#shB .hu{color:#00897b}#shB .hm{color:#d81b60}#shB .ho{color:#f57c00}
+#shB{overflow-y:auto;padding:12px 12px calc(env(safe-area-inset-bottom) + 22px);direction:rtl;text-align:center;font-family:"AmiriQuran","Amiri","Noto Naskh Arabic",serif;-webkit-overflow-scrolling:touch}
+.mp{padding:7px;background:#fffefb;color:#111;border:7px solid transparent;border-image:repeating-linear-gradient(135deg,#1f8f7a 0 7px,#e0b65a 7px 9px,#1f8f7a 9px 16px) 7;box-shadow:0 1px 8px rgba(0,0,0,.15)}
+.mp .in{padding:6px 6px 8px;border:1.5px solid #1f8f7a}
+.bn{display:flex;align-items:center;justify-content:space-between;gap:6px;margin:4px 0 8px;padding:5px 8px;border-radius:3px;background:repeating-linear-gradient(45deg,#1b7a52 0 6px,#2aa876 6px 7px,#1b7a52 7px 13px);border:2px solid #e0b65a}
+.bn .med{flex:none;width:52px;height:52px;border-radius:50%;background:radial-gradient(#2fbf86,#14694a);border:2px solid #fff;box-shadow:0 0 0 2px #e0b65a;color:#fff;display:grid;place-items:center;text-align:center;font-size:11px;line-height:1.1}
+.bn .med b{display:block;font-size:19px;line-height:1.05}
+.bn .nm{flex:1;display:flex;align-items:center;justify-content:center;height:46px;background:#fffefb;color:#111;border:2px solid #e0b65a;border-radius:23px;font-size:25px;line-height:1;padding:0 6px 11px;box-shadow:inset 0 0 0 3px #fffefb,inset 0 0 0 4px #1b7a52}
+.mp .bs{font-size:27px;line-height:1.9;margin:2px 0 6px}
+.mp .vs{font-size:25px;line-height:2.3;text-align:justify;text-justify:inter-word;text-align-last:center;word-spacing:.04em}
+.mp .vs i{font-style:normal}
+.mp .num{display:inline-grid;place-items:center;width:1.7em;height:1.7em;margin:0 3px 0 10px;vertical-align:middle;font-size:16px;font-weight:700;line-height:1;color:#1b7a52;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cg fill='none' stroke='%23c9962b' stroke-width='1.8'%3E%3Ccircle cx='20' cy='20' r='17'/%3E%3Crect x='7' y='7' width='26' height='26' transform='rotate(45 20 20)' stroke='%231f8f7a'/%3E%3Crect x='7' y='7' width='26' height='26'/%3E%3C/g%3E%3C/svg%3E") center/100% 100% no-repeat}
+.tk{display:flex;flex-wrap:wrap;gap:4px 12px;justify-content:center;margin:8px 0 2px;padding:6px;border-top:1.5px solid #1f8f7a;font-size:14px;line-height:1.5}
+.tk span::before{content:"";display:inline-block;width:11px;height:11px;border-radius:50%;background:var(--c);margin-left:5px;vertical-align:-1px}
+.tj-madda_necessary{color:#ad1457}.tj-madda_obligatory,.tj-madda_obligatory_monfasel,.tj-madda_obligatory_mottasel{color:#f9a825}.tj-madda_permissible{color:#ef6c00}.tj-madda_normal{color:#e91e63}
+.tj-ikhafa,.tj-ikhafa_shafawi,.tj-idgham_ghunnah,.tj-ghunnah,.tj-iqlab,.tj-idgham_shafawi{color:#2e9e44}.tj-qalaqah{color:#29a3e8}
+.tj-ham_wasl,.tj-slnt,.tj-laam_shamsiyah,.tj-idgham_wo_ghunnah,.tj-idgham_mutajanisayn,.tj-idgham_mutaqaribayn{color:#9a9a9a}
 body.lock{overflow:hidden}
 @font-face{font-family:"AmiriQuran";src:url(dua/fonts/AmiriQuran-arabic.woff2) format("woff2");font-display:swap}
 </style>
@@ -89,8 +98,8 @@ body.lock{overflow:hidden}
 </main>
 <canvas id="fx" aria-hidden="true"></canvas>
 <div id="sheetBg" hidden><div id="sheet" role="dialog" aria-modal="true"><div class="sh"><b id="shT"></b><button id="shX" aria-label="Close">✕</button></div><div id="shB"></div></div></div>
-<script src="haptic.js?v=338"></script>
-<script src="wakelock.js?v=338"></script>
+<script src="haptic.js?v=339"></script>
+<script src="wakelock.js?v=339"></script>
 <script>
 const ls = { get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
 const TX = {
@@ -166,18 +175,22 @@ $("reset").onclick = () => {
   $("reset").textContent = L.ask; rt = setTimeout(() => { rt = 0; render(); }, 3000);
 };
 let TXT = null;
-// A browser colours a letter and its marks as one piece, so each letter takes the colour of its mark:
-// fatha blue, kasra red, damma green, shadda purple, sukun teal, madda pink, other small signs orange (letters without a mark stay plain)
-const MK = "\\u0610-\\u061A\\u064B-\\u065F\\u0670\\u06D6-\\u06DC\\u06DF-\\u06E8\\u06EA-\\u06ED";
-const CL = new RegExp(`([^${MK}])([${MK}]+)`, "g");
-const hc = c => { const n = c.charCodeAt(0); return n === 0x64E || n === 0x64B ? "hf" : n === 0x650 || n === 0x64D ? "hk" : n === 0x64F || n === 0x64C ? "hd" : n === 0x651 ? "hs" : n === 0x652 ? "hu" : n === 0x653 ? "hm" : "ho"; };
-const paint = v => v.replace(CL, (m, base, marks) => `<span class="${marks.includes("\u0651") ? "hs" : hc(marks[0])}">${m}</span>`);
+// Mushaf-style page like the Madani print: green/gold frame, ornamental surah banner (tartib + ayat), bismillah, tajweed colours, ring ayat marks, colour key
+const tj = v => v.replace(/<tajweed class=(\w+)>/g, '<i class="tj-$1">').replace(/<\/tajweed>/g, "</i>").replace(/<span class=end>(.*?)<\/span>/g, '<span class="num">$1</span>');
+const KEY = [["#ad1457", "مدّ ٦ حركات لزوماً"], ["#f9a825", "مدّ واجب ٤ أو ٥ حركات"], ["#ef6c00", "مدّ ٢ أو ٤ أو ٦ جوازاً"], ["#e91e63", "مدّ حركتان"], ["#2e9e44", "إخفاء، ومواقع الغنّة"], ["#9a9a9a", "إدغام، وما لا يُلفظ"], ["#29a3e8", "قلقلة"]];
+const arn = a => String(a).replace(/\d/g, d => "٠١٢٣٤٥٦٧٨٩"[d]);
 async function openSheet() {
   if (st.d >= st.n) return;
-  const n = SEQ[st.d], an = a => String(a).replace(/\d/g, d => "٠١٢٣٤٥٦٧٨٩"[d]);
+  const n = SEQ[st.d];
   $("shT").textContent = surah(st.d + 1).a; $("shB").innerHTML = ""; $("sheetBg").hidden = false; document.body.classList.add("lock");
   try { TXT = TXT || await fetch("washeq-text.json").then(r => r.json()); } catch { $("shB").textContent = "…"; return; }
-  if (!$("sheetBg").hidden) $("shB").innerHTML = `<div class="bs">${paint("بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ")}</div>` + TXT[n].map((v, i) => `${paint(v)}<span class="an">${an(i + 1)}</span>`).join(" ");
+  if ($("sheetBg").hidden) return;
+  $("shB").innerHTML = `<div class="mp"><div class="in">
+    <div class="bn"><div class="med"><span>ترتيبها<b>${arn(n)}</b></span></div><div class="nm">${surah(st.d + 1).a}</div><div class="med"><span>آياتها<b>${arn(TXT[n].length)}</b></span></div></div>
+    <div class="bs">بِسۡـــــــمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</div>
+    <div class="vs">${TXT[n].map(tj).join(" ")}</div>
+    <div class="tk">${KEY.map(([c, x]) => `<span style="--c:${c}">${x}</span>`).join("")}</div></div></div>`;
+  $("shB").scrollTop = 0;
 }
 const closeSheet = () => { $("sheetBg").hidden = true; document.body.classList.remove("lock"); };
 $("card").onclick = openSheet;

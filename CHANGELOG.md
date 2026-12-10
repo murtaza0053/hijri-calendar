@@ -102,6 +102,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-10
 
+**v339**
+
+- Washeq counter: the surah pop-up is now a Madani-mushaf style page — green/gold frame, ornamental surah banner, tajweed colours, ring ayat marks and a colour key.
+
 **v338**
 
 - Washeq counter: the whole surah block is tappable to read the surah; the hint line is gone.
