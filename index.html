@@ -23,9 +23,9 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://murtaza0053.github.io/hijri-calendar/og-image.png">
-<link rel="stylesheet" href="themes.css?v=326">
-<script src="theme-init.js?v=326"></script>
-<script src="nozoom.js?v=326"></script>
+<link rel="stylesheet" href="themes.css?v=327">
+<script src="theme-init.js?v=327"></script>
+<script src="nozoom.js?v=327"></script>
 <style>
 
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -320,7 +320,7 @@ h4.plat{margin:14px 0 2px;font-size:14px}
 .acc>.acc-h{display:flex;align-items:center;gap:8px;cursor:pointer;-webkit-tap-highlight-color:transparent;user-select:none}
 .acc>.acc-h>h3,.acc>h3.acc-h{flex:1;margin:0!important}
 /* long header (times + next miqaat) only on Calendar / Miqaats: more room for Dua, Ziyarat, Salaat, Settings */
-html[data-view]:not([data-view=cal]):not([data-view=up]) .top .tstrip,html[data-view]:not([data-view=cal]) .top .nextmq{display:none}
+html[data-view]:not([data-view=home]):not([data-view=cal]):not([data-view=up]) .top .tstrip,html[data-view]:not([data-view=home]):not([data-view=cal]) .top .nextmq{display:none}
 /* Salaat page repeats the date and city in its own card: drop the header there; Miqaats list already shows the next miqaat */
 html[data-view=sl] header.top,html[data-view=sl] #miniBar{display:none}
 .acc>.acc-h::after{margin-left:auto;content:"›";font-size:22px;line-height:1;color:var(--muted);transition:transform .2s;transform:rotate(90deg)}
@@ -447,10 +447,8 @@ button,a,.mrow,.cal td,.dua-item{cursor:pointer}
   .top .hd,.top .hstrip,.top .tstrip,.top .nextmq{padding-left:max(24px,calc((100% - 1120px)/2 + 24px));padding-right:max(24px,calc((100% - 1120px)/2 + 24px))}
   .top .lang{margin-right:max(24px,calc((100% - 1120px)/2 + 24px))}
   #v-cal.on{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);column-gap:18px;align-items:start}
-  #v-cal>#banner{grid-column:1/-1;grid-row:1}
-  #v-cal>#qCard{grid-column:1/-1;grid-row:2}
-  #v-cal>:nth-child(3){grid-column:1;grid-row:3/span 5}
-  #v-cal>:nth-child(n+4){grid-column:2}
+  #v-home.on{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:18px;align-items:start}
+  #v-home>#banner,#v-home>#friCard,#v-home>#qCard{grid-column:1/-1}
   .cal td{height:74px} .cal td .h{font-size:24px} .cal td .h.ar{font-size:25px} .cal td .g{font-size:11px;top:5px;right:7px}
   #v-set.on{display:grid;grid-template-columns:1fr 1fr;column-gap:16px;align-items:start}
   #v-set>#remCard{grid-column:1/-1}
@@ -468,7 +466,7 @@ button,a,.mrow,.cal td,.dua-item{cursor:pointer}
   nav.tabs button.on::after{display:none}
   nav.tabs button.on::before{content:"";position:absolute;background:var(--brand);top:50%;left:0;width:4px;height:24px;margin:-12px 0 0;border-radius:0 4px 4px 0}
 }
-@media (min-width:1400px){ main{max-width:1240px} #v-cal.on{column-gap:24px} }
+@media (min-width:1400px){ main{max-width:1240px} #v-cal.on,#v-home.on{column-gap:24px} }
 
 /* ===== Modern style (html.ui-modern) — Classic is the default; this only applies when chosen in Settings ===== */
 .duapills{display:none}
@@ -516,21 +514,10 @@ html.ui-modern #modeSet,html.ui-modern h3[data-i18n=modeH]{display:none}   /* Mo
 
 <main>
   <!-- CALENDAR -->
-  <section class="view on" id="v-cal">
+  <section class="view on" id="v-home">
     <div class="card banner" id="banner" style="display:none"></div>
     <div class="card frc" id="friCard" hidden></div>
     <div class="card qcard" id="qCard"></div>
-    <div class="card">
-      <div class="monthbar">
-        <button id="prev" aria-label="Previous month">‹</button>
-        <div class="title" id="mTitle"></div>
-        <button id="next" aria-label="Next month">›</button>
-      </div>
-      <table class="cal" id="cal"></table>
-      <div class="key" id="calKey"></div>
-      <div class="row" style="justify-content:center;margin-top:10px"><button class="btn ghost" id="goToday" data-i18n="today"></button></div>
-    </div>
-    <div class="card" id="monthMq"></div>
     <div class="card" id="todayMq"></div>
     <div class="card">
       <h3><span data-i18n="timesH"></span> <span class="tag" id="locName"></span></h3>
@@ -546,6 +533,21 @@ html.ui-modern #modeSet,html.ui-modern h3[data-i18n=modeH]{display:none}   /* Mo
       <div id="ghList"></div>
       <p class="muted" style="font-size:11px" data-i18n="ghNote"></p>
     </div>
+  </section>
+
+  <!-- CALENDAR (its own tab) -->
+  <section class="view" id="v-cal">
+    <div class="card">
+      <div class="monthbar">
+        <button id="prev" aria-label="Previous month">‹</button>
+        <div class="title" id="mTitle"></div>
+        <button id="next" aria-label="Next month">›</button>
+      </div>
+      <table class="cal" id="cal"></table>
+      <div class="key" id="calKey"></div>
+      <div class="row" style="justify-content:center;margin-top:10px"><button class="btn ghost" id="goToday" data-i18n="today"></button></div>
+    </div>
+    <div class="card" id="monthMq"></div>
   </section>
 
   <!-- UPCOMING -->
@@ -829,7 +831,8 @@ html.ui-modern #modeSet,html.ui-modern h3[data-i18n=modeH]{display:none}   /* Mo
 <div id="miniBar"><span id="mbL"></span><span id="mbR"></span></div>
 <div class="cbg" id="cityBg"></div><div class="csheet" id="citySheet" role="dialog" aria-modal="true" aria-label="City" tabindex="-1"></div>
 <nav class="tabs">
-  <button data-v="cal" class="on"><span class="i"><svg viewBox="0 0 24 24"><rect class="f" x="3.5" y="5" width="17" height="15.5" rx="3.5"/><path d="M3.5 10h17M8 3v3.5M16 3v3.5"/><circle cx="12" cy="15" r="1.2" fill="currentColor" stroke="none"/></svg></span><span data-i18n="tabCal"></span></button>
+  <button data-v="home" class="on"><span class="i"><svg viewBox="0 0 24 24"><path class="f" d="M4 11l8-6.500 8 6.500v8.500a1 1 0 0 1-1 1h-4.500v-6h-5v6H5a1 1 0 0 1-1-1z"/></svg></span><span data-i18n="tabHome"></span></button>
+  <button data-v="cal"><span class="i"><svg viewBox="0 0 24 24"><rect class="f" x="3.5" y="5" width="17" height="15.5" rx="3.5"/><path d="M3.5 10h17M8 3v3.5M16 3v3.5"/><circle cx="12" cy="15" r="1.2" fill="currentColor" stroke="none"/></svg></span><span data-i18n="tabCal"></span></button>
   <button data-v="up"><span class="i"><svg viewBox="0 0 24 24"><path class="f" d="M20 14.5A8.2 8.2 0 0 1 9.5 3.800 8.200 8.200 0 1 0 20 14.500z"/><path d="M17.500 3v4M15.500 5h4"/></svg></span><span data-i18n="tabUp"></span></button>
   <button data-v="dua"><span class="i"><svg viewBox="0 0 24 24"><path class="f" d="M12 6.500C10 5 7 4.500 3.500 5v13c3.500-.500 6.500 0 8.500 1.500 2-1.500 5-2 8.500-1.500V5C17 4.500 14 5 12 6.500z"/><path d="M12 6.500v13"/></svg></span><span data-i18n="tabDua"></span></button>
   <button data-v="zy"><span class="i"><svg viewBox="0 0 24 24"><path class="f" d="M5 20v-7a7 7 0 0 1 14 0v7z"/><path d="M12 3.500V6M10.800 4.700h2.400M3 20h18M10 20v-3.500a2 2 0 0 1 4 0V20"/></svg></span><span data-i18n="tabZy"></span></button>
@@ -842,10 +845,10 @@ html.ui-modern #modeSet,html.ui-modern h3[data-i18n=modeH]{display:none}   /* Mo
 <div class="sheet-bg" id="sheetBg"></div>
 <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Details" tabindex="-1"><button class="sr-only" id="sheetX" aria-label="Close">×</button><div class="grab"></div><div id="sheetBody"></div></div>
 
-<script src="hijri.js?v=326"></script>
-<script src="i18n.js?v=326"></script>
-<script src="cities.js?v=326"></script>
-<script src="haptic.js?v=326"></script>
+<script src="hijri.js?v=327"></script>
+<script src="i18n.js?v=327"></script>
+<script src="cities.js?v=327"></script>
+<script src="haptic.js?v=327"></script>
 <script>
 "use strict";
 
@@ -1571,7 +1574,7 @@ function setupConv() {
 }
 
 /* ---------- Navigation ---------- */
-let curView = "cal";
+let curView = "home";
 function shiftMonth(k) {
   let { y, m } = view; m += k;
   if (m < 0) { m = 11; y--; } if (m > 11) { m = 0; y++; }
@@ -1589,7 +1592,7 @@ function switchView(v, fromPop) {
   if (v === "zy") { const f = $("zyFrame"); document.documentElement.style.setProperty("--navh", document.querySelector("nav.tabs").offsetHeight + "px"); if (!f.src) f.src = f.dataset.src; else { const top = () => { try { f.contentWindow.resetScroll ? f.contentWindow.resetScroll() : f.contentWindow.scrollTo(0, 0); } catch {} }; top(); requestAnimationFrame(top); } }
   window.scrollTo(0, 0);
 }
-$("slBack").onclick = () => (history.state && history.state.v === "sl" ? history.back() : switchView("cal"));   // same as the back gesture when we came here by a tab
+$("slBack").onclick = () => (history.state && history.state.v === "sl" ? history.back() : switchView("home"));   // same as the back gesture when we came here by a tab
 $("slPrev").onclick = () => { slOff--; renderSalatPage(); };
 $("slNextD").onclick = () => { slOff++; renderSalatPage(); };
 $("slToday").onclick = () => { slOff = 0; renderSalatPage(); };
@@ -1708,7 +1711,7 @@ document.addEventListener("keydown", e => {
   setInterval(() => { if (bar.classList.contains("on")) fill(); }, 30000);
   window.addEventListener("hashchange", upd); document.addEventListener("click", () => setTimeout(upd, 50));
 })();
-const APP_V = 326, APP_VERSION = vName(APP_V) + " (2026-12-10)";
+const APP_V = 327, APP_VERSION = vName(APP_V) + " (2026-12-10)";
 document.getElementById("appVer").textContent = APP_VERSION;
 applyStatic(); applyTheme(); setupConv(); setupSubscribe(); renderAll(); salaatSync();
 /* ---------- Azaan (plays the bundled Bohra azaan while the app is open) ---------- */
@@ -1863,7 +1866,7 @@ function routeHash() {
     "#azaan": () => { switchView("sl"); azPlay(); }, "#sl": () => switchView("sl"), "#zy": () => switchView("zy"), "#mq": () => switchView("up"), "#wq": () => location.replace("washeq.html"), "#fri": () => openFri(),
     "#upd": () => fetch("version.json?t=" + Date.now(), { cache: "no-store" }).then(r => r.json()).then(j => apkCheck(j, true)).catch(() => {}),   // "Update available" notification (Android)
     "#dua": () => switchView("dua"), "#amal": () => { switchView("dua"); const b = document.querySelector('#duaPills [data-g="1"]'); if (b) b.click(); },
-    "#q": () => { switchView("cal"); let n = 0; const tick = () => { if (qFull) $("qCard").click(); else if (n++ < 25) setTimeout(tick, 200); }; tick(); }
+    "#q": () => { switchView("home"); let n = 0; const tick = () => { if (qFull) $("qCard").click(); else if (n++ < 25) setTimeout(tick, 200); }; tick(); }
   }[h];
   if (!go) return;
   history.replaceState(null, "", location.pathname + location.search); go();
@@ -1916,7 +1919,7 @@ addEventListener("popstate", e => {
   navPop = true;
   try {
     if (top) ({ sheet: dismissSheet, citySheet: closeCity, imgView: () => top.classList.remove("on"), apkPrompt: () => $("apkLater").click(), pushPrompt: () => $("ppLater").click(), tour: tourEnd })[top.id]();
-    else { const v = (e.state && e.state.v) || "cal"; if (v !== curView) switchView(v, true); }
+    else { const v = (e.state && e.state.v) || "home"; if (v !== curView) switchView(v, true); }
   } finally { navPop = false; }
 });
 fetch("eclipses.json").then(r => r.json()).then(a => { a.forEach(e => (ECL[e.d] = ECL[e.d] || []).push(e)); renderMiqUi(); }).catch(() => {});
@@ -1964,11 +1967,11 @@ function renderAshara() {
   el.dataset.a = st.a;
   el.innerHTML = `🕌 <small>${t("ashName").split(" ")[0]}</small><b style="letter-spacing:.04em;font-variant-numeric:tabular-nums">${D}${t("ashDs")}&ensp;${p2(Hh)} : ${p2(M)} : ${p2(S)}</b>`;
 }
-setInterval(() => { if (document.visibilityState === "visible" && curView === "cal") renderAshara(); }, 1000);
+setInterval(() => { if (document.visibilityState === "visible" && curView === "home") renderAshara(); }, 1000);
 setInterval(() => { if (document.visibilityState === "visible") renderHeader(); }, 60000);
 $("tStrip").onclick = () => switchView("sl");
 $("tNext").onclick = () => { const a = +$("tNext").dataset.a; if (a) goDay(a); };
-document.querySelector(".top .hd").onclick = () => { if (curView !== "cal") switchView("cal"); setTimeout(() => (c => { c.style.scrollMarginTop = "calc(env(safe-area-inset-top) + 64px)"; c.scrollIntoView({ behavior: "smooth", block: "start" }); })($("cal").closest(".card")), 60); };
+document.querySelector(".top .hd").onclick = () => { if (curView !== "home") switchView("home"); else window.scrollTo({ top: 0, behavior: "smooth" }); };
 
 /* ---------- "Install app" button (mobile browser only) ---------- */
 // Hidden when already installed (standalone), on desktop, or after the user closed it (shown again after 7 days).
@@ -2098,8 +2101,8 @@ function checkUpdate() {
 window.tourOn = false;
 const TOUR = [
   { i: "🌙", k: 1 },
-  { i: "📅", k: 2, sel: "header.top", v: "cal" },
-  { i: "🕌", k: 3, sel: "#tStrip", v: "cal" },
+  { i: "📅", k: 2, sel: "header.top", v: "home" },
+  { i: "🕌", k: 3, sel: "#tStrip", v: "home" },
   { i: "🗓️", k: 4, sel: "#cal", v: "cal" },
   { i: "⏳", k: 5, sel: 'nav.tabs [data-v="up"]' },
   { i: "🤲", k: 6, sel: 'nav.tabs [data-v="dua"]' },
@@ -2137,12 +2140,12 @@ function tourShow() {
 function tourStart() {
   if (window.tourOn) return; window.tourOn = true; tourI = 0;
   try { closeSheet && $("sheet").classList.remove("on"); } catch {}
-  if (curView !== "cal") switchView("cal");
+  if (curView !== "home") switchView("home");
   window.scrollTo(0, 0); $("tour").classList.add("on"); document.documentElement.classList.add("tourlock"); tourShow();
 }
 function tourEnd() {
   store.set("tourSeen", Date.now()); window.tourOn = false; $("tour").classList.remove("on"); document.documentElement.classList.remove("tourlock");
-  switchView("cal"); window.scrollTo(0, 0); window.dispatchEvent(new Event("tourdone"));
+  switchView("home"); window.scrollTo(0, 0); window.dispatchEvent(new Event("tourdone"));
 }
 addEventListener("resize", () => { if (window.tourOn) tourPlace(); });
 document.addEventListener("keydown", e => { if (!window.tourOn) return; if (e.key === "Escape") tourEnd(); else if (e.key === "ArrowRight" || e.key === "Enter") $("trNext").click(); else if (e.key === "ArrowLeft" && tourI) $("trBack").click(); });

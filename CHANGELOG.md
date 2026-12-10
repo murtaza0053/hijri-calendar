@@ -102,6 +102,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-10
 
+**v327**
+
+- Calendar is now its own tab. Home shows today's reminders, quote and timings.
+
 **v326**
 
 - Washeq counter: the Done button no longer moves between rakats; "Start over" asks with a second tap.
