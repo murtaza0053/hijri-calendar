@@ -100,6 +100,12 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ## Web app
 
+### 2026-12-11
+
+**v345**
+
+- Zikre Husain: fixed the search and contents — a marsiya title now opens its own page (some titles pointed to a nearby wrong page).
+
 ### 2026-12-10
 
 **v344**

@@ -300,7 +300,7 @@ async function openItems(sub, host) {
   h += ZIDX[sub].map((p, i) => `<div class="ipg" data-ip="${p}"><div class="ph" data-n="${i + 1}"><b>${t("bkPart")} ${i + 1}</b><span>${t("bkPage")} ${p}</span></div><div class="pb"></div></div>`).join("");
   host.innerHTML = h;
   host.querySelectorAll(".ipg").forEach(async b => {   // label each part with the pages its items lead to
-    try { const rows = await idxRows(+b.dataset.ip); if (rows.length) { const ds = rows.map(r => r.dest), lo = Math.min(...ds), hi = Math.max(...ds); const n0 = ZN && ZN[b.dataset.ip] && ZN[b.dataset.ip][0] && ZN[b.dataset.ip][0][0]; b.querySelector(".ph span").textContent = (n0 ? n0.slice(0, 28) + "… · " : "") + `${rows.length} · ${t("bkPage")} ${lo}–${hi}`; } } catch {}
+    try { const zn = ZN && ZN[b.dataset.ip]; const rows = zn && zn.length ? zn.map(x => ({ dest: x[1] })) : await idxRows(+b.dataset.ip); if (rows.length) { const ds = rows.map(r => r.dest), lo = Math.min(...ds), hi = Math.max(...ds); const n0 = ZN && ZN[b.dataset.ip] && ZN[b.dataset.ip][0] && ZN[b.dataset.ip][0][0]; b.querySelector(".ph span").textContent = (n0 ? n0.slice(0, 28) + "… · " : "") + `${rows.length} · ${t("bkPage")} ${lo}–${hi}`; } } catch {}
   });
   if (LETTERS.has(sub)) { // alphabet: one chip per letter, cropped from the section's own header page
     await pdfReady; const pg = await pdf.getPage(sub), g = new Map();
