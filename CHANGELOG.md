@@ -102,6 +102,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-14
 
+**v348**
+
+- Report a bug: Settings → About has a new button, and a small bar offers it when something breaks. You write what happened and send it by WhatsApp or email with the app version, screen and last error attached.
+
 **v347**
 
 - Washeq counter: the big number now counts salams (1–12) instead of rakats, and the surah list always stays in view while it scrolls.
