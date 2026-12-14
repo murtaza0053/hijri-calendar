@@ -1,0 +1,19 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>warm</title></head>
+<body>
+<script>
+// Opened invisibly by the Android app a few seconds after start: installs the website's two service workers, which pre-cache the pages
+// (Ziyarat, Qibla, Washeq, Dua, Quran, books …), so they open at once later. Safe to open in a browser; it shows nothing.
+(async () => {
+  const done = () => { try { window.ReactNativeWebView && window.ReactNativeWebView.postMessage("done"); } catch {} };
+  try {
+    if (!("serviceWorker" in navigator)) return done();
+    const a = await navigator.serviceWorker.register("sw.js", { updateViaCache: "none" });
+    const b = await navigator.serviceWorker.register("dua/sw.js", { updateViaCache: "none" });
+    for (let i = 0; i < 60 && !(a.active && b.active); i++) await new Promise(r => setTimeout(r, 500));   // up to 30 s for the pre-cache downloads
+    if (a.active && b.active) await new Promise(r => setTimeout(r, 1500));
+  } catch {}
+  done();
+})();
+</script>
+</body></html>

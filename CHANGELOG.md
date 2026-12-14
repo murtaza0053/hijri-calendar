@@ -102,6 +102,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-14
 
+**v350**
+
+- Faster: pages and data you have opened before now show at once and refresh in the background, instead of waiting for the network every time.
+
 **v349**
 
 - Report a bug: WhatsApp reports now go to the new number.

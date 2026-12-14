@@ -1,6 +1,6 @@
 // Calendar app service worker. The Dua read-along (dua/) has its own worker and caches
 // ("readalong-*"), so this one must leave dua/ requests and those caches alone.
-const CACHE = "hijri-cal-v349";
+const CACHE = "hijri-cal-v350";
 const ASSETS = ["./", "index.html", "themes.css", "theme-init.js", "nozoom.js", "hijri.js", "i18n.js", "cities.js", "haptic.js", "bugreport.js", "wakelock.js", "ziyarat.html", "qibla.html", "washeq.html", "washeq-text.json", "fonts/ArefRuqaa-mubarak.woff2", "ziyarat.json", "version.json", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png"];
 const DUA = new URL("dua/", self.registration.scope).href;
 self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS))); self.skipWaiting(); });
@@ -8,13 +8,18 @@ self.addEventListener("activate", e => {
   e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith("hijri-cal-") && k !== CACHE).map(k => caches.delete(k)))));
   self.clients.claim();
 });
-// network-first (so updates arrive), cache fallback for offline
+// Stale-while-revalidate: a page/asset that is already cached opens at once, and is refreshed from the network in the background (the next open has the new
+// copy). Not cached yet → network, then cached. version.json (the update check) stays network-first. Offline → any cached copy.
 self.addEventListener("fetch", e => {
-  if (e.request.method !== "GET" || e.request.url.startsWith(DUA) || e.request.url.includes(".mp3") || new URL(e.request.url).origin !== location.origin) return;
-  e.respondWith(
-    fetch(e.request.url, { cache: "no-cache", credentials: "same-origin" }).then(r => { if (r.ok) { const copy = r.clone(); caches.open(CACHE).then(c => c.put(e.request, copy)); } return r; })
-      .catch(() => caches.match(e.request, { ignoreSearch: true }).then(r => r || caches.match("index.html")))
-  );
+  const r = e.request, u = new URL(r.url);
+  if (r.method !== "GET" || r.url.startsWith(DUA) || r.url.includes(".mp3") || u.origin !== location.origin) return;
+  const fresh = () => fetch(r.url, { cache: "no-cache", credentials: "same-origin" }).then(x => { if (x.ok) { const copy = x.clone(); caches.open(CACHE).then(c => c.put(r, copy)); } return x; });
+  const offline = () => caches.match(r, { ignoreSearch: true }).then(x => x || caches.match("index.html"));
+  if (/\/version\.json$/.test(u.pathname)) { e.respondWith(fresh().catch(offline)); return; }
+  e.respondWith(caches.match(r).then(hit => {
+    if (hit) { e.waitUntil(fresh().catch(() => {})); return hit; }
+    return fresh().catch(offline);
+  }));
 });
 
 // ---- Web Push (alerts sent by the mumin-push worker) ----
