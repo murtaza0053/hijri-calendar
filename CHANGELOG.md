@@ -102,6 +102,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-14
 
+**v349**
+
+- Report a bug: WhatsApp reports now go to the new number.
+
 **v348**
 
 - Report a bug: Settings → About has a new button, and a small bar offers it when something breaks. You write what happened and send it by WhatsApp or email with the app version, screen and last error attached.

@@ -2,7 +2,7 @@
    WhatsApp or email. Nothing is sent automatically: the user sees the text and taps Send in WhatsApp / their mail app.
    Add <script src="bugreport.js"></script> to a page; put <span id="bugSlot"></span> where the Settings button should be. */
 (function () {
-  const WA = "919243415253", MAIL = "murtazadhorajiwala@gmail.com";
+  const WA = "919301010052", MAIL = "murtazadhorajiwala@gmail.com";
   const S = {
     en: { btn: "Report a bug", h: "Report a problem", ph: "What went wrong? What were you doing?", wa: "Send on WhatsApp", ml: "Send by email", info: "Sent along: app version, phone/browser, current screen, last error", bar: "Something went wrong", rep: "Report", x: "Close", err: "Last error" },
     gu: { btn: "બગની જાણ કરો", h: "સમસ્યાની જાણ કરો", ph: "શું ખોટું થયું? તમે શું કરી રહ્યા હતા?", wa: "WhatsApp પર મોકલો", ml: "ઇમેઇલથી મોકલો", info: "સાથે જશે: એપ વર્ઝન, ફોન/બ્રાઉઝર, હાલની સ્ક્રીન, છેલ્લી ભૂલ", bar: "કંઈક ખોટું થયું", rep: "જાણ કરો", x: "બંધ", err: "છેલ્લી ભૂલ" },
