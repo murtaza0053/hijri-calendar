@@ -100,6 +100,12 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ## Web app
 
+### 2026-12-14
+
+**v346**
+
+- Washeq counter: the surah list now scrolls by itself to keep the current surah in view as you tick, and a "Salam N complete" badge appears after every second rakat.
+
 ### 2026-12-11
 
 **v345**
