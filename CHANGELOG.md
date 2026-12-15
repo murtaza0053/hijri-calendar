@@ -102,6 +102,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-15
 
+**v353**
+
+- Salaat timings use simple line icons instead of emoji.
+
 **v352**
 
 - Home cards (today's miqaats, timings, Ghadi) start closed; tap a title to open.
