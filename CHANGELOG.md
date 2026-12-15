@@ -102,6 +102,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-15
 
+**v352**
+
+- Home cards (today's miqaats, timings, Ghadi) start closed; tap a title to open.
+
 **v351**
 
 - The Miqaats tab is now part of Calendar: the upcoming miqaats list sits under the month, so there is one tab less.
