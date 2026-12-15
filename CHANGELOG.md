@@ -100,6 +100,12 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ## Web app
 
+### 2026-12-15
+
+**v351**
+
+- The Miqaats tab is now part of Calendar: the upcoming miqaats list sits under the month, so there is one tab less.
+
 ### 2026-12-14
 
 **v350**

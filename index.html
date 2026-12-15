@@ -23,9 +23,9 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://murtaza0053.github.io/hijri-calendar/og-image.png">
-<link rel="stylesheet" href="themes.css?v=350">
-<script src="theme-init.js?v=350"></script>
-<script src="nozoom.js?v=350"></script>
+<link rel="stylesheet" href="themes.css?v=351">
+<script src="theme-init.js?v=351"></script>
+<script src="nozoom.js?v=351"></script>
 <style>
 
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -470,7 +470,7 @@ button,a,.mrow,.cal td,.dua-item{cursor:pointer}
   .cal td{height:74px} .cal td .h{font-size:24px} .cal td .h.ar{font-size:25px} .cal td .g{font-size:11px;top:5px;right:7px}
   #v-set.on{display:grid;grid-template-columns:1fr 1fr;column-gap:16px;align-items:start}
   #v-set>#remCard{grid-column:1/-1}
-  #v-up.on,#v-sl.on{max-width:820px;margin:0 auto}
+  #v-sl.on{max-width:820px;margin:0 auto}
   #v-zy::before{display:none}
   #v-zy iframe{left:var(--sbw);top:0;width:calc(100% - var(--sbw));height:100vh;height:100dvh}
   .sheet,.csheet{left:var(--sbw)}
@@ -566,11 +566,7 @@ html.ui-modern #modeSet,html.ui-modern h3[data-i18n=modeH]{display:none}   /* Mo
       <div class="row" style="justify-content:center;margin-top:10px"><button class="btn ghost" id="goToday" data-i18n="today"></button></div>
     </div>
     <div class="card" id="monthMq"></div>
-  </section>
-
-  <!-- UPCOMING -->
-  <section class="view" id="v-up">
-    <div class="card">
+    <div class="card" id="upCard">
       <h3 data-i18n="upH"></h3>
       <div class="row" style="margin-bottom:6px">
         <select id="upFilter">
@@ -587,6 +583,7 @@ html.ui-modern #modeSet,html.ui-modern h3[data-i18n=modeH]{display:none}   /* Mo
       <div class="row" style="margin-top:10px"><button class="btn ghost" id="toRem" data-i18n="toRem"></button></div>
     </div>
   </section>
+
 
   <!-- DUA -->
   <section class="view" id="v-dua">
@@ -852,7 +849,6 @@ html.ui-modern #modeSet,html.ui-modern h3[data-i18n=modeH]{display:none}   /* Mo
 <nav class="tabs">
   <button data-v="home" class="on"><span class="i"><svg viewBox="0 0 24 24"><path class="f" d="M4 11l8-6.500 8 6.500v8.500a1 1 0 0 1-1 1h-4.500v-6h-5v6H5a1 1 0 0 1-1-1z"/></svg></span><span data-i18n="tabHome"></span></button>
   <button data-v="cal"><span class="i"><svg viewBox="0 0 24 24"><rect class="f" x="3.5" y="5" width="17" height="15.5" rx="3.5"/><path d="M3.5 10h17M8 3v3.5M16 3v3.5"/><circle cx="12" cy="15" r="1.2" fill="currentColor" stroke="none"/></svg></span><span data-i18n="tabCal"></span></button>
-  <button data-v="up"><span class="i"><svg viewBox="0 0 24 24"><path class="f" d="M20 14.5A8.2 8.2 0 0 1 9.5 3.800 8.200 8.200 0 1 0 20 14.500z"/><path d="M17.500 3v4M15.500 5h4"/></svg></span><span data-i18n="tabUp"></span></button>
   <button data-v="dua"><span class="i"><svg viewBox="0 0 24 24"><path class="f" d="M12 6.500C10 5 7 4.500 3.500 5v13c3.500-.500 6.500 0 8.500 1.500 2-1.500 5-2 8.500-1.500V5C17 4.500 14 5 12 6.500z"/><path d="M12 6.500v13"/></svg></span><span data-i18n="tabDua"></span></button>
   <button data-v="zy"><span class="i"><svg viewBox="0 0 24 24"><path class="f" d="M5 20v-7a7 7 0 0 1 14 0v7z"/><path d="M12 3.500V6M10.800 4.700h2.400M3 20h18M10 20v-3.500a2 2 0 0 1 4 0V20"/></svg></span><span data-i18n="tabZy"></span></button>
   <button data-v="set"><span class="i"><svg viewBox="0 0 24 24"><path d="M4 7h8.800M17.200 7H20M4 12h2M10.400 12H20M4 17h8.800M17.200 17H20"/><circle class="f" cx="15" cy="7" r="2.200"/><circle class="f" cx="8.200" cy="12" r="2.200"/><circle class="f" cx="15" cy="17" r="2.200"/></svg></span><span data-i18n="tabSet"></span></button>
@@ -864,11 +860,11 @@ html.ui-modern #modeSet,html.ui-modern h3[data-i18n=modeH]{display:none}   /* Mo
 <div class="sheet-bg" id="sheetBg"></div>
 <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Details" tabindex="-1"><button class="sr-only" id="sheetX" aria-label="Close">×</button><div class="grab"></div><div id="sheetBody"></div></div>
 
-<script src="hijri.js?v=350"></script>
-<script src="i18n.js?v=350"></script>
-<script src="cities.js?v=350"></script>
-<script src="haptic.js?v=350"></script>
-<script src="bugreport.js?v=350"></script>
+<script src="hijri.js?v=351"></script>
+<script src="i18n.js?v=351"></script>
+<script src="cities.js?v=351"></script>
+<script src="haptic.js?v=351"></script>
+<script src="bugreport.js?v=351"></script>
 <script>
 "use strict";
 
@@ -989,7 +985,7 @@ async function miqApiSync(y, m) {   // m: 0-based Hijri month
   } catch { if (!apiMiq[mqKey(todayH.y, todayH.m)]) { mqFail = true; clearTimeout(mqRT); mqRT = setTimeout(renderMiqUi, 150); } } finally { delete mqBusy[k]; }
 }
 async function miqPrefetch() { for (let i = 0; i < 12; i++) { const n = todayH.m + i; await miqApiSync(todayH.y + Math.floor(n / 12), n % 12); } }
-function renderMiqUi() { if (typeof nativeSync === "function") setTimeout(nativeSync, 0); renderCal(); renderTodayMq(); renderBanner(); if (curView === "up") renderUpcoming(); if ($("sheet").classList.contains("on") && selAJD !== null) openDay(selAJD); }
+function renderMiqUi() { if (typeof nativeSync === "function") setTimeout(nativeSync, 0); renderCal(); renderTodayMq(); renderBanner(); if (curView === "cal") renderUpcoming(); if ($("sheet").classList.contains("on") && selAJD !== null) openDay(selAJD); }
 const ECL = {};   // eclipses.json (computed for Indore) keyed by local date yyyy-mm-dd
 const eclFor = (y, m, d) => { const g = H.ajdToG(H.toAJD(y, m, d)); return (ECL[`${g.y}-${String(g.m + 1).padStart(2, "0")}-${String(g.d).padStart(2, "0")}`] || []).map(e => ({ title: t(e.k === "S" ? "eclS" : "eclL", { y: t("ecl" + e.y) }), type: "Eclipse", ek: e.k, priority: 3, phase: "day", year: null,
   description: e.v ? t("eclVis", { a: e.t[0], m: e.t[1], b: e.t[2], g: e.m }) : t("eclNo") })); };
@@ -1607,7 +1603,7 @@ function shiftMonth(k) {
     card.classList.toggle("closed"); card.setAttribute("aria-expanded", !card.classList.contains("closed"));
     store.set("homeFold", IDS.filter(id => $(id).classList.contains("closed"))); }); })();
 // NEWS = [id, tab]: add one with each release. A fresh install (tour not seen yet) starts with everything seen.
-const NEWS = [["home", "home"], ["cal", "cal"], ["dua", "dua"], ["mannat", "zy"]];
+const NEWS = [["home", "home"], ["cal", "cal"], ["dua", "dua"], ["mannat", "zy"], ["mqcal", "cal"]];
 let newSeen = store.get("newSeen", null) || (store.get("tourSeen", 0) ? [] : NEWS.map(n => n[0]));
 if (!store.get("newSeen", null)) store.set("newSeen", newSeen);
 function setNewChips() { document.querySelectorAll(".newc").forEach(c => { c.dataset.t = t("newTag"); }); }
@@ -1618,6 +1614,7 @@ function paintNew() {
 function markTab(tab) { const ids = NEWS.filter(n => n[1] === tab).map(n => n[0]).filter(id => !newSeen.includes(id)); if (ids.length) { newSeen = [...newSeen, ...ids]; store.set("newSeen", newSeen); paintNew(); } }
 paintNew(); setNewChips();
 function switchView(v, fromPop) {
+  if (v === "up") v = "cal";   // the old Miqaats tab now lives under Calendar (history entries / links from older versions)
   if (v !== curView) markTab(curView);   // leaving a tab counts as having seen what was new in it
   if (!fromPop && v !== curView && !window.tourOn) history.pushState({ v }, "");   // each tab switch is a step the back gesture can undo
   curView = v;
@@ -1625,7 +1622,7 @@ function switchView(v, fromPop) {
   document.querySelectorAll(".view").forEach(s => s.classList.toggle("on", s.id === "v-" + v));
   document.documentElement.classList.toggle("zyon", v === "zy");
   document.querySelectorAll("nav.tabs button").forEach(b => b.classList.toggle("on", b.dataset.v === v));
-  if (v === "up") renderUpcoming();
+  if (v === "cal") renderUpcoming();
   setNewChips();
   if (v === "sl") { slOff = 0; renderSalatPage(); }
   if (v === "zy") { const f = $("zyFrame"); document.documentElement.style.setProperty("--navh", document.querySelector("nav.tabs").offsetHeight + "px"); if (!f.src) f.src = f.dataset.src; else { const top = () => { try { f.contentWindow.resetScroll ? f.contentWindow.resetScroll() : f.contentWindow.scrollTo(0, 0); } catch {} }; top(); requestAnimationFrame(top); } }
@@ -1712,7 +1709,7 @@ function renderAll() {
   renderHeader(); renderAshara(); renderCal(); renderTimes(); renderMonthSelect(); gConvert(); hConvert();
   renderDuaTab(); renderGhadi();
   if (miqLoaded) { renderTodayMq(); renderBanner(); }
-  if (curView === "up") renderUpcoming();
+  if (curView === "cal") renderUpcoming();
   if ($("sheet").classList.contains("on") && selAJD !== null) openDay(selAJD);
 }
 const vName = n => `1.${Math.floor(n / 10)}.${n % 10}`;   // shown to people (84 → 1.8.4); the plain number is what update checks compare
@@ -1750,7 +1747,7 @@ document.addEventListener("keydown", e => {
   setInterval(() => { if (bar.classList.contains("on")) fill(); }, 30000);
   window.addEventListener("hashchange", upd); document.addEventListener("click", () => setTimeout(upd, 50));
 })();
-const APP_V = 350, APP_VERSION = vName(APP_V) + " (2026-12-14)";
+const APP_V = 351, APP_VERSION = vName(APP_V) + " (2026-12-14)";
 document.getElementById("appVer").textContent = APP_VERSION;
 applyStatic(); applyTheme(); setupConv(); setupSubscribe(); renderAll(); salaatSync();
 /* ---------- Azaan (plays the bundled Bohra azaan while the app is open) ---------- */
@@ -1902,7 +1899,7 @@ nqDraw(); azDraw(); azAlDraw();
 function routeHash() {
   const h = location.hash; if (!h) return;
   const go = {
-    "#azaan": () => { switchView("sl"); azPlay(); }, "#sl": () => switchView("sl"), "#zy": () => switchView("zy"), "#mq": () => switchView("up"), "#wq": () => location.replace("washeq.html"), "#fri": () => openFri(),
+    "#azaan": () => { switchView("sl"); azPlay(); }, "#sl": () => switchView("sl"), "#zy": () => switchView("zy"), "#mq": () => { switchView("cal"); setTimeout(() => $("upCard").scrollIntoView({ behavior: "smooth", block: "start" }), 150); }, "#wq": () => location.replace("washeq.html"), "#fri": () => openFri(),
     "#upd": () => fetch("version.json?t=" + Date.now(), { cache: "no-store" }).then(r => r.json()).then(j => apkCheck(j, true)).catch(() => {}),   // "Update available" notification (Android)
     "#dua": () => switchView("dua"), "#amal": () => { switchView("dua"); const b = document.querySelector('#duaPills [data-g="1"]'); if (b) b.click(); },
     "#q": () => { switchView("home"); let n = 0; const tick = () => { if (qFull) $("qCard").click(); else if (n++ < 25) setTimeout(tick, 200); }; tick(); }
@@ -2143,7 +2140,7 @@ const TOUR = [
   { i: "📅", k: 2, sel: "header.top", v: "home" },
   { i: "🕌", k: 3, sel: "#tStrip", v: "home" },
   { i: "🗓️", k: 4, sel: "#cal", v: "cal" },
-  { i: "⏳", k: 5, sel: 'nav.tabs [data-v="up"]' },
+  { i: "⏳", k: 5, sel: "#upCard", v: "cal" },
   { i: "🤲", k: 6, sel: 'nav.tabs [data-v="dua"]' },
   { i: "🕋", k: 7, sel: 'nav.tabs [data-v="zy"]' },
   { i: "⚙️", k: 8, sel: "#remCard", v: "set" },
