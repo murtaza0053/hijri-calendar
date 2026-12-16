@@ -102,6 +102,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-16
 
+**v361**
+
+- Calendar: the Today button now sits next to the colour key — less empty space.
+
 **v360**
 
 - Calendar: the colour key is now neat and folds away — tap "Colour key" to open it.

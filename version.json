@@ -1,6 +1,7 @@
 {
- "v": 360,
+ "v": 361,
  "history": [
+  {"v": 361, "date": "2026-12-16", "en": ["Calendar: the Today button now sits next to the colour key — less empty space."], "gu": ["કેલેન્ડર: Today બટન હવે રંગોના અર્થની બાજુમાં — ઓછી ખાલી જગ્યા."], "hi": ["Calendar: Today button ab rangon ke matlab ke bagal me — kam khaali jagah."], "ld": ["کیلنڈر: Today بٹن هوے رنگو نا مطلب نی بازو ما."]},
   {"v": 360, "date": "2026-12-16", "en": ["Calendar: the colour key is now neat and folds away — tap \"Colour key\" to open it."], "gu": ["કેલેન્ડર: રંગોનો અર્થ હવે સુઘડ છે અને બંધ રહે છે — ખોલવા \"રંગોનો અર્થ\" દબાવો."], "hi": ["Calendar: rangon ka matlab ab saaf dikhta hai aur band rehta hai — kholne ke liye \"Rangon ka matlab\" dabao."], "ld": ["کیلنڈر: رنگو نو مطلب هوے صاف چھے اور بند رهے چھے — کھولوا واسطے دباؤ."]},
   {"v": 359, "date": "2026-12-16", "en": ["Books: pages that are still loading now show the Mumin mark instead of the old shimmer."], "gu": ["કિતાબો: લોડ થતા પાના પર હવે જૂની ચમકને બદલે Mumin નિશાની દેખાય છે."], "hi": ["Kitab: load ho rahe pages par ab purani chamak ki jagah Mumin ka logo dikhta hai."], "ld": ["کتاب: لوڈ ہوتے صفحوں پر اب پرانی چمک کی جگہ Mumin کا نشان دکھتا ہے۔"]},
   {"v": 358, "date": "2026-12-16", "en": ["Removed the source notes from Ziyarat, Dua Kumail, Dua Faazil and books."], "gu": ["ઝિયારત, દુઆ કુમૈલ, દુઆ ફાઝિલ અને કિતાબોમાંથી સ્રોતની નોંધ કાઢી."], "hi": ["Ziyarat, Dua Kumail, Dua Faazil aur kitabon se source wale note hataye."], "ld": ["زیارت، دعا کمیل، دعا فاضل اور کتابوں سے ماخذ کے نوٹ ہٹائے۔"]},
