@@ -102,6 +102,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-16
 
+**v360**
+
+- Calendar: the colour key is now neat and folds away — tap "Colour key" to open it.
+
 **v359**
 
 - Books: pages that are still loading now show the Mumin mark instead of the old shimmer.
