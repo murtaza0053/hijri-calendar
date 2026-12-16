@@ -76,6 +76,7 @@ ol.deeds li small{display:block;color:var(--muted);margin-top:2px}
   header{background:color-mix(in srgb,var(--hdr) 78%,transparent)!important;-webkit-backdrop-filter:blur(14px) saturate(1.5);backdrop-filter:blur(14px) saturate(1.5)}
 }
 </style>
+<script src="loader.js?v=1"></script>
 </head>
 <body>
 <header>
@@ -212,7 +213,7 @@ async function loadIndoPak() {
   } catch {}
   try { const f = data ? new FontFace("IndoPak", data) : new FontFace("IndoPak", `url(${INDOPAK_URL})`); document.fonts.add(f); await f.load(); } catch {}
 }
-loadIndoPak();
+muminLoader.hold(); loadIndoPak().finally(() => muminLoader.done());   // logo until the Nastaleeq font is in
 
 let cat = "all", open = null;
 const counts = ls.get("barakat:counts", {});

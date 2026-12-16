@@ -2,42 +2,112 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Mumin (new app) - Test download</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Mumin — Download for Android & iPhone</title>
+<meta name="description" content="Hijri calendar, miqaats, salaat timings, duas and Quran for Dawoodi Bohra mumineen.">
 <meta name="theme-color" content="#2b2108">
 <meta name="robots" content="noindex">
+<meta property="og:title" content="The Mumin app">
+<meta property="og:description" content="Hijri calendar, miqaats, salaat timings, duas and Quran.">
+<meta property="og:image" content="https://murtaza0053.github.io/hijri-calendar/icons/icon-512.png">
 <link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <style>
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
-body{margin:0;min-height:100vh;min-height:100svh;background:#2b2108;color:#f6e9bd;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;display:flex;justify-content:center;padding:32px 16px}
-main{width:100%;max-width:420px;text-align:center}
-img.logo{width:96px;height:96px;border-radius:22px}
-h1{margin:12px 0 2px;font-size:28px;color:#f0cb6a}
-p.sub{margin:0 0 24px;color:#d8c58a}
-.btn{display:block;background:#e2b84a;color:#2b2108;font-weight:700;text-decoration:none;padding:15px;border-radius:14px;font-size:18px}
-small{display:block;margin-top:6px;color:#bba66a}
-.card{background:#1d1809;border:1px solid #4a3a12;border-radius:14px;padding:16px;margin-top:20px;text-align:left}
-.card h2{margin:0 0 8px;font-size:16px;color:#f0cb6a}
-.card ol{margin:0;padding-left:20px}
+body{margin:0;min-height:100vh;min-height:100svh;color:#f6e9bd;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+  background:radial-gradient(120% 70% at 50% 0%,#4a3812 0%,#2b2108 55%,#1a1405 100%);display:flex;justify-content:center;padding:44px 18px calc(env(safe-area-inset-bottom) + 40px);overflow-x:hidden}
+/* floral corners: the app's quote-card flower, gold, slowly breathing */
+.fl{position:fixed;width:min(46vw,250px);aspect-ratio:300/410;pointer-events:none;background:#e2b84a;opacity:0;
+  -webkit-mask:url(quotes/corner.webp) center/contain no-repeat;mask:url(quotes/corner.webp) center/contain no-repeat;animation:flIn 2.2s ease-out .2s forwards,flB 9s ease-in-out 2.4s infinite}
+.fl.tl{top:-10px;left:-14px}
+.fl.br{bottom:-10px;right:-14px;transform:rotate(180deg)}
+.fl.tr{top:-10px;right:-14px;transform:scaleX(-1);animation-delay:.6s,3s;width:min(30vw,160px)}
+.fl.bl{bottom:-10px;left:-14px;transform:scale(-1,-1) rotate(180deg) scaleY(-1);animation-delay:.9s,3.3s;width:min(30vw,160px)}
+@keyframes flIn{to{opacity:.32}}
+@keyframes flB{0%,100%{opacity:.32}50%{opacity:.18}}
+main{position:relative;width:100%;max-width:430px;text-align:center}
+/* each block fades up in turn */
+.f{opacity:0;transform:translateY(14px);animation:up .9s cubic-bezier(.2,.7,.2,1) forwards}
+.f1{animation-delay:.15s}.f2{animation-delay:.35s}.f3{animation-delay:.55s}.f4{animation-delay:.75s}.f5{animation-delay:.95s}.f6{animation-delay:1.15s}
+@keyframes up{to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.f,.fl{animation:none;opacity:1;transform:none}.fl{opacity:.3}}
+.logo{width:104px;height:104px;border-radius:24px;box-shadow:0 10px 40px rgba(226,184,74,.28),0 0 0 1px rgba(240,203,106,.35)}
+h1{margin:16px 0 0;font:600 34px/1.15 Georgia,"Times New Roman",serif;color:#f0cb6a;letter-spacing:.3px}
+.ar{font:400 26px/1.6 "Noto Naskh Arabic",Amiri,serif;color:#e2b84a;margin-top:2px}
+p.sub{margin:6px auto 26px;color:#d8c58a;max-width:330px}
+.orn{display:flex;align-items:center;gap:10px;justify-content:center;color:#a8914f;margin:0 0 22px;font-size:14px}
+.orn::before,.orn::after{content:"";height:1px;width:70px;background:linear-gradient(90deg,transparent,#a8914f)}
+.orn::after{transform:scaleX(-1)}
+.card{background:rgba(29,24,9,.78);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid rgba(240,203,106,.22);border-radius:20px;padding:20px 18px;margin-top:16px;text-align:left;box-shadow:0 8px 30px rgba(0,0,0,.25)}
+.card.hl{border-color:rgba(240,203,106,.6);box-shadow:0 0 0 1px rgba(240,203,106,.25),0 10px 34px rgba(226,184,74,.15)}
+.ch{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.ch svg{flex:none;width:30px;height:30px;fill:none;stroke:#f0cb6a;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.ch b{font-size:18px;color:#f0cb6a;display:block}
+.ch small{color:#bba66a;font-size:13px}
+.btn{display:block;text-align:center;background:linear-gradient(180deg,#f0cb6a,#d9a93a);color:#2b2108;font-weight:700;text-decoration:none;padding:15px;border-radius:14px;font-size:17px;box-shadow:0 6px 18px rgba(226,184,74,.25)}
+.btn:active{transform:scale(.98)}
+.btn.ghost{background:transparent;color:#f0cb6a;border:1px solid rgba(240,203,106,.5);box-shadow:none;margin-top:10px}
+ol{margin:12px 0 0;padding-left:20px;color:#e9dcae}
+ol li{margin:4px 0}
+.k{display:inline-block;padding:0 6px;border:1px solid rgba(240,203,106,.4);border-radius:6px;font-size:13px;color:#f0cb6a}
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:4px}
+.feat span::before{content:"✦ ";color:#e2b84a}.feat span{background:rgba(240,203,106,.07);border:1px solid rgba(240,203,106,.14);border-radius:12px;padding:9px 10px;font-size:13px;color:#e9dcae}
+.note{color:#bba66a;font-size:13px;margin-top:10px}
+footer{margin-top:26px;color:#8d7a45;font-size:12px}
 a{color:#f0cb6a}
 </style>
 </head>
 <body>
+<i class="fl tl"></i><i class="fl tr"></i><i class="fl bl"></i><i class="fl br"></i>
 <main>
-<img class="logo" src="icons/icon-512.png" alt="">
-<h1>Mumin <span style="font-size:15px;color:#d8c58a">beta</span></h1>
-<p class="sub">New Android app (test build) · <span id="ver">v1.34.0</span></p>
-<a class="btn" id="dl" href="https://github.com/murtaza0053/hijri-calendar/releases/download/rn-v1.34.0/mumin-rn.apk">⬇ Download test APK</a>
-<small>APK · about 52 MB · Android 7+</small>
-<div class="card"><h2>Install on Android</h2><ol>
-<li>Tap Download, then open the file.</li>
-<li>If Android asks, allow “Install unknown apps” for your browser.</li>
-<li>Tap Install, then open Mumin.</li></ol></div>
-<div class="card"><h2>Note</h2>
-This is a test build. It installs next to the current Mumin app (it does not replace it). The stable app is on the <a href="download.html">main download page</a>.</div>
+  <img class="logo f f1" src="icons/icon-512.png" alt="The Mumin">
+  <h1 class="f f2">The Mumin</h1>
+  <div class="ar f f2">المؤمن</div>
+  <p class="sub f f3">Hijri calendar, miqaats, salaat timings, duas, Quran and ziyarat — for Dawoodi Bohra mumineen.</p>
+  <div class="orn f f3">✦</div>
+
+  <section class="card f f4" id="android">
+    <div class="ch"><svg viewBox="0 0 24 24"><path d="M6 9h12v8a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2z"/><path d="M6 9a6 6 0 0 1 12 0"/><path d="M8 4l1.5 2.5M16 4l-1.5 2.5"/><path d="M3.5 10v5M20.5 10v5"/></svg>
+      <span><b>Android</b><small id="ver">App · v1.34.0 · about 52 MB · Android 7+</small></span></div>
+    <a class="btn" id="dl" href="https://github.com/murtaza0053/hijri-calendar/releases/download/rn-v1.34.0/mumin-rn.apk">⬇ Download the app</a>
+    <ol>
+      <li>Tap Download, then open the file.</li>
+      <li>If Android asks, allow <span class="k">Install unknown apps</span> for your browser.</li>
+      <li>Tap Install, then open Mumin.</li>
+    </ol>
+    <p class="note">Updates come inside the app — no need to download again.</p>
+  </section>
+
+  <section class="card f f5" id="ios">
+    <div class="ch"><svg viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 5h3"/><path d="M11 18.5h2"/></svg>
+      <span><b>iPhone & iPad</b><small>Installs from Safari · free · no App Store needed</small></span></div>
+    <a class="btn" href="./">Open The Mumin in Safari</a>
+    <ol>
+      <li>Open this page in <b>Safari</b> and tap the button above.</li>
+      <li>Tap the <span class="k">Share ⬆</span> button at the bottom.</li>
+      <li>Choose <span class="k">Add to Home Screen</span>, then <span class="k">Add</span>.</li>
+      <li>Open Mumin from your home screen — it works like an app, also offline, with reminders.</li>
+    </ol>
+  </section>
+
+  <section class="card f f6">
+    <div class="feat">
+      <span>Hijri calendar & miqaats</span><span>Salaat timings & azaan</span>
+      <span>Duas & Quran with audio</span><span>Tasbeeh & Washeq counter</span>
+      <span>Ziyarat & Qibla</span><span>Aaj ka lafz & quote</span>
+    </div>
+  </section>
+
+  <footer class="f f6">Old Android app? <a href="download.html">Main download page</a></footer>
 </main>
-<script>// always the newest RN APK (version.json rn {v,url}, set with each release)
-fetch("version.json?t=" + Date.now()).then(r => r.json()).then(j => { if (j.rn && j.rn.url) { dl.href = j.rn.url; ver.textContent = "v" + j.rn.v; } }).catch(() => {});</script>
+<script>
+// newest Android APK (version.json rn {v,url}, set with each release)
+fetch("version.json?t=" + Date.now()).then(r => r.json()).then(j => { if (j.rn && j.rn.url) { dl.href = j.rn.url; ver.textContent = "App · v" + j.rn.v + " · about 52 MB · Android 7+"; } }).catch(() => {});
+// show the visitor's own phone first and highlight it
+const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+const mine = ios ? document.getElementById("ios") : /Android/.test(navigator.userAgent) ? document.getElementById("android") : null;
+if (mine) { mine.classList.add("hl"); if (ios) mine.parentNode.insertBefore(mine, document.getElementById("android")); }
+</script>
 </body>
 </html>

@@ -142,6 +142,7 @@ body.ip .num,html.dark body.ip .num{background:none;border:1px solid var(--line)
 #speed{background:transparent;border:1px solid var(--line);border-radius:999px;font-size:14px;min-width:60px}
 #follow{box-shadow:0 6px 16px rgba(0,0,0,.2)}
 </style>
+<script src="loader.js?v=1"></script>
 </head>
 <body>
 <header>
@@ -244,6 +245,7 @@ async function load() {
     vEls = [...box.querySelectorAll(".v")];
     wEls = vEls.map(el => [...el.querySelectorAll(".w")]);
   }
+  shown();
   const local = await cachedAudio(D.audio);
   audio.src = local || D.audio;
   if (!local) downloadAudio(D.audio);
@@ -428,7 +430,9 @@ $("fsPlay").onclick = () => audio.paused ? audio.play() : audio.pause();
 audio.addEventListener("play", () => $("fsPlay").textContent = "⏸");
 audio.addEventListener("pause", () => $("fsPlay").textContent = "▶");
 document.addEventListener("fullscreenchange", () => { if (!document.fullscreenElement) document.body.classList.remove("fs"); });
-load().catch(err => { $("status").textContent = String(err); });
+const shown = () => muminLoader.done();
+muminLoader.hold();   // logo until the surah, its fonts and pages are drawn (no Bismillah first)
+load().catch(err => { shown(); $("status").textContent = String(err); });
 if ("serviceWorker" in navigator) {
   // updateViaCache:none + update() on every resume = new versions arrive fast; reload once when a new worker takes over
   const hadSW = !!navigator.serviceWorker.controller; let reloaded = false;

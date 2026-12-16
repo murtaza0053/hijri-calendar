@@ -102,6 +102,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-16
 
+**v355**
+
+- Surah, dua and book pages show the Mumin logo while loading, then the whole page at once.
+
 **v354**
 
 - New: Word of the day — one Quran word a day with its meaning and ayah, plus a daily 5-word meaning game.

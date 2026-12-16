@@ -1,3 +1,4 @@
+window.muminLoader && muminLoader.hold();   // Mumin logo until the first PDF page is drawn
 /* Read Along — audio + PDF sync PWA. No build step. */
 pdfjsLib.GlobalWorkerOptions.workerSrc = 'vendor/pdf.worker.min.js';
 
@@ -347,6 +348,7 @@ async function renderPage(el) {
   rendering.delete(el);
   const c = el.querySelector('canvas'); c.width = off.width; c.height = off.height;
   c.getContext('2d').drawImage(off, 0, 0);
+  window.muminLoader && muminLoader.done();   // first page drawn → show the dua
   el.dataset.rw = want;
 }
 let resizeT;
