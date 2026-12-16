@@ -102,6 +102,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-16
 
+**v358**
+
+- Removed the source notes from Ziyarat, Dua Kumail, Dua Faazil and books.
+
 **v357**
 
 - Ziyarat finds where you are and puts the nearest mazaraat on top, with the distance.

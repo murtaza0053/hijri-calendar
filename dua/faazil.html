@@ -47,7 +47,6 @@ main{padding:calc(env(safe-area-inset-top) + 70px) 10px calc(env(safe-area-inset
 </header>
 <main>
   <div id="pages"></div>
-  <p class="note" id="note"></p>
 </main>
 <script src="../i18n.js?v=135"></script>
 <script src="../wakelock.js?v=135"></script>
@@ -64,7 +63,6 @@ document.title = t("faazilH");
 $("title").textContent = "🤲 " + t("faazilH");
 $("sub").textContent = t("faazilSub");
 $("pages").innerHTML = [1, 2, 3, 4, 5].map(n => `<img class="pg" src="${PG(n)}" alt="Dua Faazil ${n}" ${n > 2 ? 'loading="lazy"' : ""}>`).join("");
-$("note").innerHTML = t("faazilNote") + ` <a href="${SRC}Duas/18%20faazil.html" target="_blank" rel="noopener">dawoodibohraapp.com</a>`;
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).catch(() => {});
 </script>
 </body>

@@ -451,7 +451,6 @@ $("sheet").onclick = e => {
       els.push(d);
     });
     $("pages").replaceChildren(...els);
-    if (B.src) $("pages").insertAdjacentHTML("beforeend", `<p style="text-align:center;color:var(--muted);font-size:12px">${t("bkSrc")}: <a style="color:var(--brand)" href="${B.src}" target="_blank" rel="noopener">${esc(B.srcName)}</a></p>`);
     if (B.data) {
       fetch(B.data).then(r => r.json()).then(hd => {
         outline = hd.outline.map(([title, p]) => ({ title, p }));
