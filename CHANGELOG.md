@@ -102,6 +102,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-16
 
+**v363**
+
+- Arabic dates and month names now use the same Amiri font everywhere.
+
 **v362**
 
 - Calendar: "Miqaats in this month" and "Upcoming miqaats" now fold — tap the title to open or close.
