@@ -4,7 +4,7 @@ Owner writes and expects replies in **Hinglish** (Hindi in Latin letters). Keep 
 
 ## What this is
 - Plain HTML/JS PWA, **no build step**. Live: https://murtaza0053.github.io/hijri-calendar/ (GitHub Pages, repo `murtaza0053/hijri-calendar`, branch `main`). Push = deploy (1–2 min).
-- Main files: `index.html` (all UI + JS), `i18n.js` (en/gu/hi strings), `hijri.js`, `themes.css`, `sw.js` (network-first service worker), `quotes.json` + `quotes/`, `fonts/`, `dua/` (Dua / Quran / books reader, has its own `dua/sw.js`), `push/` (Cloudflare worker), `download.html` (share page → latest APK).
+- Main files: `index.html` (all UI + JS), `i18n.js` (en/gu/hi strings), `hijri.js`, `themes.css`, `sw.js` (network-first service worker), `quotes.json` + `quotes/`, `fonts/`, `dua/` (Dua / Quran / books reader, has its own `dua/sw.js`), `push/` (Cloudflare worker), `download.html` (share page → RN app APK + iPhone steps).
 - Android app: separate folder `~/Projects/mumin-android` (WebView wrapper that loads the live site; see its `CLAUDE.md`). Most changes reach the phone through the website alone.
 - Languages: English / Gujarati / Hinglish. Default Hinglish. Themes: many colours × auto/light/dark via CSS vars (`--brand`, `--gold`, `--on-brand` …). Prefer `var(--brand)`/`var(--gold)` over hard-coded colours so themes work.
 
@@ -39,7 +39,7 @@ Owner writes and expects replies in **Hinglish** (Hindi in Latin letters). Keep 
 ## Android app notes (see also ~/Projects/mumin-android)
 - iOS/Safari and plain browsers use web push; the Android WebView has no Push API, so the JS bridge `MuminNative` schedules **native alarms** (`nativeSync()` in `index.html`, 14 days ahead; salaat, azaan, daily quote).
 - Update checks: version.json polled on focus/pageshow/online/45 s + a `mumin-resume` event sent by the native app on resume (APK ≥ 1.5).
-- `download.html` links `releases/latest/download/mumin.apk` → always the newest GitHub release.
+- `download.html` is the main share page for the **RN app** (Android first: APK from `version.json` `rn.url`; then iPhone = PWA via Safari "Add to Home Screen"). Footer links the old WebView app `releases/latest/download/mumin.apk`. `rn.html` only redirects to it.
 
 ## Book reader (`dua/book.html`)
 - Zikre Husain (5350 pages, 38 MB PDF) and Quran Khazain use pdf.js with range requests. `books/*-meta.json` (page count, ratio, contents) lets the page frames and contents appear before the PDF opens. Features: night mode, bookmarks, "Save for offline" (Cache Storage `books-offline-v1`). Hafti uses pre-rendered WebP pages.
