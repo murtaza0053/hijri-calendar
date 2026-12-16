@@ -102,6 +102,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-16
 
+**v359**
+
+- Books: pages that are still loading now show the Mumin mark instead of the old shimmer.
+
 **v358**
 
 - Removed the source notes from Ziyarat, Dua Kumail, Dua Faazil and books.
