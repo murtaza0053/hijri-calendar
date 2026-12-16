@@ -58,6 +58,10 @@
      "w": "Maulai Khwaja Mohammed bin Ishaq, Kalupur (Maula Shaikh Saheb)",
      "t": "easy delivery - water rinsed off the chain is given to drink"
     }
+   ],
+   "ll": [
+    23.0215,
+    72.5801
    ]
   },
   {
@@ -76,6 +80,10 @@
      "w": "Ganje Shohoda",
      "t": "passport, children, marriage, visa, livelihood"
     }
+   ],
+   "ll": [
+    19.093,
+    74.7493
    ]
   },
   {
@@ -90,7 +98,11 @@
    "address": "JESINGPARA ,SHIWAJI CHOWK ,NEAR PETROL PUMP  DIST.AMRELI AMRELI 365601 GUJARAT",
    "phone": "+91 88307 45551",
    "maps": "https://www.google.com/maps/search/?api=1&query=Mazar%20E%20Jafari%20Amreli%2C%20JESINGPARA%20%2CSHIWAJI%20CHOWK%20%2CNEAR%20PETROL%20PUMP%20%20DIST.AMRELI%20AMRELI%20365601%20GUJARAT",
-   "src": "https://zaereen.com/amreli-mazaar/mazar-e-jafari-amreli"
+   "src": "https://zaereen.com/amreli-mazaar/mazar-e-jafari-amreli",
+   "ll": [
+    21.4176,
+    71.2496
+   ]
   },
   {
    "id": "aurangabad-mazaar__mazar-e-moulai-najam-khan",
@@ -104,7 +116,11 @@
    "address": "Dargah Dawoodpura,  Kushal Nagar, Jalna Road, New Balaji Nagar, Sindhi Colony Aurangabad – 431005 (M.S)",
    "phone": "+91 94226 05253",
    "maps": "https://www.google.com/maps/search/?api=1&query=Mazar%20E%20Moulai%20Najam%20Khan%2C%20Dargah%20Dawoodpura%2C%20%20Kushal%20Nagar%2C%20Jalna%20Road%2C%20New%20Balaji%20Nagar%2C%20Sindhi%20Colony%20Aurangabad%20%E2%80%93%20431005%20%28M.S%29",
-   "src": "https://zaereen.com/aurangabad-mazaar/mazar-e-moulai-najam-khan"
+   "src": "https://zaereen.com/aurangabad-mazaar/mazar-e-moulai-najam-khan",
+   "ll": [
+    19.8773,
+    75.339
+   ]
   },
   {
    "id": "banswara-mazaar__mazar-e-sayedi-abdul-rasool-shaheed",
@@ -118,7 +134,11 @@
    "address": "Dargah Abdulrasool Shaheed Raj Talab indira colony Banswara - 327001  Rajasthan",
    "phone": "+91 29622 42472",
    "maps": "https://www.google.com/maps/search/?api=1&query=Mazar%20E%20Sayedi%20Abdul%20Rasool%20Shaheed%2C%20Dargah%20Abdulrasool%20Shaheed%20Raj%20Talab%20indira%20colony%20Banswara%20-%20327001%20%20Rajasthan",
-   "src": "https://zaereen.com/banswara-mazaar/mazar-e-sayedi-abdul-rasool-shaheed"
+   "src": "https://zaereen.com/banswara-mazaar/mazar-e-sayedi-abdul-rasool-shaheed",
+   "ll": [
+    23.4915,
+    74.3502
+   ]
   },
   {
    "id": "burhanpur-mazaar__dargah-e-hakimi",
@@ -145,6 +165,10 @@
      "w": "Syedi Hakimuddin Maula",
      "t": "memorising the Quran"
     }
+   ],
+   "ll": [
+    21.3349,
+    76.3709
    ]
   },
   {
@@ -159,7 +183,11 @@
    "address": "Mails Area",
    "phone": "+91 95748 22252",
    "maps": "https://www.google.com/maps/search/?api=1&query=Mazar%20E%20Shaikh%20Ibrahim%20Saheb%20Shaheed%2C%20Mails%20Area",
-   "src": "https://zaereen.com/chechat-mazaar/mazar-e-shaikh-ibrahim-saheb-shaheed"
+   "src": "https://zaereen.com/chechat-mazaar/mazar-e-shaikh-ibrahim-saheb-shaheed",
+   "ll": [
+    24.765,
+    75.8871
+   ]
   },
   {
    "id": "dandi-mazaar__mazaar-e-maisaheba-dandi",
@@ -177,6 +205,10 @@
      "w": "Maisaheb (Navsari)",
      "t": "for children - an egg is offered"
     }
+   ],
+   "ll": [
+    20.8906,
+    72.8059
    ]
   },
   {
@@ -201,6 +233,10 @@
      "w": "Mujpur (near Delmal), the 7 Shuhada",
      "t": "epilepsy - a cloth and a coconut are offered"
     }
+   ],
+   "ll": [
+    23.7151,
+    72.115
    ]
   },
   {
@@ -221,6 +257,10 @@
      "w": "Maula Nooruddin Saheb",
      "t": "livelihood - a cloth covered with coins is offered"
     }
+   ],
+   "ll": [
+    19.5176,
+    75.6585
    ]
   },
   {
@@ -243,6 +283,10 @@
      "w": "Syedi Fakhruddin Shaheed Maula",
      "t": "passport and documents"
     }
+   ],
+   "ll": [
+    23.5442,
+    74.0053
    ]
   },
   {
@@ -257,7 +301,11 @@
    "address": "DAWOODI BOHRA MUSAFIRKHANA, VOHRAWAD TOWER  DIST:- PANCHMAHAL, GODHRA -389001",
    "phone": "+91 95103 30880",
    "maps": "https://www.google.com/maps/search/?api=1&query=Mazaar%20E%20Syedi%20Ismailji%20Shaheed%2C%20DAWOODI%20BOHRA%20MUSAFIRKHANA%2C%20VOHRAWAD%20TOWER%20%20DIST%3A-%20PANCHMAHAL%2C%20GODHRA%20-389001",
-   "src": "https://zaereen.com/godhra-mazaar/mazaar-e-syedi-ismailji-shaheed"
+   "src": "https://zaereen.com/godhra-mazaar/mazaar-e-syedi-ismailji-shaheed",
+   "ll": [
+    22.7785,
+    73.6245
+   ]
   },
   {
    "id": "halvad-mazaar__mazaar-e-syedi-qazi-khan",
@@ -271,7 +319,11 @@
    "address": "Syedi moulai Kazikhan dargah, Out side morbi darwaza, Halvad.Dist,Morbi (Gujrat) - 363330",
    "phone": "+91 27582 91688",
    "maps": "https://www.google.com/maps/search/?api=1&query=Mazaar%20E%20Syedi%20Qazi%20Khan%2C%20Syedi%20moulai%20Kazikhan%20dargah%2C%20Out%20side%20morbi%20darwaza%2C%20Halvad.Dist%2CMorbi%20%28Gujrat%29%20-%20363330",
-   "src": "https://zaereen.com/halvad-mazaar/mazaar-e-syedi-qazi-khan"
+   "src": "https://zaereen.com/halvad-mazaar/mazaar-e-syedi-qazi-khan",
+   "ll": [
+    23.0182,
+    71.1834
+   ]
   },
   {
    "id": "jamnagar-mazaar__mazar-e-badri-jamnagar",
@@ -299,6 +351,10 @@
      "w": "Syedna Ismail Badruddin (Mohta Bawaji Saheb)",
      "t": "fever"
     }
+   ],
+   "ll": [
+    22.4732,
+    70.0552
    ]
   },
   {
@@ -322,6 +378,10 @@
      "w": "Mulla Ghaniphir Saheb",
      "t": "children and livelihood"
     }
+   ],
+   "ll": [
+    22.2144,
+    70.3834
    ]
   },
   {
@@ -342,6 +402,10 @@
      "w": "Ali bin Shaheed",
      "t": "marriage"
     }
+   ],
+   "ll": [
+    22.7388,
+    76.4346
    ]
   },
   {
@@ -368,6 +432,10 @@
      "w": "Bobra Motamji",
      "t": "for a child who does not learn to speak"
     }
+   ],
+   "ll": [
+    23.0232,
+    73.0728
    ]
   },
   {
@@ -382,7 +450,11 @@
    "address": "DAWOODI BOHRA MUSAFIRKHANA OPP.S.T. BUS STAND KHAMBHAT- 388620 GUJARAT",
    "phone": "+91 02698 226915",
    "maps": "https://www.google.com/maps/search/?api=1&query=Mazaar%20E%20Maulaya%20Ahmed%20Saheb%2C%20DAWOODI%20BOHRA%20MUSAFIRKHANA%20OPP.S.T.%20BUS%20STAND%20KHAMBHAT-%20388620%20GUJARAT",
-   "src": "https://zaereen.com/khambhat-mazaar/mazaar-e-maulaya-ahmed-saheb"
+   "src": "https://zaereen.com/khambhat-mazaar/mazaar-e-maulaya-ahmed-saheb",
+   "ll": [
+    22.3167,
+    72.6243
+   ]
   },
   {
    "id": "mandvi-mazaar__mazaar-e-noorani-mandvi",
@@ -399,6 +471,10 @@
    "src": "https://zaereen.com/mandvi-mazaar/mazaar-e-noorani-mandvi",
    "peopleNo": [
     37
+   ],
+   "ll": [
+    22.8314,
+    69.3508
    ]
   },
   {
@@ -416,7 +492,11 @@
    "address": "Maulai Raja Saheb Dargah Near V.C. Fatak Morbi-363641",
    "phone": "+91 94264 14952",
    "maps": "https://www.google.com/maps/search/?api=1&query=Mazar%20E%20Maulai%20Raja%20Saheb%20Morbi%2C%20Maulai%20Raja%20Saheb%20Dargah%20Near%20V.C.%20Fatak%20Morbi-363641",
-   "src": "https://zaereen.com/morbi-mazaar/mazar-e-maulai-raja-saheb-morbi"
+   "src": "https://zaereen.com/morbi-mazaar/mazar-e-maulai-raja-saheb-morbi",
+   "ll": [
+    22.8004,
+    70.8862
+   ]
   },
   {
    "id": "mumbai-mazaar__raudat-tahera-mumbai",
@@ -445,6 +525,10 @@
      "w": "Sakina Ben Saheb",
      "t": "cough - salawat is recited over chickpeas"
     }
+   ],
+   "ll": [
+    19.055,
+    72.8692
    ]
   },
   {
@@ -463,6 +547,10 @@
      "w": "Rani Aisaheba",
      "t": "for those without children - millet bread and fish are offered"
     }
+   ],
+   "ll": [
+    22.8393,
+    69.7249
    ]
   },
   {
@@ -477,7 +565,11 @@
    "address": "Moulaya Burhanuddin Saheb Dargah, Burhani Mazar, Pisawada. Pincode-382265. Taluka-Dholka, Dist:-Ahmedabad.",
    "phone": "+91 27142 51052",
    "maps": "https://www.google.com/maps/search/?api=1&query=Mazar%20E%20Burhani%20%20Pisawada%2C%20Moulaya%20Burhanuddin%20Saheb%20Dargah%2C%20Burhani%20Mazar%2C%20Pisawada.%20Pincode-382265.%20Taluka-Dholka%2C%20Dist%3A-Ahmedabad.",
-   "src": "https://zaereen.com/pisawada-mazaar/mazar-e-burhani-pisawada"
+   "src": "https://zaereen.com/pisawada-mazaar/mazar-e-burhani-pisawada",
+   "ll": [
+    22.7266,
+    72.4412
+   ]
   },
   {
    "id": "pratapgarh-mazaar__mazaar-e-syedi-kakaji-saheb-pratapgarh",
@@ -491,7 +583,11 @@
    "address": "DARGAH KAKAJI SAHEB   M.G.ROAD PARTAPGARH RAJASTHAN   PIN.312605",
    "phone": "+91 88299 22786",
    "maps": "https://www.google.com/maps/search/?api=1&query=Mazaar%20E%20Syedi%20Kakaji%20Saheb%20Pratapgarh%2C%20DARGAH%20KAKAJI%20SAHEB%20%20%20M.G.ROAD%20PARTAPGARH%20RAJASTHAN%20%20%20PIN.312605",
-   "src": "https://zaereen.com/pratapgarh-mazaar/mazaar-e-syedi-kakaji-saheb-pratapgarh"
+   "src": "https://zaereen.com/pratapgarh-mazaar/mazaar-e-syedi-kakaji-saheb-pratapgarh",
+   "ll": [
+    24.0232,
+    74.625
+   ]
   },
   {
    "id": "rampura-mazaar__mazaar-e-syedi-bawa-mulla-khan",
@@ -511,6 +607,10 @@
      "w": "Syedi Bawa Mulla Khan Saheb",
      "t": "livelihood (rozi)"
     }
+   ],
+   "ll": [
+    24.4688,
+    75.4301
    ]
   },
   {
@@ -528,7 +628,11 @@
    "address": "Near River Bridge, Ranpur, Botad Road. Dist:-Botad, Gujarat 382245",
    "phone": "+91 91739 72452",
    "maps": "https://www.google.com/maps/search/?api=1&query=Mazar%20E%20Maulaya%20Sheikhfeer%20Saheb%20Ranpur%2C%20Near%20River%20Bridge%2C%20Ranpur%2C%20Botad%20Road.%20Dist%3A-Botad%2C%20Gujarat%20382245",
-   "src": "https://zaereen.com/ranpur-mazaar/mazar-e-maulaya-sheikhfeer-saheb-ranpur"
+   "src": "https://zaereen.com/ranpur-mazaar/mazar-e-maulaya-sheikhfeer-saheb-ranpur",
+   "ll": [
+    22.3599,
+    71.7169
+   ]
   },
   {
    "id": "selavi-mazaar__maulaya-e-mulla-nooh-saheb",
@@ -546,6 +650,10 @@
      "w": "Selavi",
      "t": "eyes"
     }
+   ],
+   "ll": [
+    23.7022,
+    72.2594
    ]
   },
   {
@@ -560,7 +668,11 @@
    "address": "Mazar-E-Yusufi Girwar Road Shajapur-465001 Madhya Pradesh",
    "phone": "+91 94798 53253",
    "maps": "https://www.google.com/maps/search/?api=1&query=Mazar%20E%20Yusufi%20Shajapur%2C%20Mazar-E-Yusufi%20Girwar%20Road%20Shajapur-465001%20Madhya%20Pradesh",
-   "src": "https://zaereen.com/shajapur-mazaar/mazar-e-yusufi-shajapur"
+   "src": "https://zaereen.com/shajapur-mazaar/mazar-e-yusufi-shajapur",
+   "ll": [
+    23.4171,
+    76.6075
+   ]
   },
   {
    "id": "siddhpur-mazaar__mazar-e-sayedi-qazi-khan",
@@ -578,7 +690,11 @@
    "address": "MUSAFIRKHANA-E-MARYAMBAI , JHAMPLI POLE,YUSUFPURA, SIDHPUR (DIST) PATAN - 384151",
    "phone": "+91 27672 20176",
    "maps": "https://www.google.com/maps/search/?api=1&query=Mazar-E-Sayedi%20Qazi%20Khan%2C%20MUSAFIRKHANA-E-MARYAMBAI%20%2C%20JHAMPLI%20POLE%2CYUSUFPURA%2C%20SIDHPUR%20%28DIST%29%20PATAN%20-%20384151",
-   "src": "https://zaereen.com/siddhpur-mazaar/mazar-e-sayedi-qazi-khan"
+   "src": "https://zaereen.com/siddhpur-mazaar/mazar-e-sayedi-qazi-khan",
+   "ll": [
+    23.9183,
+    72.3682
+   ]
   },
   {
    "id": "surat-mazaar__mazar-e-saifee",
@@ -647,6 +763,10 @@
      "w": "Syedi Sadikali Saheb",
      "t": "wish for a child - Yaseen is recited"
     }
+   ],
+   "ll": [
+    21.2095,
+    72.8317
    ]
   },
   {
@@ -662,7 +782,11 @@
    "address": "Dargah Musafirkhana, 204, vazirpura, Luqmani Marg, Bohrawadi, Old City, Bohrwadi, Udaipur, Rajasthan 313001",
    "phone": "+91 29424 25607",
    "maps": "https://www.google.com/maps/search/?api=1&query=Mazaar%20e%20Luqmanji%20Udaipur%2C%20Dargah%20Musafirkhana%2C%20204%2C%20vazirpura%2C%20Luqmani%20Marg%2C%20Bohrawadi%2C%20Old%20City%2C%20Bohrwadi%2C%20Udaipur%2C%20Rajasthan%20313001",
-   "src": "https://zaereen.com/udaipur-mazaar/mazaar-e-luqmanji-udaipur"
+   "src": "https://zaereen.com/udaipur-mazaar/mazaar-e-luqmanji-udaipur",
+   "ll": [
+    24.5787,
+    73.6863
+   ]
   },
   {
    "id": "ujjain-mazaar__mazar-e-najmi-ujjain",
@@ -701,6 +825,10 @@
      "w": "Habibullah Saheb",
      "t": "marriage"
     }
+   ],
+   "ll": [
+    23.1885,
+    75.7717
    ]
   },
   {
@@ -721,6 +849,10 @@
      "w": "Miyaji Taj Saheb",
      "t": "white patches on the skin"
     }
+   ],
+   "ll": [
+    22.6991,
+    73.115
    ]
   },
   {
@@ -745,6 +877,10 @@
      "w": "Faizullah Bhaisaheb",
      "t": "for a child to start walking - salawat is recited at the footprint stone"
     }
+   ],
+   "ll": [
+    22.2973,
+    73.1943
    ]
   },
   {
@@ -765,6 +901,10 @@
      "w": "Maulaya Lookmanji Saheb bin Mulla Alibhai",
      "t": "TB"
     }
+   ],
+   "ll": [
+    22.6154,
+    70.9496
    ]
   },
   {
@@ -777,7 +917,11 @@
    "address": "48 Al Mansouria, El-Gamaleya, El Gamaliya, Cairo Governorate 4331535, Egypt",
    "phone": "",
    "maps": "https://www.google.com/maps/search/?api=1&query=Faiz%20e%20Haakimi%2C%2048%20Al%20Mansouria%2C%20El-Gamaleya%2C%20El%20Gamaliya%2C%20Cairo%20Governorate%204331535%2C%20Egypt",
-   "src": "https://zaereen.com/cairo-mazaar/faiz-e-haakimi"
+   "src": "https://zaereen.com/cairo-mazaar/faiz-e-haakimi",
+   "ll": [
+    30.0444,
+    31.2357
+   ]
   },
   {
    "id": "karbala-mazaar__faiz-e-husaini-karbala",
@@ -789,7 +933,11 @@
    "address": "Shaare Maulana Abbas, Karbala Moalla 56001, Iraq",
    "phone": "",
    "maps": "https://www.google.com/maps/search/?api=1&query=Faiz%20e%20Husaini%20Karbala%2C%20Shaare%20Maulana%20Abbas%2C%20Karbala%20Moalla%2056001%2C%20Iraq",
-   "src": "https://zaereen.com/karbala-mazaar/faiz-e-husaini-karbala"
+   "src": "https://zaereen.com/karbala-mazaar/faiz-e-husaini-karbala",
+   "ll": [
+    32.5984,
+    44.0158
+   ]
   },
   {
    "id": "najaf-mazaar__faiz-e-husaini-badri",
@@ -801,7 +949,11 @@
    "address": "X8W9+3M6, Najaf, Najaf Governorate 54001,Iraq",
    "phone": "",
    "maps": "https://www.google.com/maps/search/?api=1&query=Faiz-E-Husaini%20%28Badri%29%2C%20X8W9%2B3M6%2C%20Najaf%2C%20Najaf%20Governorate%2054001%2CIraq",
-   "src": "https://zaereen.com/najaf-mazaar/faiz-e-husaini-badri"
+   "src": "https://zaereen.com/najaf-mazaar/faiz-e-husaini-badri",
+   "ll": [
+    32.001,
+    44.33
+   ]
   },
   {
    "id": "najaf-mazaar__faiz-e-husaini-burhani",
@@ -813,7 +965,11 @@
    "address": "Shrine of Imam Ali",
    "phone": "",
    "maps": "https://www.google.com/maps/search/?api=1&query=Faiz-E-Husaini%20%28Burhani%29%2C%20Shrine%20of%20Imam%20Ali",
-   "src": "https://zaereen.com/najaf-mazaar/faiz-e-husaini-burhani"
+   "src": "https://zaereen.com/najaf-mazaar/faiz-e-husaini-burhani",
+   "ll": [
+    32.001,
+    44.33
+   ]
   },
   {
    "id": "najaf-mazaar__faiz-e-husaini-saifee",
@@ -825,7 +981,11 @@
    "address": "X8WC+275 شارع بنات حسن, Najaf, Najaf Governorate 54001, Iraq",
    "phone": "",
    "maps": "https://www.google.com/maps/search/?api=1&query=Faiz-E-Husaini%20%28%20Saifee%20%29%2C%20X8WC%2B275%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A8%D9%86%D8%A7%D8%AA%20%D8%AD%D8%B3%D9%86%2C%20Najaf%2C%20Najaf%20Governorate%2054001%2C%20Iraq",
-   "src": "https://zaereen.com/najaf-mazaar/faiz-e-husaini-saifee"
+   "src": "https://zaereen.com/najaf-mazaar/faiz-e-husaini-saifee",
+   "ll": [
+    32.001,
+    44.33
+   ]
   }
  ],
  "dais": [

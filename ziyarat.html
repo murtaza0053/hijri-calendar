@@ -12,9 +12,9 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="icon" href="icons/icon-192.png">
-<link rel="stylesheet" href="themes.css?v=356">
-<script src="theme-init.js?v=356"></script>
-<script src="nozoom.js?v=356"></script>
+<link rel="stylesheet" href="themes.css?v=357">
+<script src="theme-init.js?v=357"></script>
+<script src="nozoom.js?v=357"></script>
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
@@ -48,6 +48,8 @@ html.ui-modern .card{border:0;border-radius:22px;box-shadow:0 8px 26px rgba(0,0,
 .dai.yem{border-left:3px solid var(--gold);padding-left:4px}
 .dai.cur{background:color-mix(in srgb,var(--brand) 10%,transparent);border-radius:12px;border:1px solid var(--brand)}
 .dai.cur .n{background:var(--brand);color:var(--on-brand)}
+#here{display:flex;align-items:center;gap:6px;margin-top:8px;width:100%;font:inherit;font-size:13px;border:0;border-radius:10px;padding:7px 10px;background:color-mix(in srgb,var(--card) 18%,transparent);color:var(--hdr-ink);text-align:left}#here[hidden]{display:none}#here b{flex:1;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#here .rf{opacity:.8;font-size:15px}
+.grp.near{color:var(--brand);font-weight:700}.km{font-size:11px;color:var(--muted);font-weight:600;margin-left:6px}
 .legend{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin:0 0 6px;padding:0 4px}
 .dai .r{color:var(--muted);font-size:12px}
 .dai a{color:var(--brand);font-size:12px;font-weight:600}
@@ -75,6 +77,7 @@ html.emb header{padding-top:10px}
 <header>
   <div class="hrow"><a href="./#dua" aria-label="Back">‹</a><b id="title">Ziyarat</b></div>
   <input id="q" type="search" autocomplete="off">
+  <button id="here" hidden></button>
   <div class="tabs"><button data-t="m" class="on" id="tM"></button><button data-t="d" id="tD"></button></div>
 </header>
 <main>
@@ -83,9 +86,9 @@ html.emb header{padding-top:10px}
   <p class="note" id="note"></p>
 </main>
 <script>if (/[?&]embed=1/.test(location.search)) document.documentElement.classList.add("emb");</script>
-<script src="i18n.js?v=356"></script>
-<script src="bugreport.js?v=356"></script>
-<script src="wakelock.js?v=356"></script>
+<script src="i18n.js?v=357"></script>
+<script src="bugreport.js?v=357"></script>
+<script src="wakelock.js?v=357"></script>
 <script>
 "use strict";
 const $ = id => document.getElementById(id);
@@ -103,14 +106,19 @@ function render() {
   const byMz = {};
   D.dais.forEach(d => { if (d.mz) (byMz[d.mz] = byMz[d.mz] || []).push(d); });
   let html = "", last = "";
-  D.mazaraat.forEach(m => {
+  // reader's location known and not searching: the nearest mazaraat (within 120 km, up to 5) come first under "Near <place>"
+  const near = here && !q ? D.mazaraat.filter(m => m.ll).map(m => [m, km(here, m.ll)]).filter(x => x[1] <= 120).sort((a, b) => a[1] - b[1]).slice(0, 5) : [];
+  const dist = new Map(near);
+  const list = near.length ? [...near.map(x => x[0]), ...D.mazaraat.filter(m => !dist.has(m))] : D.mazaraat;
+  if (near.length) { html += `<div class="grp near">${I("pin")} ${esc(t("zNear", { c: here.name }))}</div>`; last = "near"; }
+  list.forEach(m => {
     const dais = byMz[m.id] || [];
     const people = m.people.length ? m.people.map((p, i) => ({ t: p, n: (m.peopleNo || [])[i] || 0 })) : dais.map(d => ({ t: `Syedna ${d.name}`, n: d.no }));
     const text = [m.name, m.city, m.address, ...people.map(p => p.t), ...dais.map(d => d.name)].join(" ");
     if (!hit(text)) return;
-    if (m.country !== last) { html += `<div class="grp">${FLAG[m.country] || ""} ${esc(m.country)}</div>`; last = m.country; }
+    if (!dist.has(m) && m.country !== last) { html += `<div class="grp">${FLAG[m.country] || ""} ${esc(m.country)}</div>`; last = m.country; }
     const tel = m.phone ? m.phone.replace(/[^\d+]/g, "") : "";
-    html += `<div class="card" id="${m.id}"><div class="city"><span class="mk">${I(m.kind === "faiz" ? "home" : "dome")}</span>${esc(m.city)}${m.kind === "faiz" ? `<span class="tag">${t("zFaiz")}</span>` : ""}</div>
+    html += `<div class="card" id="${m.id}"><div class="city"><span class="mk">${I(m.kind === "faiz" ? "home" : "dome")}</span>${esc(m.city)}${dist.has(m) ? `<span class="km">${dist.get(m) < 1 ? "<1" : Math.round(dist.get(m))} km</span>` : ""}${m.kind === "faiz" ? `<span class="tag">${t("zFaiz")}</span>` : ""}</div>
       <h3>${esc(m.name)}</h3>
       ${people.length ? `<div class="r" style="font-size:12px;color:var(--muted);margin-top:4px">${t("zResting")}</div><ul class="ppl">${people.map(p => `<li><span class="nb${p.n ? " c" : ""}">${p.n ? arNum(p.n) : "•"}</span><span>${esc(p.t)}</span></li>`).join("")}</ul>` : ""}
       ${(m.mannat || []).length ? `<div class="r" style="font-size:12px;color:var(--muted);margin-top:8px">🤲 ${t("zMannat")}</div><ul class="ppl">${m.mannat.map(x => `<li><span class="nb">•</span><span><b>${esc(x.w)}</b> — ${esc(x.t)}</span></li>`).join("")}</ul>` : ""}
@@ -144,12 +152,40 @@ document.addEventListener("click", e => {
   e.preventDefault(); $("q").value = ""; render(); setTab("m");
   const el = $(a.dataset.goto); if (el) { el.scrollIntoView({ block: "start" }); scrollBy(0, -150); el.style.outline = "2px solid var(--brand)"; setTimeout(() => el.style.outline = "", 2000); }
 });
+// ---- where the reader is: GPS when the phone allows it (asked once, remembered 6 h in "zyLoc"), else the app's city ("loc")
+let here = null;
+const km = (a, b) => { const r = Math.PI / 180, dLa = (b[0] - a.lat) * r, dLo = (b[1] - a.lng) * r, x = Math.sin(dLa / 2) ** 2 + Math.cos(a.lat * r) * Math.cos(b[0] * r) * Math.sin(dLo / 2) ** 2; return 12742 * Math.asin(Math.sqrt(x)); };
+function drawHere() {
+  const b = $("here"); if (!here) { b.hidden = true; return; }
+  b.hidden = false; b.innerHTML = `${I("pin")}<b>${esc(here.name)}</b><span>${here.gps ? "GPS" : ""}</span><span class="rf" aria-hidden="true">↻</span>`;
+  b.setAttribute("aria-label", t("zNear", { c: here.name }));
+}
+function setHere(h) { here = h; drawHere(); if (D) render(); }
+function placeName(lat, lng) {   // GPS point → the mazaar town it is in (≤ 25 km), else the app's city if close, else "Your location"
+  const p = { lat, lng }, m = D && D.mazaraat.filter(x => x.ll).map(x => [x.city, km(p, x.ll)]).sort((a, b) => a[1] - b[1])[0];
+  if (m && m[1] <= 25) return m[0];
+  const sv = ls.get("loc", null); if (sv && sv.lat && km(p, [sv.lat, sv.lng]) <= 25) return sv.city;
+  return t("zHere");
+}
+function locate() {
+  if (!navigator.geolocation) return;
+  $("here").classList.add("busy");
+  navigator.geolocation.getCurrentPosition(pos => {
+    const h = { lat: pos.coords.latitude, lng: pos.coords.longitude, gps: 1, at: Date.now() }; h.name = placeName(h.lat, h.lng);
+    try { localStorage.setItem("zyLoc", JSON.stringify(h)); } catch {}
+    setHere(h);
+  }, () => {}, { maximumAge: 10 * 60e3, timeout: 15000, enableHighAccuracy: false });
+}
+(() => { const z = ls.get("zyLoc", null), sv = ls.get("loc", null);
+  if (z && z.lat && Date.now() - z.at < 6 * 36e5) here = z; else if (sv && sv.lat) here = { lat: sv.lat, lng: sv.lng, name: sv.city };
+  drawHere(); })();
+$("here").onclick = locate;
 $("q").oninput = () => { scrollOf.m = 0; render(); };
 $("title").innerHTML = I("dome") + " " + t("zH");
 $("q").placeholder = t("zSearch");
 $("tM").textContent = t("zTabM"); $("tD").textContent = t("zTabD");
 fetch("ziyarat.json").then(r => r.json()).then(j => {
-  D = j; render();
+  D = j; render(); locate();   // fresh position on every visit
   $("note").innerHTML = t("zNote", { d: esc(j.updated) }) + ` <a href="https://zaereen.com/mazaraat/" target="_blank" rel="noopener">zaereen.com</a> · <a href="https://en.wikipedia.org/wiki/List_of_Dai_of_the_Dawoodi_Bohra" target="_blank" rel="noopener">Wikipedia</a>`;
 });
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).catch(() => {});

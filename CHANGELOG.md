@@ -102,6 +102,11 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-16
 
+**v357**
+
+- Ziyarat finds where you are and puts the nearest mazaraat on top, with the distance.
+- Simpler loading: the Mumin mark fills from grey to colour.
+
 **v356**
 
 - Dua tab: Recently opened and Most opened on top; Surat al-Kahf now sits with Yaseen and al-Fath.
