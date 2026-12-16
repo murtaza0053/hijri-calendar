@@ -100,6 +100,12 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ## Web app
 
+### 2026-12-16
+
+**v354**
+
+- New: Word of the day — one Quran word a day with its meaning and ayah, plus a daily 5-word meaning game.
+
 ### 2026-12-15
 
 **v353**

@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Lafz · word of the day</title>
+<meta name="theme-color" content="#6b1824">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="themes.css?v=354">
+<script src="theme-init.js?v=354"></script>
+<script src="nozoom.js?v=354"></script>
+<style>
+@font-face{font-family:Amiri;font-weight:400;font-display:swap;src:url(fonts/Amiri-400.woff2) format("woff2")}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+header{position:sticky;top:0;z-index:5;background:var(--hdr);color:var(--hdr-ink);padding:calc(env(safe-area-inset-top) + 8px) 10px 8px;display:flex;align-items:center;gap:6px}
+header a{color:inherit;text-decoration:none;font-size:26px;width:40px;height:40px;display:grid;place-items:center}
+header b{flex:1;font-size:17px;font-weight:600}
+main{max-width:480px;margin:0 auto;padding:18px 16px calc(env(safe-area-inset-bottom) + 32px)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin-bottom:14px}
+.k{font-size:11px;letter-spacing:.12em;font-weight:700;color:var(--muted);text-transform:uppercase;text-align:center}
+.ar{font:400 52px/1.6 Amiri,"Noto Naskh Arabic",serif;color:var(--brand);text-align:center;direction:rtl;margin:6px 0 0}
+.tr{text-align:center;font-style:italic;color:var(--muted);font-size:16px}
+.mn{text-align:center;font-size:21px;font-weight:700;margin-top:10px}
+.mn2{text-align:center;color:var(--muted);margin-top:2px}
+.ur{font-family:"Noto Nastaliq Urdu",Amiri,serif;direction:rtl;line-height:2}
+.ctx{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);text-align:center}
+.ctx p{font:400 22px/2 Amiri,serif;direction:rtl;margin:0}
+.ctx mark{background:color-mix(in srgb,var(--gold,#c9962b) 30%,transparent);color:inherit;border-radius:6px;padding:0 4px}
+.ctx a,.ctx span{font-size:13px;color:var(--muted)}
+.ctx a{color:var(--brand)}
+h2{font-size:16px;margin:0 0 4px}
+.muted{color:var(--muted);font-size:13px}
+.q .ar{font-size:40px}
+.opts{display:grid;gap:8px;margin-top:12px}
+.opts button{font:inherit;font-size:16px;text-align:left;padding:13px 14px;border-radius:14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:48px}
+.opts button.ok{background:#2e9e6b;border-color:#2e9e6b;color:#fff}
+.opts button.no{background:#c0392b;border-color:#c0392b;color:#fff}
+.opts button:disabled{opacity:1}
+.bar{display:flex;gap:5px;justify-content:center;margin:4px 0 2px}
+.bar i{width:26px;height:6px;border-radius:4px;background:var(--line)}
+.bar i.ok{background:#2e9e6b}.bar i.no{background:#c0392b}.bar i.cur{background:var(--gold,#c9962b)}
+.go{display:block;width:100%;margin-top:12px;font:inherit;font-weight:700;font-size:16px;padding:13px;border-radius:14px;border:0;background:var(--brand);color:var(--on-brand,#fff)}
+.done{text-align:center}
+.done b{display:block;font-size:44px;color:var(--brand);line-height:1.1}
+.past{display:grid;gap:2px}
+.past div{display:flex;align-items:center;gap:12px;padding:9px 4px;border-bottom:1px solid var(--line)}
+.past div:last-child{border:0}
+.past .pa{font:400 24px/1.4 Amiri,serif;color:var(--brand);min-width:96px;text-align:right;direction:rtl}
+.src{text-align:center;font-size:11px;color:var(--muted);margin-top:6px}
+</style>
+</head>
+<body>
+<header><a href="./" aria-label="Back">‹</a><b id="tt"></b></header>
+<main>
+  <div class="card" id="today"></div>
+  <div class="card" id="game"></div>
+  <div class="card"><h2 id="pastH"></h2><div class="past" id="past"></div></div>
+  <p class="src" id="src"></p>
+</main>
+<script src="haptic.js?v=354"></script>
+<script src="bugreport.js?v=354"></script>
+<script>
+const ls = { get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
+const TX = {
+  en: { t: "Lafz · word of the day", k: "Today's word", from: "From the Quran", open: "Read the surah", game: "Today's game", gameD: "Pick the meaning · 5 words", start: "Start", next: "Next", score: "{a} of 5", streak: "Streak: {n} day(s)", back: "Come back tomorrow for a new game.", past: "Last 7 days", src: "Word meanings: Quran.com word-by-word" },
+  gu: { t: "લફ્ઝ · આજનો શબ્દ", k: "આજનો શબ્દ", from: "કુરઆન માંથી", open: "સૂરત વાંચો", game: "આજની રમત", gameD: "અર્થ પસંદ કરો · 5 શબ્દ", start: "શરૂ કરો", next: "આગળ", score: "5 માંથી {a}", streak: "સળંગ: {n} દિવસ", back: "નવી રમત માટે કાલે આવજો.", past: "છેલ્લા 7 દિવસ", src: "અર્થ: Quran.com word-by-word (અંગ્રેજી)" },
+  hi: { t: "Lafz · aaj ka lafz", k: "Aaj ka lafz", from: "Quran se", open: "Surat padho", game: "Aaj ka khel", gameD: "Matlab chuno · 5 lafz", start: "Shuru karo", next: "Aage", score: "5 me se {a}", streak: "Lagataar: {n} din", back: "Naye khel ke liye kal aana.", past: "Pichhle 7 din", src: "Matlab: Quran.com word-by-word" },
+  ld: { t: "لفظ · آج نو لفظ", k: "آج نو لفظ", from: "قرآن مجيد ما سي", open: "سورة پڑهو", game: "آج نو كھيل", gameD: "معنى پسند كرو · 5 لفظ", start: "شروع كرو", next: "آگل", score: "5 ما سي {a}", streak: "لگاتار: {n} دن", back: "نوا كھيل واسطے كال آؤ.", past: "چھلا 7 دن", src: "معنى: Quran.com word-by-word" }
+};
+const lang = ls.get("lang", "en"), L = TX[lang] || TX.en, $ = id => document.getElementById(id);
+const f = (s, v) => s.replace(/\{(\w+)\}/g, (_, k) => v[k]);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+// the app's Quran pages (dua/quran.html) have these surahs
+const PAGES = [18, 36, 48, 55, 56, 59, 62, 72];
+document.title = L.t; $("tt").textContent = L.t; $("pastH").textContent = L.past; $("src").textContent = L.src;
+if (lang === "ld") document.documentElement.dir = "rtl";
+
+// one word a day, the same day→index rule as quotes.json (list already shuffled); also used by the app, widget and notification
+const dayNo = (J, n = new Date()) => { const p = J.start.split("-"); return Math.floor((Date.UTC(n.getFullYear(), n.getMonth(), n.getDate()) - Date.UTC(+p[0], p[1] - 1, +p[2])) / 864e5); };
+const at = (J, d) => { const N = J.w.length; return J.w[((d % N) + N) % N]; };
+// meaning in the reader's language: Hindi / Urdu from Quran.com, Gujarati has none there → English
+const mean = w => lang === "hi" && w[3] ? w[3] : lang === "ld" && w[4] ? w[4] : w[2];
+const meanHTML = w => lang === "ld" && w[4] ? `<span class="ur">${esc(w[4])}</span>` : esc(mean(w));
+function rng(seed) { return () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+
+function renderToday(J, d) {
+  const w = at(J, d), [s, a] = w[5].split(":"), ctx = w[6].map((x, i) => i === w[7] ? `<mark>${esc(x)}</mark>` : esc(x)).join(" ");
+  $("today").innerHTML = `<div class="k">${L.k}</div><div class="ar">${esc(w[0])}</div><div class="tr">${esc(w[1])}</div>
+    <div class="mn">${meanHTML(w)}</div>${mean(w) !== w[2] ? `<div class="mn2">${esc(w[2])}</div>` : ""}
+    <div class="ctx"><div class="k">${L.from}</div><p>… ${ctx} …</p>
+    ${PAGES.includes(+s) ? `<a href="dua/quran.html?s=${s}">${L.open} ${s}:${a} ›</a>` : `<span>${s}:${a}</span>`}</div>`;
+}
+
+// daily game: 5 words (today's first), 4 meanings each; the same board for everyone that day
+function renderGame(J, d) {
+  const r = rng(d * 7919 + 13), N = J.w.length, pick = [at(J, d)];
+  while (pick.length < 5) { const w = J.w[Math.floor(r() * N)]; if (!pick.includes(w)) pick.push(w); }
+  const Q = pick.map(w => { const opts = [w]; while (opts.length < 4) { const o = J.w[Math.floor(r() * N)]; if (!opts.some(x => mean(x) === mean(o))) opts.push(o); } return { w, opts: opts.sort(() => r() - .5) }; });
+  let g = ls.get("lafzGame", null); if (!g || g.d !== d) g = { d, a: [] };
+  const draw = () => {
+    const bar = `<div class="bar">${Q.map((_, i) => `<i class="${i < g.a.length ? (g.a[i] ? "ok" : "no") : i === g.a.length ? "cur" : ""}"></i>`).join("")}</div>`;
+    if (g.a.length >= 5) {
+      const ok = g.a.filter(Boolean).length, st = ls.get("lafzStreak", { d: 0, n: 0 });
+      $("game").innerHTML = `<h2>${L.game}</h2>${bar}<div class="done"><b>${f(L.score, { a: ok })}</b><div class="muted">${f(L.streak, { n: st.n })}</div><p class="muted">${L.back}</p></div>`;
+      return;
+    }
+    if (!g.a.length && !g.started) { $("game").innerHTML = `<h2>${L.game}</h2><div class="muted">${L.gameD}</div><button class="go" id="gs">${L.start}</button>`; $("gs").onclick = () => { g.started = 1; draw(); }; return; }
+    const q = Q[g.a.length];
+    $("game").innerHTML = `<h2>${L.game}</h2>${bar}<div class="q"><div class="ar">${esc(q.w[0])}</div><div class="tr">${esc(q.w[1])}</div></div>
+      <div class="opts">${q.opts.map((o, i) => `<button data-i="${i}">${meanHTML(o)}</button>`).join("")}</div>`;
+    $("game").querySelectorAll(".opts button").forEach(b => b.onclick = () => {
+      const pickd = q.opts[+b.dataset.i], ok = pickd === q.w;
+      $("game").querySelectorAll(".opts button").forEach(x => { x.disabled = true; if (q.opts[+x.dataset.i] === q.w) x.classList.add("ok"); });
+      if (!ok) b.classList.add("no");
+      window.haptic && haptic(ok ? "tap" : "done");
+      g.a.push(ok); ls.set("lafzGame", { d, a: g.a });
+      if (g.a.length >= 5) { const st = ls.get("lafzStreak", { d: 0, n: 0 }); if (st.d !== d) ls.set("lafzStreak", { d, n: st.d === d - 1 ? st.n + 1 : 1 }); }
+      setTimeout(draw, ok ? 700 : 1300);
+    });
+  };
+  draw();
+}
+
+function renderPast(J, d) {
+  $("past").innerHTML = [1, 2, 3, 4, 5, 6, 7].map(k => { const w = at(J, d - k); return `<div><span class="pa">${esc(w[0])}</span><span><b>${meanHTML(w)}</b><br><span class="muted">${esc(w[1])}</span></span></div>`; }).join("");
+}
+
+fetch("lafz.json").then(r => r.json()).then(J => { const d = dayNo(J); renderToday(J, d); renderGame(J, d); renderPast(J, d); })
+  .catch(() => { $("today").innerHTML = `<p class="muted" style="text-align:center">Could not load (no internet?).</p>`; });
+</script>
+</body>
+</html>
