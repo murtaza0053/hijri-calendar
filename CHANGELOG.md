@@ -102,6 +102,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-16
 
+**v356**
+
+- Dua tab: Recently opened and Most opened on top; Surat al-Kahf now sits with Yaseen and al-Fath.
+
 **v355**
 
 - Surah, dua and book pages show the Mumin logo while loading, then the whole page at once.

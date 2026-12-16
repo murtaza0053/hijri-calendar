@@ -1,6 +1,7 @@
 {
- "v": 355,
+ "v": 356,
  "history": [
+  {"v": 356, "date": "2026-12-16", "en": ["Dua tab: Recently opened and Most opened on top; Surat al-Kahf now sits with Yaseen and al-Fath."], "gu": ["દુઆ ટેબ: હમણાં ખોલેલા અને સૌથી વધુ ખોલેલા ઉપર; સૂરત અલ-કહફ હવે યાસીન અને અલ-ફતહ સાથે."], "hi": ["Dua tab: Haal me khole aur Sabse zyada khole sabse upar; Surat al-Kahf ab Yaseen aur al-Fath ke saath."], "ld": ["دعاء ٹيب: همڻا كھولا انے سگلا سي ودھارے كھولا اوپر؛ سورة الكهف هوے يٰس انے الفتح سگاتھ."]},
   {"v": 355, "date": "2026-12-16", "en": ["Surah, dua and book pages show the Mumin logo while loading, then the whole page at once."], "gu": ["સૂરત, દુઆ અને કિતાબના પાના લોડ થતી વખતે મુમિન લોગો બતાવે છે, પછી આખું પાનું એક સાથે."], "hi": ["Surat, dua aur kitab ke pages load hote waqt Mumin logo dikhate hain, phir poora page ek saath."], "ld": ["سورة، دعاء انے كتاب نا صفحات لوڈ تھاتي وقت مؤمن لوگو بتاوے چھے، پچھي آكھو صفحو ايك سگاتھ."]},
   {"v": 354, "date": "2026-12-16", "en": ["New: Word of the day — one Quran word a day with its meaning and ayah, plus a daily 5-word meaning game."], "gu": ["નવું: આજનો શબ્દ — રોજ કુરઆનનો એક શબ્દ, અર્થ અને આયત સાથે, અને રોજની 5 શબ્દની રમત."], "hi": ["Naya: Aaj ka lafz — roz Quran ka ek lafz, matlab aur aayat ke saath, aur roz ka 5 lafz wala khel."], "ld": ["نوو: آج نو لفظ — روز قرآن مجيد نو ايك لفظ، معنى انے آية سگاتھ، انے روز نو 5 لفظ نو كھيل."]},
   {"v": 353, "date": "2026-12-15", "en": ["Salaat timings use simple line icons instead of emoji."], "gu": ["નમાઝના સમયમાં ઇમોજીની જગ્યાએ સાદા લાઇન આઇકન."], "hi": ["Namaz ke timings me emoji ki jagah simple line icons."], "ld": ["صلاة نا وقتو ما ايموجي نى بدلے سادا لائن آئكن."]},
