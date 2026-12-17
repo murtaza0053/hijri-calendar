@@ -102,6 +102,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-17
 
+**v367**
+
+- Marasi: 458 marasi from Zikre Husain in one list — search by name and tap to open the page in the book. In the Dua tab, and on Home from 1 to 12 Muharram.
+
 **v366**
 
 - Quote of the day: the Arabic and Lisan text now opens in the right font straight away (no more font jump).

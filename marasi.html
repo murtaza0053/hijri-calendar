@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Marasi</title>
+<meta name="theme-color" content="#6b1824">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="themes.css?v=367">
+<script src="theme-init.js?v=367"></script>
+<script src="nozoom.js?v=367"></script>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+header{position:sticky;top:0;z-index:5;background:var(--hdr);color:var(--hdr-ink);padding:calc(env(safe-area-inset-top) + 8px) 10px 8px;display:flex;align-items:center;gap:6px}
+header a{color:inherit;text-decoration:none;font-size:26px;width:40px;height:40px;display:grid;place-items:center}
+header b{flex:1;font-size:17px;font-weight:600}
+main{max-width:560px;margin:0 auto;padding:12px 16px calc(env(safe-area-inset-bottom) + 32px)}
+.q{position:sticky;top:calc(env(safe-area-inset-top) + 56px);z-index:4;background:var(--bg);padding:6px 0 10px}
+.q input{width:100%;font:inherit;font-size:16px;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.muted{color:var(--muted);font-size:13px}
+.sec{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:14px 4px 6px}
+.list a{display:flex;align-items:center;gap:12px;padding:12px 4px;border-bottom:1px solid var(--line);color:inherit;text-decoration:none;min-height:48px}
+.list a b{flex:1;font-weight:500}
+.list a span{font-size:12px;color:var(--muted);white-space:nowrap}
+.list a i{font-style:normal;font-size:20px;color:var(--muted);opacity:.7}
+.none{text-align:center;padding:24px 0}
+</style>
+</head>
+<body>
+<header><a href="./" aria-label="Back">‹</a><b id="tt"></b></header>
+<main>
+  <p class="muted" id="desc"></p>
+  <div class="q"><input id="q" type="search" autocomplete="off" autocorrect="off" spellcheck="false"></div>
+  <div id="out"></div>
+</main>
+<script src="haptic.js?v=367"></script>
+<script src="bugreport.js?v=367"></script>
+<script>
+// Marasi: the titles of the "01 Marasi Mawali Kiram" part (PDF pages 1–1374) of Zikre Husain 1446, from the book's own index
+// (dua/books/zikre-items.json = {indexPage: [[name, pdfPage], …]}); a tap opens the book at that page. Text only, no audio yet.
+const ls = { get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
+const TX = {
+  en: { t: "Marasi", d: "{n} marasi from Zikre Husain (AS) 1446 — tap one to open it in the book.", q: "Search marsiya…", none: "Nothing found", recent: "Recently opened", all: "All marasi", p: "p. {p}", fail: "Could not load the list (no internet?)" },
+  gu: { t: "મરાસી", d: "ઝિક્રે હુસૈન (અ.સ.) ૧૪૪૬ માંથી {n} મરાસી — ટૅપ કરો તો કિતાબમાં ખુલે.", q: "મરસિયા શોધો…", none: "કંઈ મળ્યું નથી", recent: "હમણાં ખોલેલા", all: "બધા મરાસી", p: "પાનું {p}", fail: "યાદી લોડ ન થઈ (ઇન્ટરનેટ નથી?)" },
+  hi: { t: "Marasi", d: "Zikre Husain (AS) 1446 ke {n} marasi — tap karo to kitaab me khulega.", q: "Marsiya dhoondho…", none: "Kuch nahi mila", recent: "Haal me khole", all: "Saare marasi", p: "Page {p}", fail: "List load nahi hui (internet nahi?)" },
+  ld: { t: "مراثي", d: "ذكر حسين (ع.م.) ١٤٤٦ نا {n} مراثي — ٹيپ كرو تو كتاب ما كھلسے.", q: "مرثية شودھو…", none: "كئي نهيں ملو", recent: "همڻا كھولا", all: "سگلا مراثي", p: "صفحة {p}", fail: "يادي لوڈ نهيں ثئي (انٹرنيٹ نهيں؟)" },
+};
+const lang = ls.get("lang", "en"), L = TX[lang] || TX.en, $ = id => document.getElementById(id);
+const f = (s, v) => s.replace(/\{(\w+)\}/g, (_, k) => v[k]);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+// same spelling tolerance as the Dua tab search (yasin = yaseen, shabbir = shabir)
+const norm = x => x.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f'’‘`\-\s]/g, "").replace(/ee|ii/g, "i").replace(/oo|uu/g, "u").replace(/aa/g, "a").replace(/ay/g, "i").replace(/th|dh/g, m => m[0]).replace(/(.)\1/g, "$1");
+document.title = L.t; $("tt").textContent = L.t; $("q").placeholder = L.q;
+if (lang === "ld") document.documentElement.dir = "rtl";
+let ALL = [];
+const row = ([n, p]) => `<a href="dua/book.html?b=zikre&p=${p}" data-p="${p}" data-n="${esc(n)}"><b>${esc(n)}</b><span>${f(L.p, { p })}</span><i>›</i></a>`;
+function draw() {
+  const k = norm($("q").value.trim());
+  if (k) { const hit = ALL.filter(x => x[2].includes(k)); $("out").innerHTML = hit.length ? `<div class="list">${hit.map(row).join("")}</div>` : `<p class="muted none">${L.none}</p>`; return; }
+  const rec = ls.get("marasiRecent", []).filter(r => ALL.some(x => x[1] === r[1] && x[0] === r[0])).slice(0, 3);
+  $("out").innerHTML = (rec.length ? `<div class="sec">${L.recent}</div><div class="list">${rec.map(row).join("")}</div>` : "") + `<div class="sec">${L.all}</div><div class="list">${ALL.map(row).join("")}</div>`;
+}
+$("q").oninput = draw;
+$("out").onclick = e => { const a = e.target.closest("a[data-p]"); if (!a) return;
+  const r = [a.dataset.n, +a.dataset.p]; ls.set("marasiRecent", [r, ...ls.get("marasiRecent", []).filter(x => !(x[0] === r[0] && x[1] === r[1]))].slice(0, 10)); };
+fetch("dua/books/zikre-items.json").then(r => r.json()).then(z => {
+  const seen = new Set();
+  for (const ip of Object.keys(z).sort((a, b) => a - b)) if (+ip < 1375) for (const [n, p] of z[ip]) {   // 1375 = first page of "02 Salaam A&T" (zikre-meta.json outline)
+    const key = n + "|" + p; if (!n || seen.has(key)) continue; seen.add(key); ALL.push([n, p, norm(n)]); }
+  $("desc").textContent = f(L.d, { n: ALL.length }); draw();
+}).catch(() => { $("out").innerHTML = `<p class="muted none">${L.fail}</p>`; });
+</script>
+</body>
+</html>

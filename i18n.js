@@ -2,6 +2,7 @@
 "use strict";
 globalThis.I18N = {
   en: {
+    marH: "Marasi", marDesc: "458 marasi from Zikre Husain — search by name, tap to open the page.", marCard: "Ashara Mubaraka", marGo: "Search and read marasi ›",
     paraH: "Daily Para", paraGo: "Tilawat on YouTube ›", paraD: "One Juz a day by the Hijri date — a full Quran every month",
     mqWait: "Loading miqaats…",
     slMagEnd: "Maghrib ends", slNisEnd: "Nisful Layl ends",
@@ -82,6 +83,7 @@ globalThis.I18N = {
   },
 
   gu: {
+    marH: "મરાસી", marDesc: "ઝિક્રે હુસૈનના 458 મરાસી — નામથી શોધો, ટૅપ કરો તો પાનું ખુલે.", marCard: "અશરા મુબારકા", marGo: "મરાસી શોધો અને વાંચો ›",
     paraH: "આજનો પારો", paraGo: "YouTube પર તિલાવત ›", paraD: "હિજરી તારીખ મુજબ રોજ એક જુઝ — દર મહિને એક ખતમ",
     mqWait: "મિક્વાતો લોડ થઈ રહ્યા છે…",
     slMagEnd: "મગરિબ પૂરું", slNisEnd: "નિસ્ફુલ લૈલ પૂરું",
@@ -162,6 +164,7 @@ globalThis.I18N = {
   },
 
   hi: {
+    marH: "Marasi", marDesc: "Zikre Husain ke 458 marasi — naam se dhoondho, tap karo to page khulega.", marCard: "Ashara Mubaraka", marGo: "Marasi dhoondho aur padho ›",
     paraH: "Aaj ka Para", paraGo: "YouTube par tilawat ›", paraD: "Hijri tareekh ke hisaab se roz ek Juz — har mahine ek khatam",
     mqWait: "Miqaat load ho rahe hain…",
     slMagEnd: "Maghrib khatam", slNisEnd: "Nisful Layl khatam",
@@ -242,6 +245,7 @@ globalThis.I18N = {
   },
   // Lisan ud-Dawat (Gujarati in Arabic script, right-to-left). Model-written 2026-12-06 — owner to proofread.
   ld: {
+    marH: "مراثي", marDesc: "ذكر حسين نا 458 مراثي — نام سي شودھو، ٹيپ كرو تو صفحة كھلسے.", marCard: "عشرة مباركة", marGo: "مراثي شودھو انے پڑھو ›",
     paraH: "آج نو پارو", paraGo: "YouTube پر تلاوة ›", paraD: "هجري تاريخ نا حساب سي روز ايك جزء — هر مهينه ما ايك ختم",
     mqWait: "ميقاتو لوڈ تھائي چھے…",
     slMagEnd: "مغرب پورو",
