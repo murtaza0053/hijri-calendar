@@ -102,6 +102,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-17
 
+**v366**
+
+- Quote of the day: the Arabic and Lisan text now opens in the right font straight away (no more font jump).
+
 **v365**
 
 - Daily Para alert: a push alert at 06:00 with today's Juz — tap it to open the tilawat on YouTube. Change the time or turn it off in Settings → Push alerts.
