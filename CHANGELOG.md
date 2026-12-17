@@ -100,6 +100,12 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ## Web app
 
+### 2026-12-17
+
+**v364**
+
+- Daily Para: one Juz a day by the Hijri date (a full Quran every month) — Home card and a list of all 30 in the Dua tab; tap to open the tilawat on YouTube.
+
 ### 2026-12-16
 
 **v363**

@@ -2,6 +2,7 @@
 "use strict";
 globalThis.I18N = {
   en: {
+    paraH: "Daily Para", paraGo: "Tilawat on YouTube ›", paraD: "One Juz a day by the Hijri date — a full Quran every month",
     mqWait: "Loading miqaats…",
     slMagEnd: "Maghrib ends", slNisEnd: "Nisful Layl ends",
     slSrcApi: "Timings: mumineen.org (official)", slSrcCalc: "Timings: calculated on this device (offline)",
@@ -81,6 +82,7 @@ globalThis.I18N = {
   },
 
   gu: {
+    paraH: "આજનો પારો", paraGo: "YouTube પર તિલાવત ›", paraD: "હિજરી તારીખ મુજબ રોજ એક જુઝ — દર મહિને એક ખતમ",
     mqWait: "મિક્વાતો લોડ થઈ રહ્યા છે…",
     slMagEnd: "મગરિબ પૂરું", slNisEnd: "નિસ્ફુલ લૈલ પૂરું",
     slSrcApi: "સમય: mumineen.org (અધિકૃત)", slSrcCalc: "સમય: આ ઉપકરણ પર ગણતરી (ઑફલાઇન)",
@@ -160,6 +162,7 @@ globalThis.I18N = {
   },
 
   hi: {
+    paraH: "Aaj ka Para", paraGo: "YouTube par tilawat ›", paraD: "Hijri tareekh ke hisaab se roz ek Juz — har mahine ek khatam",
     mqWait: "Miqaat load ho rahe hain…",
     slMagEnd: "Maghrib khatam", slNisEnd: "Nisful Layl khatam",
     slSrcApi: "Timings: mumineen.org (official)", slSrcCalc: "Timings: is phone par calculate kiye (offline)",
@@ -239,6 +242,7 @@ globalThis.I18N = {
   },
   // Lisan ud-Dawat (Gujarati in Arabic script, right-to-left). Model-written 2026-12-06 — owner to proofread.
   ld: {
+    paraH: "آج نو پارو", paraGo: "YouTube پر تلاوة ›", paraD: "هجري تاريخ نا حساب سي روز ايك جزء — هر مهينه ما ايك ختم",
     mqWait: "ميقاتو لوڈ تھائي چھے…",
     slMagEnd: "مغرب پورو",
     slNisEnd: "نصف الليل پورو",
