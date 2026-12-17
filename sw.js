@@ -1,6 +1,6 @@
 // Calendar app service worker. The Dua read-along (dua/) has its own worker and caches
 // ("readalong-*"), so this one must leave dua/ requests and those caches alone.
-const CACHE = "hijri-cal-v364";
+const CACHE = "hijri-cal-v365";
 const ASSETS = ["./", "index.html", "themes.css", "theme-init.js", "nozoom.js", "hijri.js", "i18n.js", "cities.js", "haptic.js", "bugreport.js", "wakelock.js", "ziyarat.html", "qibla.html", "washeq.html", "washeq-text.json", "lafz.html", "lafz.json", "icons/logo-mark.png", "fonts/ArefRuqaa-mubarak.woff2", "ziyarat.json", "version.json", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png"];
 const DUA = new URL("dua/", self.registration.scope).href;
 self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS))); self.skipWaiting(); });
@@ -30,6 +30,7 @@ self.addEventListener("push", e => {
 self.addEventListener("notificationclick", e => {
   e.notification.close();
   const url = new URL((e.notification.data && e.notification.data.url) || "./", self.registration.scope).href;
+  if (!url.startsWith(self.registration.scope)) return e.waitUntil(self.clients.openWindow(url));   // outside link (Daily Para → YouTube): new window, keep the app where it is
   e.waitUntil(self.clients.matchAll({ type: "window", includeUncontrolled: true }).then(cs => {
     for (const c of cs) if (c.url.startsWith(self.registration.scope)) { if (c.navigate) c.navigate(url).catch(() => {}); return c.focus(); }
     return self.clients.openWindow(url);

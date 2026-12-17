@@ -102,6 +102,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-17
 
+**v365**
+
+- Daily Para alert: a push alert at 06:00 with today's Juz — tap it to open the tilawat on YouTube. Change the time or turn it off in Settings → Push alerts.
+
 **v364**
 
 - Daily Para: one Juz a day by the Hijri date (a full Quran every month) — Home card and a list of all 30 in the Dua tab; tap to open the tilawat on YouTube.
