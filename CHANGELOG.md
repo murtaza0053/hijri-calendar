@@ -102,6 +102,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-18
 
+**v370**
+
+- Friday Reminder: tap "Cutting nails" to see the nail-cutting chart (it no longer sits in the middle of the list).
+
 **v369**
 
 - Ashara Mubaraka alerts: 30, 7 and 1 day before (the last one on the evening it begins), then every day from 1 to 10 Muharram. Turn off or change the time in Settings → Push alerts.

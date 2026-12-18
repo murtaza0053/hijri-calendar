@@ -23,9 +23,9 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://murtaza0053.github.io/hijri-calendar/og-image.png">
-<link rel="stylesheet" href="themes.css?v=369">
-<script src="theme-init.js?v=369"></script>
-<script src="nozoom.js?v=369"></script>
+<link rel="stylesheet" href="themes.css?v=370">
+<script src="theme-init.js?v=370"></script>
+<script src="nozoom.js?v=370"></script>
 <style>
 
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -880,11 +880,11 @@ html.ui-modern #modeSet,html.ui-modern h3[data-i18n=modeH]{display:none}   /* Mo
 <div class="sheet-bg" id="sheetBg"></div>
 <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Details" tabindex="-1"><button class="sr-only" id="sheetX" aria-label="Close">×</button><div class="grab"></div><div id="sheetBody"></div></div>
 
-<script src="hijri.js?v=369"></script>
-<script src="i18n.js?v=369"></script>
-<script src="cities.js?v=369"></script>
-<script src="haptic.js?v=369"></script>
-<script src="bugreport.js?v=369"></script>
+<script src="hijri.js?v=370"></script>
+<script src="i18n.js?v=370"></script>
+<script src="cities.js?v=370"></script>
+<script src="haptic.js?v=370"></script>
+<script src="bugreport.js?v=370"></script>
 <script>
 "use strict";
 
@@ -1350,17 +1350,15 @@ function renderFri() {
   c.innerHTML = `<div class="fh" id="friGo" role="button" tabindex="0"><b>🕌 Friday Reminder</b><span class="fs">›</span></div>`;
   renderFri.t = setTimeout(renderFri, Math.min(ae - Date.now() + 1000, 2147e6));   // hides itself at Asr end
 }
-const FRI = [["Cutting nails"], ["Do Gusul"], ["Wear nice cloth"], ["Apply Ittar"], ["Imamat si Namaz"], ["Dua-e-Kaamil", "dua/"], ["Suratul Kehaf", "dua/quran.html?s=18"], ["Qardan Hasana"]];
+const FRI = [["Cutting nails", "#nails"], ["Do Gusul"], ["Wear nice cloth"], ["Apply Ittar"], ["Imamat si Namaz"], ["Dua-e-Kaamil", "dua/"], ["Suratul Kehaf", "dua/quran.html?s=18"], ["Qardan Hasana"]];
 function openFri() {   // bottom sheet, same as the quote card; also opened by the Friday notification (#fri). Ticks are kept for today only.
   const day = ymd(todayIn()), got = store.get("friDone", {}), done = got.d === day ? got.l : [];
   const cell = ([l, h]) => { const on = done.includes(l), ck = `<i class="ck${on ? " on" : ""}">✔</i>`;
-    return h ? `<div class="c${on ? " dn" : ""}"><button class="ckb" data-fk="${l}" aria-pressed="${on}" aria-label="${l}">${ck}</button><a href="${h}">${l}</a></div>`
+    return h ? `<div class="c${on ? " dn" : ""}"><button class="ckb" data-fk="${l}" aria-pressed="${on}" aria-label="${l}">${ck}</button><a href="${h}"${h === "#nails" ? ` data-img="dua/img/nail-cutting-order.webp"` : ""}>${l}</a></div>`
       : `<button class="c${on ? " dn" : ""}" data-fk="${l}" aria-pressed="${on}">${ck}<span>${l}</span></button>`; };
   $("sheetBody").innerHTML = `<div class="frc" style="padding:2px 0 8px"><div style="font-size:20px;font-weight:700;text-align:center;margin-bottom:4px">🕌 Friday Reminder</div>
     <div class="fd" style="text-align:center;margin:0 0 14px">${done.length} / ${FRI.length} ✔</div>
     <div class="fr">${FRI.slice(0, 4).map(cell).join("")}</div>
-    <button data-img="dua/img/nail-cutting-order.webp" aria-label="Nail cutting order (chart)" style="display:block;width:100%;margin:12px 0 0;padding:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff"><img src="dua/img/nail-cutting-order.webp" alt="" loading="lazy" decoding="async" style="display:block;width:100%"></button>
-    <div class="fd" style="text-align:center;font-size:12px;margin-top:4px">✂️ Nakhun katarwa ni sahi tarteeb · tap to zoom</div>
     <div class="fr" style="margin-top:12px">${FRI.slice(4).map(cell).join("")}</div></div>`;
   $("sheetBody").onclick = e => {
     const b = e.target.closest("[data-fk]"); if (!b) return;
@@ -1785,7 +1783,7 @@ document.addEventListener("keydown", e => {
   setInterval(() => { if (bar.classList.contains("on")) fill(); }, 30000);
   window.addEventListener("hashchange", upd); document.addEventListener("click", () => setTimeout(upd, 50));
 })();
-const APP_V = 369, APP_VERSION = vName(APP_V) + " (2026-12-18)";
+const APP_V = 370, APP_VERSION = vName(APP_V) + " (2026-12-18)";
 document.getElementById("appVer").textContent = APP_VERSION;
 applyStatic(); applyTheme(); setupConv(); setupSubscribe(); renderAll(); salaatSync();
 /* ---------- Azaan (plays the bundled Bohra azaan while the app is open) ---------- */
@@ -2039,7 +2037,7 @@ if ("serviceWorker" in navigator) {
   }).catch(() => {});
   navigator.serviceWorker.addEventListener("controllerchange", () => { if (hadSW && !reloaded && !wnOpen) { reloaded = true; location.reload(); } });
 }
-document.addEventListener("click", e => { const b = e.target.closest("[data-img]"); if (b) { $("imgView").querySelector("img").src = b.dataset.img; $("imgView").classList.add("on"); } });
+document.addEventListener("click", e => { const b = e.target.closest("[data-img]"); if (b) { e.preventDefault(); $("imgView").querySelector("img").src = b.dataset.img; $("imgView").classList.add("on"); } });
 $("imgView").onclick = e => { if (e.target.tagName !== "IMG") $("imgView").classList.remove("on"); };
 
 /* ---------- Ashara Mubaraka countdown ---------- */
