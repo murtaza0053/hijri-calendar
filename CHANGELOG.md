@@ -100,6 +100,13 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ## Web app
 
+### 2026-12-18
+
+**v368**
+
+- Friday Reminder: the chart with the right order for cutting nails (tap to zoom).
+- Home: removed an empty box that showed up under the word of the day.
+
 ### 2026-12-17
 
 **v367**
