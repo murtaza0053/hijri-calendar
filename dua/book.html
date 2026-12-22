@@ -407,7 +407,9 @@ let lockY = null;
 function lockBody() { if (lockY != null) return; lockY = scrollY; const b = document.body.style; b.position = "fixed"; b.top = -lockY + "px"; b.left = "0"; b.right = "0"; b.width = "100%"; }
 function unlockBody() { if (lockY == null) return; const y = lockY; lockY = null; const b = document.body.style; b.position = b.top = b.left = b.right = b.width = ""; scrollTo(0, y); }
 $("sbg").addEventListener("touchmove", e => e.preventDefault(), { passive: false });
-function closeSheet() { $("sheet").classList.remove("on"); $("sbg").style.display = "none"; unlockBody(); }
+function closeSheet() { $("sheet").classList.remove("on"); $("sheet").style.height = ""; $("sbg").style.display = "none"; unlockBody(); }
+// typing in the contents search: keep the sheet's height, so a short result / "not found" doesn't make it jump down and up
+$("sheet").addEventListener("input", e => { const s = $("sheet"); if (e.target.id === "sq" && !s.style.height) s.style.height = s.offsetHeight + "px"; }, true);
 
 // swipe down to close the contents sheet (works when the list is at the top, or when dragging the header)
 (function () {

@@ -102,6 +102,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-22
 
+**v374**
+
+- Hafti and books: the contents sheet no longer jumps up and down while searching or when nothing is found.
+
 **v373**
 
 - Iftar ni Dua sheet: the heading stays at the top, only the dua scrolls.
