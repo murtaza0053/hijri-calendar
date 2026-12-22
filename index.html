@@ -23,9 +23,9 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://murtaza0053.github.io/hijri-calendar/og-image.png">
-<link rel="stylesheet" href="themes.css?v=375">
-<script src="theme-init.js?v=375"></script>
-<script src="nozoom.js?v=375"></script>
+<link rel="stylesheet" href="themes.css?v=376">
+<script src="theme-init.js?v=376"></script>
+<script src="nozoom.js?v=376"></script>
 <style>
 
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -890,12 +890,12 @@ html.ui-modern #modeSet,html.ui-modern h3[data-i18n=modeH]{display:none}   /* Mo
 <div class="sheet-bg" id="sheetBg"></div>
 <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Details" tabindex="-1"><button class="sr-only" id="sheetX" aria-label="Close">×</button><div class="grab"></div><div id="sheetBody"></div></div>
 
-<script src="hijri.js?v=375"></script>
-<script src="iftar-dua.js?v=375"></script>
-<script src="i18n.js?v=375"></script>
-<script src="cities.js?v=375"></script>
-<script src="haptic.js?v=375"></script>
-<script src="bugreport.js?v=375"></script>
+<script src="hijri.js?v=376"></script>
+<script src="iftar-dua.js?v=376"></script>
+<script src="i18n.js?v=376"></script>
+<script src="cities.js?v=376"></script>
+<script src="haptic.js?v=376"></script>
+<script src="bugreport.js?v=376"></script>
 <script>
 "use strict";
 
@@ -1152,6 +1152,7 @@ function renderMonthMq() {
 }
 
 const isFastQ = q => /\brozu\b|fasting/i.test(q.title + " " + (q.type || ""));   // a fast that day → the banner row gets a › that opens the Iftar ni Dua
+const remTitle = q => !isFastQ(q) ? q.title : q.type && !/^(rozu|fasting)$/i.test(q.type) ? `Rozu · ${q.type}` : "Rozu";   // reminders name the kind of fast: "Rozu · Ayyam ul Biz & Salaat uz-Zawal"
 const icon = q => q.priority === 1 ? (q.phase === "night" ? "☾ " : "☀ ") : "";
 // one row per miqaat: a fixed-width marker column (☀ day / ☾ night / • minor) so wrapped lines and every row start at the same x
 const mqKind = q => q.type === "Eclipse" ? (q.ek === "S" ? "sun" : "moon") : /washeq|raat|laylat|layl/i.test((q.type || "") + " " + q.title) ? "moonstar" : q.type !== "Urus" && (q.type === "Salgirah" || /dawat/i.test(q.title)) ? "flag" : q.type === "Urus" ? "dome" : /rozu|ayyam ul biz|fasting/i.test((q.type || "") + " " + q.title) ? "sunrise" : "sparkles";   // Washeq / Fadhil raat · Urus · Rozu · Dawat / Salgirah · everything else (Milad, Shahadat, Eid…)
@@ -1349,7 +1350,7 @@ function renderBanner() {
   const b = $("banner");
   if (!items.length) { b.style.display = "none"; return; }
   b.style.display = "";
-  b.innerHTML = items.map(i => i.dua ? `<div class="mq" data-dua="${i.dua}"><div class="when">${i.ic} ${i.when}</div><div class="tw"><div class="ts"><div class="t">${i.txt}</div></div></div></div>` : `<div class="mq" data-a="${i.a}"><div class="when">🔔 ${i.when}</div><div class="tw"><div class="ts">${i.qs.map(q => `<div class="t">${q.phase === "night" ? "☾ " : "☀ "}${esc(q.title)}</div>`).join("")}</div></div>${i.qs.some(isFastQ) ? `<button class="ift" data-iftar aria-label="${t("iftarH")}">›</button>` : ""}</div>`).join("");
+  b.innerHTML = items.map(i => i.dua ? `<div class="mq" data-dua="${i.dua}"><div class="when">${i.ic} ${i.when}</div><div class="tw"><div class="ts"><div class="t">${i.txt}</div></div></div></div>` : `<div class="mq" data-a="${i.a}"><div class="when">🔔 ${i.when}</div><div class="tw"><div class="ts">${i.qs.map(q => `<div class="t">${q.phase === "night" ? "☾ " : "☀ "}${esc(remTitle(q))}</div>`).join("")}</div></div>${i.qs.some(isFastQ) ? `<button class="ift" data-iftar aria-label="${t("iftarH")}">›</button>` : ""}</div>`).join("");
   requestAnimationFrame(() => b.querySelectorAll(".tw").forEach(w => { const x = w.firstElementChild, d = x.scrollWidth - w.clientWidth; w.classList.remove("run"); if (d > 2) { w.style.setProperty("--mqd", d + 8 + "px"); w.style.setProperty("--mqt", Math.max(6, d / 16) + "s"); w.classList.add("run"); } }));
 }
 /* Friday card on the home page: from the morning until Asr end of the (civil) Friday */
@@ -1795,7 +1796,7 @@ document.addEventListener("keydown", e => {
   setInterval(() => { if (bar.classList.contains("on")) fill(); }, 30000);
   window.addEventListener("hashchange", upd); document.addEventListener("click", () => setTimeout(upd, 50));
 })();
-const APP_V = 375, APP_VERSION = vName(APP_V) + " (2026-12-18)";
+const APP_V = 376, APP_VERSION = vName(APP_V) + " (2026-12-18)";
 document.getElementById("appVer").textContent = APP_VERSION;
 applyStatic(); applyTheme(); setupConv(); setupSubscribe(); renderAll(); salaatSync();
 /* ---------- Azaan (plays the bundled Bohra azaan while the app is open) ---------- */
@@ -1909,10 +1910,10 @@ function nativeSync() {
       const hOf = k => { const x = new Date(td.getFullYear(), td.getMonth(), td.getDate() + i + k); return H.fromAJD(H.gToAJD(x.getFullYear(), x.getMonth(), x.getDate())); };
       const on = k => { const h = hOf(k); return miqaatsFor(h.y, h.m, h.d).filter(q => q.priority <= 2); };
       const tm = on(1).filter(q => q.phase === "day"), tn = on(0).filter(q => q.phase === "night");
-      if (tm.length) out.push({ at, title: "🕌 " + t("miqH"), body: "📅 " + t("relTomorrow") + ": " + tm.map(q => q.title).join(" · "), azaan: false, hash: "#mq" });
-      if (tn.length) out.push({ at, title: "🕌 " + t("miqH"), body: "🌙 " + t("bTonight") + ": " + tn.map(q => q.title).join(" · "), azaan: false, hash: "#mq" });
+      if (tm.length) out.push({ at, title: "🕌 " + t("miqH"), body: "📅 " + t("relTomorrow") + ": " + tm.map(remTitle).join(" · "), azaan: false, hash: "#mq" });
+      if (tn.length) out.push({ at, title: "🕌 " + t("miqH"), body: "🌙 " + t("bTonight") + ": " + tn.map(remTitle).join(" · "), azaan: false, hash: "#mq" });
       const at2 = new Date(td.getFullYear(), td.getMonth(), td.getDate() + i, 8, 0).getTime(), t2 = on(2).filter(q => !/washeq/i.test(q.title));   // 08:00 two days before (Washeq has its own countdown)
-      if (at2 > now && t2.length) out.push({ at: at2, title: "🕌 " + t("miqH"), body: "📅 " + (x => x.charAt(0).toUpperCase() + x.slice(1))(t("relIn", { n: 2 })) + ": " + t2.map(q => q.title).join(" · "), azaan: false, hash: "#mq" });
+      if (at2 > now && t2.length) out.push({ at: at2, title: "🕌 " + t("miqH"), body: "📅 " + (x => x.charAt(0).toUpperCase() + x.slice(1))(t("relIn", { n: 2 })) + ": " + t2.map(remTitle).join(" · "), azaan: false, hash: "#mq" });
       for (let k = 1; k <= 7; k++) { const w = on(k).filter(q => /washeq/i.test(q.title)); if (w.length) out.push({ at, title: t("wsqRem", { n: k }), body: w.map(q => q.title).join(" · ") + " — " + hStr(hOf(k)), azaan: false, hash: "#wq" }); }
     }
     out.sort((a, b) => a.at - b.at);

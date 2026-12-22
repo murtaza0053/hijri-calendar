@@ -1,6 +1,7 @@
 {
- "v": 375,
+ "v": 376,
  "history": [
+  {"v": 376, "date": "2026-12-23", "en": ["Reminders now name the kind of fast, e.g. \"Rozu · Ayyam ul Biz & Salaat uz-Zawal\"."], "gu": ["રિમાઇન્ડરમાં હવે રોઝા નો પ્રકાર પણ દેખાય છે, જેમ કે \"Rozu · Ayyam ul Biz & Salaat uz-Zawal\"."], "hi": ["Reminder mein ab roze ka naam bhi aata hai, jaise \"Rozu · Ayyam ul Biz & Salaat uz-Zawal\"."], "ld": ["ريمائنڈر ما هوے روزه نو نام بهي آوے چھے، جيم كه \"Rozu · Ayyam ul Biz & Salaat uz-Zawal\"."]},
   {"v": 375, "date": "2026-12-22", "en": ["Pop-ups now have the same rounded corners everywhere (and keep them when they open)."], "gu": ["પોપ-અપ ના ખૂણા હવે બધે એક સરખા ગોળ છે."], "hi": ["Popup ke kone ab har jagah ek jaise gol hain."], "ld": ["پوپ-اپ نا خونا هوے هر جگه ايك سرخا گول چھے."]},
   {"v": 374, "date": "2026-12-22", "en": ["Hafti and books: the contents sheet no longer jumps up and down while searching or when nothing is found."], "gu": ["હફ્તી અને કિતાબો: શોધતી વખતે અથવા કંઈ ન મળે ત્યારે ફેહરિસ્ત હવે ઉપર-નીચે થતું નથી."], "hi": ["Hafti aur kitaabein: search karte waqt ya kuch na milne par fehrist ab upar-neeche nahi hoti."], "ld": ["هفتي اने كتابو: سرچ كرتي وقت يا كئي نه ملے تو فهرست هوے اوپر-نيچے نتھي ثاتي."]},
   {"v": 373, "date": "2026-12-22", "en": ["Iftar ni Dua sheet: the heading stays at the top, only the dua scrolls."], "gu": ["ઇફ્તાર ની દુઆ: હેડિંગ ઉપર જ રહે છે, ફક્ત દુઆ સ્ક્રોલ થાય છે."], "hi": ["Iftar ni Dua: heading upar hi rehti hai, sirf dua scroll hoti hai."], "ld": ["افطار ني دعا: هيڈنگ اوپر ج رهے چھے، فقط دعا اسكرول ثائے چھے."]},

@@ -100,6 +100,12 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ## Web app
 
+### 2026-12-23
+
+**v376**
+
+- Reminders now name the kind of fast, e.g. "Rozu · Ayyam ul Biz & Salaat uz-Zawal".
+
 ### 2026-12-22
 
 **v375**
