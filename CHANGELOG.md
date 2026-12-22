@@ -100,6 +100,12 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ## Web app
 
+### 2026-12-22
+
+**v371**
+
+- Iftar ni Dua: in the Dua tab, and on fasting days (Ramazan and Rozu miqaats) a push alert at Maghrib opens the dua. Turn it off in Settings → Push alerts.
+
 ### 2026-12-18
 
 **v370**

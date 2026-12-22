@@ -23,9 +23,9 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://murtaza0053.github.io/hijri-calendar/og-image.png">
-<link rel="stylesheet" href="themes.css?v=370">
-<script src="theme-init.js?v=370"></script>
-<script src="nozoom.js?v=370"></script>
+<link rel="stylesheet" href="themes.css?v=371">
+<script src="theme-init.js?v=371"></script>
+<script src="nozoom.js?v=371"></script>
 <style>
 
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -646,6 +646,11 @@ html.ui-modern #modeSet,html.ui-modern h3[data-i18n=modeH]{display:none}   /* Mo
       <div style="flex:1"><b data-i18n="marH"></b><div class="muted" data-i18n="marDesc"></div></div>
       <div class="dua-go">›</div>
     </a>
+    <a class="card dua-item" href="#iftar" id="iftarItem">
+      <div class="dua-ic"><span class="ic" style="--m:var(--i-moon)"></span></div>
+      <div style="flex:1"><b data-i18n="iftarH"></b><div class="muted" data-i18n="iftarDesc"></div></div>
+      <div class="dua-go">›</div>
+    </a>
     <a class="card dua-item" href="dua/barakat.html">
       <div class="dua-ic"><span class="ic" style="--m:var(--i-sparkles)"></span></div>
       <div style="flex:1"><b data-i18n="tasH"></b><div class="muted" data-i18n="tasDesc"></div></div>
@@ -880,11 +885,11 @@ html.ui-modern #modeSet,html.ui-modern h3[data-i18n=modeH]{display:none}   /* Mo
 <div class="sheet-bg" id="sheetBg"></div>
 <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Details" tabindex="-1"><button class="sr-only" id="sheetX" aria-label="Close">×</button><div class="grab"></div><div id="sheetBody"></div></div>
 
-<script src="hijri.js?v=370"></script>
-<script src="i18n.js?v=370"></script>
-<script src="cities.js?v=370"></script>
-<script src="haptic.js?v=370"></script>
-<script src="bugreport.js?v=370"></script>
+<script src="hijri.js?v=371"></script>
+<script src="i18n.js?v=371"></script>
+<script src="cities.js?v=371"></script>
+<script src="haptic.js?v=371"></script>
+<script src="bugreport.js?v=371"></script>
 <script>
 "use strict";
 
@@ -1416,12 +1421,12 @@ setTimeout(wdgPush, 3000);
 /* ---------- Push alerts (Cloudflare worker mumin-push) ---------- */
 const PUSH_URL = "https://mumin-push.masspeshi.workers.dev", VAPID_PUB = "BMOJDR0xcJ82MmiVY3D9lIXsgZDChLbuGhGZ-9oM8paslqXtTjFGoj_0Hf84EiO-m9HCZsKOFPVQ6Z3UKE9brAo";
 const PUSH_SAL = [["sih", "tSihori"], ["faj", "tFajr"], ["fe", "tFajrEnd"], ["zaw", "tZawaal"], ["ze", "tZohrEnd"], ["ae", "tAsrEnd"], ["mag", "tMaghrib"], ["nis", "tIshaEnd"]];
-const PUSH_OTH = [["rozi", "pushRozi"], ["tasbeeh", "pushTas"], ["sadaqah", "pushSdq"], ["kumail", "pushKum"], ["jumoa", "pushJum"], ["miq", "pushMiq"], ["quote", "pushQuote"], ["para", "paraH"], ["ashara", "ashRemH"]];
+const PUSH_OTH = [["rozi", "pushRozi"], ["tasbeeh", "pushTas"], ["sadaqah", "pushSdq"], ["kumail", "pushKum"], ["jumoa", "pushJum"], ["miq", "pushMiq"], ["quote", "pushQuote"], ["para", "paraH"], ["ashara", "ashRemH"], ["iftar", "pushIftar"]];
 (function () {
   const sup = "serviceWorker" in navigator && "PushManager" in window && "Notification" in window;
   const ios = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
   const standalone = navigator.standalone === true || matchMedia("(display-mode: standalone)").matches;
-  const PDEF = { sal: ["sih", "faj", "zaw", "ze", "ae", "mag", "nis"], lead: 0, t: { rozi: "08:00", tasbeeh: "07:00", sadaqah: "08:00", kumail: "19:00", jumoa: "07:00", miq: "20:00", quote: "10:00", para: "06:00", ashara: "08:00" }, rozi: true, tasbeeh: false, sadaqah: false, kumail: true, jumoa: true, miq: true, quote: true, para: true, ashara: true };
+  const PDEF = { sal: ["sih", "faj", "zaw", "ze", "ae", "mag", "nis"], lead: 0, t: { rozi: "08:00", tasbeeh: "07:00", sadaqah: "08:00", kumail: "19:00", jumoa: "07:00", miq: "20:00", quote: "10:00", para: "06:00", ashara: "08:00" }, rozi: true, tasbeeh: false, sadaqah: false, kumail: true, jumoa: true, miq: true, quote: true, para: true, ashara: true, iftar: true };
   let prefs = Object.assign({}, PDEF, store.get("pushPrefs", {})); prefs.t = Object.assign({}, PDEF.t, prefs.t || {});
   if (!prefs.zeae) { prefs.sal = [...new Set([...(prefs.sal || []), "ze", "ae"])]; prefs.zeae = true; store.set("pushPrefs", prefs); }   // one time: turn on the Zohr end / Asr end alerts (30 min before + at the end)
   const u8 = b => { const s = atob((b + "=".repeat((4 - b.length % 4) % 4)).replace(/-/g, "+").replace(/_/g, "/")); return Uint8Array.from(s, c => c.charCodeAt(0)); };
@@ -1446,7 +1451,7 @@ const PUSH_OTH = [["rozi", "pushRozi"], ["tasbeeh", "pushTas"], ["sadaqah", "pus
     on.textContent = active ? t("pushTurnOff") : t("pushTurnOn");
     if (active) {
       $("pushSal").innerHTML = PUSH_SAL.map(([k, n]) => `<label class="${prefs.sal.includes(k) ? "on" : ""}"><input type="checkbox" data-s="${k}" ${prefs.sal.includes(k) ? "checked" : ""}>${t(n)}</label>`).join("");
-      $("pushOth").innerHTML = PUSH_OTH.map(([k, n]) => `<div class="prow"><label><input type="checkbox" data-o="${k}" ${prefs[k] ? "checked" : ""}>${t(n)}</label><input type="time" data-t="${k}" value="${prefs.t[k]}" ${prefs[k] ? "" : "disabled"}></div>`).join("");
+      $("pushOth").innerHTML = PUSH_OTH.map(([k, n]) => `<div class="prow"><label><input type="checkbox" data-o="${k}" ${prefs[k] ? "checked" : ""}>${t(n)}</label>${k === "iftar" ? "" : `<input type="time" data-t="${k}" value="${prefs.t[k]}" ${prefs[k] ? "" : "disabled"}>`}</div>`).join("");
       $("pushLead").innerHTML = [0, 5, 10, 15, 20, 30, 45, 60].map(m => `<option value="${m}" ${prefs.lead === m ? "selected" : ""}>${m ? t("pushMin", { m }) : t("pushAtTime")}</option>`).join("");
     }
   }
@@ -1783,7 +1788,7 @@ document.addEventListener("keydown", e => {
   setInterval(() => { if (bar.classList.contains("on")) fill(); }, 30000);
   window.addEventListener("hashchange", upd); document.addEventListener("click", () => setTimeout(upd, 50));
 })();
-const APP_V = 370, APP_VERSION = vName(APP_V) + " (2026-12-18)";
+const APP_V = 371, APP_VERSION = vName(APP_V) + " (2026-12-18)";
 document.getElementById("appVer").textContent = APP_VERSION;
 applyStatic(); applyTheme(); setupConv(); setupSubscribe(); renderAll(); salaatSync();
 /* ---------- Azaan (plays the bundled Bohra azaan while the app is open) ---------- */
@@ -1935,7 +1940,7 @@ nqDraw(); azDraw(); azAlDraw();
 function routeHash() {
   const h = location.hash; if (!h) return;
   const go = {
-    "#azaan": () => { switchView("sl"); azPlay(); }, "#sl": () => switchView("sl"), "#zy": () => switchView("zy"), "#mq": () => { switchView("cal"); $("upCard").classList.remove("closed"); setTimeout(() => $("upCard").scrollIntoView({ behavior: "smooth", block: "start" }), 150); }, "#wq": () => location.replace("washeq.html"), "#fri": () => openFri(),
+    "#azaan": () => { switchView("sl"); azPlay(); }, "#sl": () => switchView("sl"), "#zy": () => switchView("zy"), "#mq": () => { switchView("cal"); $("upCard").classList.remove("closed"); setTimeout(() => $("upCard").scrollIntoView({ behavior: "smooth", block: "start" }), 150); }, "#wq": () => location.replace("washeq.html"), "#fri": () => openFri(), "#iftar": () => openIftar(),
     "#upd": () => fetch("version.json?t=" + Date.now(), { cache: "no-store" }).then(r => r.json()).then(j => apkCheck(j, true)).catch(() => {}),   // "Update available" notification (Android)
     "#dua": () => switchView("dua"), "#amal": () => { switchView("dua"); const b = document.querySelector('#duaPills [data-g="1"]'); if (b) b.click(); },
     "#q": () => { switchView("home"); let n = 0; const tick = () => { if (qFull) $("qCard").click(); else if (n++ < 25) setTimeout(tick, 200); }; tick(); }
@@ -1957,6 +1962,19 @@ let qFull = "";
 // fallback font and then jumped. Load them as soon as the quote is drawn, and open the sheet once they are in (at most 1.2 s, then open anyway).
 let qFonts = null;
 const qFontsLoad = () => qFonts || (qFonts = document.fonts ? Promise.all(['26px IndoPakQ', '20px "Noto Nastaliq Urdu"'].map(f => document.fonts.load(f, "بسم").catch(() => {}))) : Promise.resolve());
+const IFTAR = ["اَللّٰهُمَّ يَا مُعْطِيَ السُّؤَالَاتِ", "وَيَا وَلِيَّ الرَّغَبَاتِ", "وَيَا مُنَفِّسَ الْكُرُبَاتِ", "وَيَا كَافِيَ الْهَمِّ وَالْغَمِّ يَا حَنَّانُ يَا مَنَّانُ", "يَا ذَا الْجَلَالِ وَالْاِكْرَامِ",
+  "يَا مَنْ اَعْطٰى خَيْرَ مَا فِيْ خَزَائِنِهِ الْاِيْمَانَ بِهٖ قَبْلَ السُّؤَالِ", "لَا تَمْنَعْنَا اَقَلَّ مَا فِيْ خَزَائِنِكَ الْعَفْوَ مَعَ السُّؤَالِ", "اِلٰهِيْ اَسْئَلُكَ اَنْ تُصَلِّيَ عَلٰى مُحَمَّدٍ وَّعَلٰى اٰلِ مُحَمَّدٍ",
+  "وَاَنْ تَغْفِرَ لَنَا وَتَرْحَمَنَا وَاَنْ تُعَافِيَنَا مِنْ سَخَطِكَ", "وَاَنْ تَقْضِيَ عَنَّا الدَّيْنَ بِرَحْمَتِكَ", "وَاَنْ تَتُوْبَ عَلَيْنَا اِنَّكَ اَنْتَ التَّوَّابُ الرَّحِيْمُ",
+  "وَاَنْ تَجْعَلَنَا فِيْ هٰذَا الْيَوْمِ مِنْ عُتَقَائِكَ وَمِنْ طُلَقَائِكَ مِنَ النَّارِ", "وَاَنْ لَا تُشْمِتَ بِنَا عَدُوًّا وَّلَا حَاسِدًا بِرَحْمَتِكَ يَا اَرْحَمَ الرَّاحِمِيْنَ",
+  "اَللّٰهُمَّ لَكَ صُمْنَا وَبِكَ اٰمَنَّا وَعَلٰى رِزْقِكَ اَفْطَرْنَا فَتَقَبَّلْهُ مِنَّا", "ذَهَبَ الظَّمَاءُ وَامْتَلَأَتِ الْعُرُوْقُ", "وَبَقِيَ الْاَجْرُ اِنْ شَاءَ اللهُ تَعَالٰى"];   // Iftar ni Dua, typed from the owner's card (same text as mumin-rn src/lib/iftar.js); owner to proofread
+async function openIftar() {   // bottom sheet like the quote; also opened by the Iftar push alert (#iftar) and the Dua tab
+  await Promise.race([qFontsLoad(), new Promise(r => setTimeout(r, 1200))]);
+  $("sheetBody").innerHTML = `<div class="qcard" style="padding:2px 0 8px;text-align:center"><div style="font-size:18px;font-weight:700;color:var(--brand);margin-bottom:6px">🌙 ${t("iftarH")}</div>
+    <div class="qar" style="--af:22px;color:var(--brand)">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ</div><div style="height:1px;background:var(--gold);opacity:.5;margin:6px 40px"></div>
+    <div class="qar" dir="rtl" style="white-space:normal">${IFTAR.join(" ۞ ")}</div></div>`;
+  $("sheetBg").style.display = "block"; requestAnimationFrame(() => $("sheet").classList.add("on"));
+}
+$("iftarItem").onclick = e => { e.preventDefault(); openIftar(); };
 $("qCard").onclick = async () => { if (!qFull) return; await Promise.race([qFontsLoad(), new Promise(r => setTimeout(r, 1200))]); $("sheetBody").innerHTML = qFull; $("sheetBg").style.display = "block"; requestAnimationFrame(() => $("sheet").classList.add("on")); };
 function renderQuote() {
   const el = $("qCard"); if (!QJ) return;

@@ -3,7 +3,7 @@
 globalThis.I18N = {
   en: {
     ashRemH: "Ashara Mubaraka (30, 7, 1 day before + 1–10 Muharram)",
-    marH: "Marasi", marDesc: "458 marasi from Zikre Husain — search by name, tap to open the page.", marCard: "Ashara Mubaraka", marGo: "Search and read marasi ›",
+    iftarH: "Iftar ni Dua", iftarDesc: "Dua to read at iftar (breaking the fast)", pushIftar: "Iftar ni Dua (at Maghrib on fasting days)", marH: "Marasi", marDesc: "458 marasi from Zikre Husain — search by name, tap to open the page.", marCard: "Ashara Mubaraka", marGo: "Search and read marasi ›",
     paraH: "Daily Para", paraGo: "Tilawat on YouTube ›", paraD: "One Juz a day by the Hijri date — a full Quran every month",
     mqWait: "Loading miqaats…",
     slMagEnd: "Maghrib ends", slNisEnd: "Nisful Layl ends",
@@ -85,7 +85,7 @@ globalThis.I18N = {
 
   gu: {
     ashRemH: "અશરા મુબારકા (30, 7, 1 દિવસ પહેલાં + 1–10 મોહર્રમ)",
-    marH: "મરાસી", marDesc: "ઝિક્રે હુસૈનના 458 મરાસી — નામથી શોધો, ટૅપ કરો તો પાનું ખુલે.", marCard: "અશરા મુબારકા", marGo: "મરાસી શોધો અને વાંચો ›",
+    iftarH: "ઇફ્તાર ની દુઆ", iftarDesc: "રોઝો ખોલતી વખતે પઢવાની દુઆ", pushIftar: "ઇફ્તાર ની દુઆ (રોઝા ના દિવસે મગરિબ પર)", marH: "મરાસી", marDesc: "ઝિક્રે હુસૈનના 458 મરાસી — નામથી શોધો, ટૅપ કરો તો પાનું ખુલે.", marCard: "અશરા મુબારકા", marGo: "મરાસી શોધો અને વાંચો ›",
     paraH: "આજનો પારો", paraGo: "YouTube પર તિલાવત ›", paraD: "હિજરી તારીખ મુજબ રોજ એક જુઝ — દર મહિને એક ખતમ",
     mqWait: "મિક્વાતો લોડ થઈ રહ્યા છે…",
     slMagEnd: "મગરિબ પૂરું", slNisEnd: "નિસ્ફુલ લૈલ પૂરું",
@@ -167,7 +167,7 @@ globalThis.I18N = {
 
   hi: {
     ashRemH: "Ashara Mubaraka (30, 7, 1 din pehle + 1–10 Muharram)",
-    marH: "Marasi", marDesc: "Zikre Husain ke 458 marasi — naam se dhoondho, tap karo to page khulega.", marCard: "Ashara Mubaraka", marGo: "Marasi dhoondho aur padho ›",
+    iftarH: "Iftar ni Dua", iftarDesc: "Roza kholte waqt padhne ki dua", pushIftar: "Iftar ni Dua (roze ke din Maghrib par)", marH: "Marasi", marDesc: "Zikre Husain ke 458 marasi — naam se dhoondho, tap karo to page khulega.", marCard: "Ashara Mubaraka", marGo: "Marasi dhoondho aur padho ›",
     paraH: "Aaj ka Para", paraGo: "YouTube par tilawat ›", paraD: "Hijri tareekh ke hisaab se roz ek Juz — har mahine ek khatam",
     mqWait: "Miqaat load ho rahe hain…",
     slMagEnd: "Maghrib khatam", slNisEnd: "Nisful Layl khatam",
@@ -249,7 +249,7 @@ globalThis.I18N = {
   // Lisan ud-Dawat (Gujarati in Arabic script, right-to-left). Model-written 2026-12-06 — owner to proofread.
   ld: {
     ashRemH: "عشرة مباركة (30، 7، 1 دن پهلا + 1–10 محرم)",
-    marH: "مراثي", marDesc: "ذكر حسين نا 458 مراثي — نام سي شودھو، ٹيپ كرو تو صفحة كھلسے.", marCard: "عشرة مباركة", marGo: "مراثي شودھو انے پڑھو ›",
+    iftarH: "افطار ني دعا", iftarDesc: "روزو كھولتي وخت پڑھوا ني دعا", pushIftar: "افطار ني دعا (روزا نا دن مغرب پر)", marH: "مراثي", marDesc: "ذكر حسين نا 458 مراثي — نام سي شودھو، ٹيپ كرو تو صفحة كھلسے.", marCard: "عشرة مباركة", marGo: "مراثي شودھو انے پڑھو ›",
     paraH: "آج نو پارو", paraGo: "YouTube پر تلاوة ›", paraD: "هجري تاريخ نا حساب سي روز ايك جزء — هر مهينه ما ايك ختم",
     mqWait: "ميقاتو لوڈ تھائي چھے…",
     slMagEnd: "مغرب پورو",
