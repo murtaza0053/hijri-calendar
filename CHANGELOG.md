@@ -102,6 +102,11 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-22
 
+**v372**
+
+- Iftar ni Dua opens as its own page from the Dua tab. On a Rozu day, the › at the right of the reminder row opens the dua; tapping the row still opens the calendar.
+- Quote and Iftar sheets: the floral corners stay in place while you scroll.
+
 **v371**
 
 - Iftar ni Dua: in the Dua tab, and on fasting days (Ramazan and Rozu miqaats) a push alert at Maghrib opens the dua. Turn it off in Settings → Push alerts.
