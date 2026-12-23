@@ -1,6 +1,6 @@
 // Calendar app service worker. The Dua read-along (dua/) has its own worker and caches
 // ("readalong-*"), so this one must leave dua/ requests and those caches alone.
-const CACHE = "hijri-cal-v376";
+const CACHE = "hijri-cal-v377";
 const ASSETS = ["./", "index.html", "themes.css", "theme-init.js", "nozoom.js", "hijri.js", "i18n.js", "cities.js", "haptic.js", "bugreport.js", "wakelock.js", "ziyarat.html", "qibla.html", "washeq.html", "washeq-text.json", "lafz.html", "lafz.json", "marasi.html", "iftar.html", "iftar-dua.js", "icons/logo-mark.png", "fonts/ArefRuqaa-mubarak.woff2", "ziyarat.json", "version.json", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png"];
 const DUA = new URL("dua/", self.registration.scope).href;
 self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS))); self.skipWaiting(); });
