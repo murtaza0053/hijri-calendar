@@ -102,6 +102,10 @@ Android app (APK). Plays the Bohra azaan at Fajr, Zawaal and Maghrib even when t
 
 ### 2026-12-23
 
+**v378**
+
+- 10 Surat: clearer recitation audio (less noise, steadier and louder voice).
+
 **v377**
 
 - New: 10 Surat for Ayyam ul Biz — niyat, Salaat uz-Zawal and the 10 surats, with recitation. In the Dua tab, and on Home on 13–15 Rajab.

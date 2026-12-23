@@ -1,6 +1,7 @@
 {
- "v": 377,
+ "v": 378,
  "history": [
+  {"v": 378, "date": "2026-12-23", "en": ["10 Surat: clearer recitation audio (less noise, steadier and louder voice)."], "gu": ["10 સૂરત: તિલાવત નો અવાજ વધુ સાફ (ઓછો ઘોંઘાટ, એક સરખો અને મોટો અવાજ)."], "hi": ["10 Surat: tilawat ki awaaz ab zyada saaf (kam noise, barabar aur tez awaaz)."], "ld": ["10 سورة: تلاوة نو اواز هوے وڌارے صاف (اوچھو شور، ايك سرخو اني موٹو اواز)."]},
   {"v": 377, "date": "2026-12-23", "en": ["New: 10 Surat for Ayyam ul Biz — niyat, Salaat uz-Zawal and the 10 surats, with recitation. In the Dua tab, and on Home on 13–15 Rajab."], "gu": ["નવું: અય્યામુલ બીઝ ની 10 સૂરત — નિય્યત, સલાતુઝ઼ ઝ઼વાલ અને 10 સૂરત, તિલાવત સાથે. દુઆ ટેબમાં, અને 13–15 રજબ એ હોમ પર."], "hi": ["Naya: Ayyam ul Biz ki 10 Surat — niyat, Salaat uz-Zawal aur 10 surat, tilawat ke saath. Dua tab mein, aur 13–15 Rajab ko Home par."], "ld": ["نوو: ايام البيض ني 10 سورة — نية، صلاة الزوال اني 10 سورة، تلاوة ساتھ. دعا ٹيب ما، اني 13–15 رجب نا دن هوم پر."]},
   {"v": 376, "date": "2026-12-23", "en": ["Reminders now name the kind of fast, e.g. \"Rozu · Ayyam ul Biz & Salaat uz-Zawal\"."], "gu": ["રિમાઇન્ડરમાં હવે રોઝા નો પ્રકાર પણ દેખાય છે, જેમ કે \"Rozu · Ayyam ul Biz & Salaat uz-Zawal\"."], "hi": ["Reminder mein ab roze ka naam bhi aata hai, jaise \"Rozu · Ayyam ul Biz & Salaat uz-Zawal\"."], "ld": ["ريمائنڈر ما هوے روزه نو نام بهي آوے چھے، جيم كه \"Rozu · Ayyam ul Biz & Salaat uz-Zawal\"."]},
   {"v": 375, "date": "2026-12-22", "en": ["Pop-ups now have the same rounded corners everywhere (and keep them when they open)."], "gu": ["પોપ-અપ ના ખૂણા હવે બધે એક સરખા ગોળ છે."], "hi": ["Popup ke kone ab har jagah ek jaise gol hain."], "ld": ["پوپ-اپ نا خونا هوے هر جگه ايك سرخا گول چھے."]},
