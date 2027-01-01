@@ -9,2486 +9,6 @@ X-WR-CALDESC:Sihori, Fajr, Zawaal, Maghrib and Nisful Layl alerts for Indor
 REFRESH-INTERVAL;VALUE=DURATION:P7D
 X-PUBLISHED-TTL:P7D
 BEGIN:VEVENT
-UID:sal-indore-20261201-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261201T000400Z
-DTEND:20261201T000500Z
-SUMMARY:🕌 Sihori — Indore
-DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261201-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261201T004300Z
-DTEND:20261201T004400Z
-SUMMARY:🕌 Fajr — Indore
-DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261201-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261201T064600Z
-DTEND:20261201T064700Z
-SUMMARY:🕌 Zawaal — Indore
-DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261201-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261201T121200Z
-DTEND:20261201T121300Z
-SUMMARY:🕌 Maghrib — Indore
-DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261201-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261201T184600Z
-DTEND:20261201T184700Z
-SUMMARY:🕌 Nisful Layl — Indore
-DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
- github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261202-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261202T000500Z
-DTEND:20261202T000600Z
-SUMMARY:🕌 Sihori — Indore
-DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261202-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261202T004300Z
-DTEND:20261202T004400Z
-SUMMARY:🕌 Fajr — Indore
-DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261202-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261202T064700Z
-DTEND:20261202T064800Z
-SUMMARY:🕌 Zawaal — Indore
-DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261202-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261202T121200Z
-DTEND:20261202T121300Z
-SUMMARY:🕌 Maghrib — Indore
-DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261202-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261202T184700Z
-DTEND:20261202T184800Z
-SUMMARY:🕌 Nisful Layl — Indore
-DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
- github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261203-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261203T000500Z
-DTEND:20261203T000600Z
-SUMMARY:🕌 Sihori — Indore
-DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261203-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261203T004400Z
-DTEND:20261203T004500Z
-SUMMARY:🕌 Fajr — Indore
-DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261203-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261203T064700Z
-DTEND:20261203T064800Z
-SUMMARY:🕌 Zawaal — Indore
-DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261203-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261203T121200Z
-DTEND:20261203T121300Z
-SUMMARY:🕌 Maghrib — Indore
-DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261203-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261203T184700Z
-DTEND:20261203T184800Z
-SUMMARY:🕌 Nisful Layl — Indore
-DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
- github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261204-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261204T000600Z
-DTEND:20261204T000700Z
-SUMMARY:🕌 Sihori — Indore
-DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261204-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261204T004500Z
-DTEND:20261204T004600Z
-SUMMARY:🕌 Fajr — Indore
-DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261204-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261204T064700Z
-DTEND:20261204T064800Z
-SUMMARY:🕌 Zawaal — Indore
-DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261204-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261204T121200Z
-DTEND:20261204T121300Z
-SUMMARY:🕌 Maghrib — Indore
-DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261204-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261204T184700Z
-DTEND:20261204T184800Z
-SUMMARY:🕌 Nisful Layl — Indore
-DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
- github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261205-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261205T000700Z
-DTEND:20261205T000800Z
-SUMMARY:🕌 Sihori — Indore
-DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261205-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261205T004500Z
-DTEND:20261205T004600Z
-SUMMARY:🕌 Fajr — Indore
-DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261205-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261205T064800Z
-DTEND:20261205T064900Z
-SUMMARY:🕌 Zawaal — Indore
-DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261205-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261205T121200Z
-DTEND:20261205T121300Z
-SUMMARY:🕌 Maghrib — Indore
-DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261205-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261205T184800Z
-DTEND:20261205T184900Z
-SUMMARY:🕌 Nisful Layl — Indore
-DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
- github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261206-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261206T000700Z
-DTEND:20261206T000800Z
-SUMMARY:🕌 Sihori — Indore
-DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261206-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261206T004600Z
-DTEND:20261206T004700Z
-SUMMARY:🕌 Fajr — Indore
-DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261206-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261206T064800Z
-DTEND:20261206T064900Z
-SUMMARY:🕌 Zawaal — Indore
-DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261206-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261206T121200Z
-DTEND:20261206T121300Z
-SUMMARY:🕌 Maghrib — Indore
-DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261206-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261206T184800Z
-DTEND:20261206T184900Z
-SUMMARY:🕌 Nisful Layl — Indore
-DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
- github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261207-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261207T000800Z
-DTEND:20261207T000900Z
-SUMMARY:🕌 Sihori — Indore
-DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261207-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261207T004700Z
-DTEND:20261207T004800Z
-SUMMARY:🕌 Fajr — Indore
-DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261207-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261207T064900Z
-DTEND:20261207T065000Z
-SUMMARY:🕌 Zawaal — Indore
-DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261207-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261207T121200Z
-DTEND:20261207T121300Z
-SUMMARY:🕌 Maghrib — Indore
-DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261207-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261207T184900Z
-DTEND:20261207T185000Z
-SUMMARY:🕌 Nisful Layl — Indore
-DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
- github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261208-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261208T000800Z
-DTEND:20261208T000900Z
-SUMMARY:🕌 Sihori — Indore
-DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261208-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261208T004700Z
-DTEND:20261208T004800Z
-SUMMARY:🕌 Fajr — Indore
-DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261208-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261208T064900Z
-DTEND:20261208T065000Z
-SUMMARY:🕌 Zawaal — Indore
-DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261208-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261208T121300Z
-DTEND:20261208T121400Z
-SUMMARY:🕌 Maghrib — Indore
-DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261208-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261208T184900Z
-DTEND:20261208T185000Z
-SUMMARY:🕌 Nisful Layl — Indore
-DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
- github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261209-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261209T000900Z
-DTEND:20261209T001000Z
-SUMMARY:🕌 Sihori — Indore
-DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261209-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261209T004800Z
-DTEND:20261209T004900Z
-SUMMARY:🕌 Fajr — Indore
-DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261209-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261209T065000Z
-DTEND:20261209T065100Z
-SUMMARY:🕌 Zawaal — Indore
-DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261209-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261209T121300Z
-DTEND:20261209T121400Z
-SUMMARY:🕌 Maghrib — Indore
-DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261209-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261209T185000Z
-DTEND:20261209T185100Z
-SUMMARY:🕌 Nisful Layl — Indore
-DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
- github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261210-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261210T001000Z
-DTEND:20261210T001100Z
-SUMMARY:🕌 Sihori — Indore
-DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261210-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261210T004800Z
-DTEND:20261210T004900Z
-SUMMARY:🕌 Fajr — Indore
-DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261210-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261210T065000Z
-DTEND:20261210T065100Z
-SUMMARY:🕌 Zawaal — Indore
-DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261210-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261210T121300Z
-DTEND:20261210T121400Z
-SUMMARY:🕌 Maghrib — Indore
-DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261210-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261210T185000Z
-DTEND:20261210T185100Z
-SUMMARY:🕌 Nisful Layl — Indore
-DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
- github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261211-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261211T001000Z
-DTEND:20261211T001100Z
-SUMMARY:🕌 Sihori — Indore
-DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261211-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261211T004900Z
-DTEND:20261211T005000Z
-SUMMARY:🕌 Fajr — Indore
-DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261211-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261211T065000Z
-DTEND:20261211T065100Z
-SUMMARY:🕌 Zawaal — Indore
-DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261211-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261211T121300Z
-DTEND:20261211T121400Z
-SUMMARY:🕌 Maghrib — Indore
-DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261211-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261211T185000Z
-DTEND:20261211T185100Z
-SUMMARY:🕌 Nisful Layl — Indore
-DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
- github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261212-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261212T001100Z
-DTEND:20261212T001200Z
-SUMMARY:🕌 Sihori — Indore
-DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261212-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261212T005000Z
-DTEND:20261212T005100Z
-SUMMARY:🕌 Fajr — Indore
-DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261212-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261212T065100Z
-DTEND:20261212T065200Z
-SUMMARY:🕌 Zawaal — Indore
-DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261212-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261212T121400Z
-DTEND:20261212T121500Z
-SUMMARY:🕌 Maghrib — Indore
-DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261212-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261212T185100Z
-DTEND:20261212T185200Z
-SUMMARY:🕌 Nisful Layl — Indore
-DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
- github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261213-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261213T001200Z
-DTEND:20261213T001300Z
-SUMMARY:🕌 Sihori — Indore
-DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261213-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261213T005000Z
-DTEND:20261213T005100Z
-SUMMARY:🕌 Fajr — Indore
-DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261213-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261213T065100Z
-DTEND:20261213T065200Z
-SUMMARY:🕌 Zawaal — Indore
-DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261213-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261213T121400Z
-DTEND:20261213T121500Z
-SUMMARY:🕌 Maghrib — Indore
-DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261213-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261213T185100Z
-DTEND:20261213T185200Z
-SUMMARY:🕌 Nisful Layl — Indore
-DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
- github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261214-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261214T001200Z
-DTEND:20261214T001300Z
-SUMMARY:🕌 Sihori — Indore
-DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261214-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261214T005100Z
-DTEND:20261214T005200Z
-SUMMARY:🕌 Fajr — Indore
-DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261214-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261214T065200Z
-DTEND:20261214T065300Z
-SUMMARY:🕌 Zawaal — Indore
-DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261214-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261214T121500Z
-DTEND:20261214T121600Z
-SUMMARY:🕌 Maghrib — Indore
-DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261214-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261214T185200Z
-DTEND:20261214T185300Z
-SUMMARY:🕌 Nisful Layl — Indore
-DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
- github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261215-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261215T001300Z
-DTEND:20261215T001400Z
-SUMMARY:🕌 Sihori — Indore
-DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261215-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261215T005100Z
-DTEND:20261215T005200Z
-SUMMARY:🕌 Fajr — Indore
-DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261215-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261215T065200Z
-DTEND:20261215T065300Z
-SUMMARY:🕌 Zawaal — Indore
-DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261215-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261215T121500Z
-DTEND:20261215T121600Z
-SUMMARY:🕌 Maghrib — Indore
-DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261215-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261215T185200Z
-DTEND:20261215T185300Z
-SUMMARY:🕌 Nisful Layl — Indore
-DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
- github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261216-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261216T001300Z
-DTEND:20261216T001400Z
-SUMMARY:🕌 Sihori — Indore
-DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261216-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261216T005200Z
-DTEND:20261216T005300Z
-SUMMARY:🕌 Fajr — Indore
-DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261216-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261216T065300Z
-DTEND:20261216T065400Z
-SUMMARY:🕌 Zawaal — Indore
-DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261216-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261216T121500Z
-DTEND:20261216T121600Z
-SUMMARY:🕌 Maghrib — Indore
-DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261216-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261216T185300Z
-DTEND:20261216T185400Z
-SUMMARY:🕌 Nisful Layl — Indore
-DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
- github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261217-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261217T001400Z
-DTEND:20261217T001500Z
-SUMMARY:🕌 Sihori — Indore
-DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261217-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261217T005200Z
-DTEND:20261217T005300Z
-SUMMARY:🕌 Fajr — Indore
-DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261217-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261217T065300Z
-DTEND:20261217T065400Z
-SUMMARY:🕌 Zawaal — Indore
-DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261217-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261217T121600Z
-DTEND:20261217T121700Z
-SUMMARY:🕌 Maghrib — Indore
-DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261217-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261217T185300Z
-DTEND:20261217T185400Z
-SUMMARY:🕌 Nisful Layl — Indore
-DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
- github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261218-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261218T001400Z
-DTEND:20261218T001500Z
-SUMMARY:🕌 Sihori — Indore
-DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261218-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261218T005300Z
-DTEND:20261218T005400Z
-SUMMARY:🕌 Fajr — Indore
-DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261218-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261218T065400Z
-DTEND:20261218T065500Z
-SUMMARY:🕌 Zawaal — Indore
-DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261218-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261218T121600Z
-DTEND:20261218T121700Z
-SUMMARY:🕌 Maghrib — Indore
-DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261218-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261218T185400Z
-DTEND:20261218T185500Z
-SUMMARY:🕌 Nisful Layl — Indore
-DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
- github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261219-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261219T001500Z
-DTEND:20261219T001600Z
-SUMMARY:🕌 Sihori — Indore
-DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261219-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261219T005300Z
-DTEND:20261219T005400Z
-SUMMARY:🕌 Fajr — Indore
-DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261219-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261219T065400Z
-DTEND:20261219T065500Z
-SUMMARY:🕌 Zawaal — Indore
-DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261219-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261219T121700Z
-DTEND:20261219T121800Z
-SUMMARY:🕌 Maghrib — Indore
-DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261219-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261219T185400Z
-DTEND:20261219T185500Z
-SUMMARY:🕌 Nisful Layl — Indore
-DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
- github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261220-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261220T001600Z
-DTEND:20261220T001700Z
-SUMMARY:🕌 Sihori — Indore
-DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261220-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261220T005400Z
-DTEND:20261220T005500Z
-SUMMARY:🕌 Fajr — Indore
-DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261220-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261220T065500Z
-DTEND:20261220T065600Z
-SUMMARY:🕌 Zawaal — Indore
-DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261220-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261220T121700Z
-DTEND:20261220T121800Z
-SUMMARY:🕌 Maghrib — Indore
-DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261220-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261220T185500Z
-DTEND:20261220T185600Z
-SUMMARY:🕌 Nisful Layl — Indore
-DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
- github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261221-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261221T001600Z
-DTEND:20261221T001700Z
-SUMMARY:🕌 Sihori — Indore
-DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261221-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261221T005500Z
-DTEND:20261221T005600Z
-SUMMARY:🕌 Fajr — Indore
-DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261221-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261221T065500Z
-DTEND:20261221T065600Z
-SUMMARY:🕌 Zawaal — Indore
-DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261221-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261221T121800Z
-DTEND:20261221T121900Z
-SUMMARY:🕌 Maghrib — Indore
-DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261221-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261221T185500Z
-DTEND:20261221T185600Z
-SUMMARY:🕌 Nisful Layl — Indore
-DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
- github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261222-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261222T001600Z
-DTEND:20261222T001700Z
-SUMMARY:🕌 Sihori — Indore
-DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261222-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261222T005500Z
-DTEND:20261222T005600Z
-SUMMARY:🕌 Fajr — Indore
-DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261222-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261222T065600Z
-DTEND:20261222T065700Z
-SUMMARY:🕌 Zawaal — Indore
-DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261222-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261222T121800Z
-DTEND:20261222T121900Z
-SUMMARY:🕌 Maghrib — Indore
-DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261222-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261222T185600Z
-DTEND:20261222T185700Z
-SUMMARY:🕌 Nisful Layl — Indore
-DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
- github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261223-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261223T001700Z
-DTEND:20261223T001800Z
-SUMMARY:🕌 Sihori — Indore
-DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261223-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261223T005500Z
-DTEND:20261223T005600Z
-SUMMARY:🕌 Fajr — Indore
-DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261223-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261223T065600Z
-DTEND:20261223T065700Z
-SUMMARY:🕌 Zawaal — Indore
-DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261223-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261223T121900Z
-DTEND:20261223T122000Z
-SUMMARY:🕌 Maghrib — Indore
-DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261223-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261223T185600Z
-DTEND:20261223T185700Z
-SUMMARY:🕌 Nisful Layl — Indore
-DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
- github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261224-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261224T001700Z
-DTEND:20261224T001800Z
-SUMMARY:🕌 Sihori — Indore
-DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261224-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261224T005600Z
-DTEND:20261224T005700Z
-SUMMARY:🕌 Fajr — Indore
-DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261224-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261224T065700Z
-DTEND:20261224T065800Z
-SUMMARY:🕌 Zawaal — Indore
-DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261224-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261224T121900Z
-DTEND:20261224T122000Z
-SUMMARY:🕌 Maghrib — Indore
-DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261224-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261224T185700Z
-DTEND:20261224T185800Z
-SUMMARY:🕌 Nisful Layl — Indore
-DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
- github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261225-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261225T001800Z
-DTEND:20261225T001900Z
-SUMMARY:🕌 Sihori — Indore
-DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261225-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261225T005600Z
-DTEND:20261225T005700Z
-SUMMARY:🕌 Fajr — Indore
-DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261225-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261225T065700Z
-DTEND:20261225T065800Z
-SUMMARY:🕌 Zawaal — Indore
-DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261225-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261225T122000Z
-DTEND:20261225T122100Z
-SUMMARY:🕌 Maghrib — Indore
-DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261225-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261225T185700Z
-DTEND:20261225T185800Z
-SUMMARY:🕌 Nisful Layl — Indore
-DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
- github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261226-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261226T001800Z
-DTEND:20261226T001900Z
-SUMMARY:🕌 Sihori — Indore
-DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261226-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261226T005700Z
-DTEND:20261226T005800Z
-SUMMARY:🕌 Fajr — Indore
-DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261226-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261226T065800Z
-DTEND:20261226T065900Z
-SUMMARY:🕌 Zawaal — Indore
-DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261226-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261226T122000Z
-DTEND:20261226T122100Z
-SUMMARY:🕌 Maghrib — Indore
-DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261226-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261226T185800Z
-DTEND:20261226T185900Z
-SUMMARY:🕌 Nisful Layl — Indore
-DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
- github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261227-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261227T001900Z
-DTEND:20261227T002000Z
-SUMMARY:🕌 Sihori — Indore
-DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261227-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261227T005700Z
-DTEND:20261227T005800Z
-SUMMARY:🕌 Fajr — Indore
-DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261227-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261227T065800Z
-DTEND:20261227T065900Z
-SUMMARY:🕌 Zawaal — Indore
-DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261227-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261227T122100Z
-DTEND:20261227T122200Z
-SUMMARY:🕌 Maghrib — Indore
-DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261227-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261227T185800Z
-DTEND:20261227T185900Z
-SUMMARY:🕌 Nisful Layl — Indore
-DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
- github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261228-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261228T001900Z
-DTEND:20261228T002000Z
-SUMMARY:🕌 Sihori — Indore
-DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261228-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261228T005800Z
-DTEND:20261228T005900Z
-SUMMARY:🕌 Fajr — Indore
-DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261228-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261228T065900Z
-DTEND:20261228T070000Z
-SUMMARY:🕌 Zawaal — Indore
-DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261228-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261228T122100Z
-DTEND:20261228T122200Z
-SUMMARY:🕌 Maghrib — Indore
-DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261228-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261228T185900Z
-DTEND:20261228T190000Z
-SUMMARY:🕌 Nisful Layl — Indore
-DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
- github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261229-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261229T001900Z
-DTEND:20261229T002000Z
-SUMMARY:🕌 Sihori — Indore
-DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261229-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261229T005800Z
-DTEND:20261229T005900Z
-SUMMARY:🕌 Fajr — Indore
-DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261229-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261229T065900Z
-DTEND:20261229T070000Z
-SUMMARY:🕌 Zawaal — Indore
-DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261229-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261229T122200Z
-DTEND:20261229T122300Z
-SUMMARY:🕌 Maghrib — Indore
-DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261229-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261229T185900Z
-DTEND:20261229T190000Z
-SUMMARY:🕌 Nisful Layl — Indore
-DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
- github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261230-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261230T002000Z
-DTEND:20261230T002100Z
-SUMMARY:🕌 Sihori — Indore
-DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261230-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261230T005800Z
-DTEND:20261230T005900Z
-SUMMARY:🕌 Fajr — Indore
-DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261230-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261230T070000Z
-DTEND:20261230T070100Z
-SUMMARY:🕌 Zawaal — Indore
-DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261230-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261230T122300Z
-DTEND:20261230T122400Z
-SUMMARY:🕌 Maghrib — Indore
-DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261230-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261230T190000Z
-DTEND:20261230T190100Z
-SUMMARY:🕌 Nisful Layl — Indore
-DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
- github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261231-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261231T002000Z
-DTEND:20261231T002100Z
-SUMMARY:🕌 Sihori — Indore
-DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261231-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261231T005900Z
-DTEND:20261231T010000Z
-SUMMARY:🕌 Fajr — Indore
-DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261231-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261231T070000Z
-DTEND:20261231T070100Z
-SUMMARY:🕌 Zawaal — Indore
-DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261231-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261231T122300Z
-DTEND:20261231T122400Z
-SUMMARY:🕌 Maghrib — Indore
-DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-indore-20261231-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261231T190000Z
-DTEND:20261231T190100Z
-SUMMARY:🕌 Nisful Layl — Indore
-DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
- github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:sal-indore-20270101-sih@murtaza0053.github.io
 DTSTAMP:20260101T000000Z
 DTSTART:20270101T002000Z
@@ -14637,6 +12157,2486 @@ UID:sal-indore-20270601-nis@murtaza0053.github.io
 DTSTAMP:20260101T000000Z
 DTSTART:20270601T185500Z
 DTEND:20270601T185600Z
+SUMMARY:🕌 Nisful Layl — Indore
+DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
+ github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270602-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270601T225500Z
+DTEND:20270601T225600Z
+SUMMARY:🕌 Sihori — Indore
+DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270602-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270601T233200Z
+DTEND:20270601T233300Z
+SUMMARY:🕌 Fajr — Indore
+DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270602-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270602T065500Z
+DTEND:20270602T065600Z
+SUMMARY:🕌 Zawaal — Indore
+DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270602-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270602T133900Z
+DTEND:20270602T134000Z
+SUMMARY:🕌 Maghrib — Indore
+DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270602-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270602T185500Z
+DTEND:20270602T185600Z
+SUMMARY:🕌 Nisful Layl — Indore
+DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
+ github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270603-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270602T225500Z
+DTEND:20270602T225600Z
+SUMMARY:🕌 Sihori — Indore
+DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270603-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270602T233200Z
+DTEND:20270602T233300Z
+SUMMARY:🕌 Fajr — Indore
+DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270603-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270603T065500Z
+DTEND:20270603T065600Z
+SUMMARY:🕌 Zawaal — Indore
+DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270603-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270603T133900Z
+DTEND:20270603T134000Z
+SUMMARY:🕌 Maghrib — Indore
+DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270603-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270603T185500Z
+DTEND:20270603T185600Z
+SUMMARY:🕌 Nisful Layl — Indore
+DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
+ github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270604-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270603T225500Z
+DTEND:20270603T225600Z
+SUMMARY:🕌 Sihori — Indore
+DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270604-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270603T233200Z
+DTEND:20270603T233300Z
+SUMMARY:🕌 Fajr — Indore
+DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270604-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270604T065500Z
+DTEND:20270604T065600Z
+SUMMARY:🕌 Zawaal — Indore
+DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270604-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270604T133900Z
+DTEND:20270604T134000Z
+SUMMARY:🕌 Maghrib — Indore
+DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270604-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270604T185500Z
+DTEND:20270604T185600Z
+SUMMARY:🕌 Nisful Layl — Indore
+DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
+ github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270605-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270604T225400Z
+DTEND:20270604T225500Z
+SUMMARY:🕌 Sihori — Indore
+DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270605-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270604T233200Z
+DTEND:20270604T233300Z
+SUMMARY:🕌 Fajr — Indore
+DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270605-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270605T065600Z
+DTEND:20270605T065700Z
+SUMMARY:🕌 Zawaal — Indore
+DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270605-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270605T134000Z
+DTEND:20270605T134100Z
+SUMMARY:🕌 Maghrib — Indore
+DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270605-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270605T185600Z
+DTEND:20270605T185700Z
+SUMMARY:🕌 Nisful Layl — Indore
+DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
+ github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270606-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270605T225400Z
+DTEND:20270605T225500Z
+SUMMARY:🕌 Sihori — Indore
+DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270606-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270605T233200Z
+DTEND:20270605T233300Z
+SUMMARY:🕌 Fajr — Indore
+DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270606-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270606T065600Z
+DTEND:20270606T065700Z
+SUMMARY:🕌 Zawaal — Indore
+DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270606-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270606T134000Z
+DTEND:20270606T134100Z
+SUMMARY:🕌 Maghrib — Indore
+DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270606-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270606T185600Z
+DTEND:20270606T185700Z
+SUMMARY:🕌 Nisful Layl — Indore
+DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
+ github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270607-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270606T225400Z
+DTEND:20270606T225500Z
+SUMMARY:🕌 Sihori — Indore
+DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270607-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270606T233200Z
+DTEND:20270606T233300Z
+SUMMARY:🕌 Fajr — Indore
+DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270607-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270607T065600Z
+DTEND:20270607T065700Z
+SUMMARY:🕌 Zawaal — Indore
+DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270607-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270607T134100Z
+DTEND:20270607T134200Z
+SUMMARY:🕌 Maghrib — Indore
+DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270607-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270607T185600Z
+DTEND:20270607T185700Z
+SUMMARY:🕌 Nisful Layl — Indore
+DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
+ github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270608-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270607T225400Z
+DTEND:20270607T225500Z
+SUMMARY:🕌 Sihori — Indore
+DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270608-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270607T233200Z
+DTEND:20270607T233300Z
+SUMMARY:🕌 Fajr — Indore
+DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270608-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270608T065600Z
+DTEND:20270608T065700Z
+SUMMARY:🕌 Zawaal — Indore
+DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270608-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270608T134100Z
+DTEND:20270608T134200Z
+SUMMARY:🕌 Maghrib — Indore
+DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270608-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270608T185600Z
+DTEND:20270608T185700Z
+SUMMARY:🕌 Nisful Layl — Indore
+DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
+ github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270609-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270608T225400Z
+DTEND:20270608T225500Z
+SUMMARY:🕌 Sihori — Indore
+DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270609-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270608T233200Z
+DTEND:20270608T233300Z
+SUMMARY:🕌 Fajr — Indore
+DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270609-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270609T065600Z
+DTEND:20270609T065700Z
+SUMMARY:🕌 Zawaal — Indore
+DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270609-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270609T134100Z
+DTEND:20270609T134200Z
+SUMMARY:🕌 Maghrib — Indore
+DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270609-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270609T185600Z
+DTEND:20270609T185700Z
+SUMMARY:🕌 Nisful Layl — Indore
+DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
+ github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270610-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270609T225400Z
+DTEND:20270609T225500Z
+SUMMARY:🕌 Sihori — Indore
+DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270610-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270609T233200Z
+DTEND:20270609T233300Z
+SUMMARY:🕌 Fajr — Indore
+DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270610-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270610T065700Z
+DTEND:20270610T065800Z
+SUMMARY:🕌 Zawaal — Indore
+DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270610-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270610T134200Z
+DTEND:20270610T134300Z
+SUMMARY:🕌 Maghrib — Indore
+DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270610-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270610T185700Z
+DTEND:20270610T185800Z
+SUMMARY:🕌 Nisful Layl — Indore
+DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
+ github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270611-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270610T225500Z
+DTEND:20270610T225600Z
+SUMMARY:🕌 Sihori — Indore
+DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270611-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270610T233200Z
+DTEND:20270610T233300Z
+SUMMARY:🕌 Fajr — Indore
+DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270611-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270611T065700Z
+DTEND:20270611T065800Z
+SUMMARY:🕌 Zawaal — Indore
+DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270611-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270611T134200Z
+DTEND:20270611T134300Z
+SUMMARY:🕌 Maghrib — Indore
+DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270611-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270611T185700Z
+DTEND:20270611T185800Z
+SUMMARY:🕌 Nisful Layl — Indore
+DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
+ github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270612-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270611T225500Z
+DTEND:20270611T225600Z
+SUMMARY:🕌 Sihori — Indore
+DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270612-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270611T233200Z
+DTEND:20270611T233300Z
+SUMMARY:🕌 Fajr — Indore
+DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270612-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270612T065700Z
+DTEND:20270612T065800Z
+SUMMARY:🕌 Zawaal — Indore
+DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270612-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270612T134200Z
+DTEND:20270612T134300Z
+SUMMARY:🕌 Maghrib — Indore
+DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270612-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270612T185700Z
+DTEND:20270612T185800Z
+SUMMARY:🕌 Nisful Layl — Indore
+DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
+ github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270613-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270612T225500Z
+DTEND:20270612T225600Z
+SUMMARY:🕌 Sihori — Indore
+DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270613-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270612T233200Z
+DTEND:20270612T233300Z
+SUMMARY:🕌 Fajr — Indore
+DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270613-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270613T065700Z
+DTEND:20270613T065800Z
+SUMMARY:🕌 Zawaal — Indore
+DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270613-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270613T134300Z
+DTEND:20270613T134400Z
+SUMMARY:🕌 Maghrib — Indore
+DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270613-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270613T185700Z
+DTEND:20270613T185800Z
+SUMMARY:🕌 Nisful Layl — Indore
+DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
+ github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270614-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270613T225500Z
+DTEND:20270613T225600Z
+SUMMARY:🕌 Sihori — Indore
+DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270614-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270613T233200Z
+DTEND:20270613T233300Z
+SUMMARY:🕌 Fajr — Indore
+DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270614-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270614T065700Z
+DTEND:20270614T065800Z
+SUMMARY:🕌 Zawaal — Indore
+DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270614-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270614T134300Z
+DTEND:20270614T134400Z
+SUMMARY:🕌 Maghrib — Indore
+DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270614-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270614T185700Z
+DTEND:20270614T185800Z
+SUMMARY:🕌 Nisful Layl — Indore
+DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
+ github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270615-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270614T225500Z
+DTEND:20270614T225600Z
+SUMMARY:🕌 Sihori — Indore
+DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270615-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270614T233200Z
+DTEND:20270614T233300Z
+SUMMARY:🕌 Fajr — Indore
+DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270615-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270615T065800Z
+DTEND:20270615T065900Z
+SUMMARY:🕌 Zawaal — Indore
+DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270615-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270615T134300Z
+DTEND:20270615T134400Z
+SUMMARY:🕌 Maghrib — Indore
+DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270615-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270615T185800Z
+DTEND:20270615T185900Z
+SUMMARY:🕌 Nisful Layl — Indore
+DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
+ github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270616-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270615T225500Z
+DTEND:20270615T225600Z
+SUMMARY:🕌 Sihori — Indore
+DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270616-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270615T233200Z
+DTEND:20270615T233300Z
+SUMMARY:🕌 Fajr — Indore
+DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270616-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270616T065800Z
+DTEND:20270616T065900Z
+SUMMARY:🕌 Zawaal — Indore
+DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270616-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270616T134400Z
+DTEND:20270616T134500Z
+SUMMARY:🕌 Maghrib — Indore
+DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270616-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270616T185800Z
+DTEND:20270616T185900Z
+SUMMARY:🕌 Nisful Layl — Indore
+DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
+ github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270617-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270616T225500Z
+DTEND:20270616T225600Z
+SUMMARY:🕌 Sihori — Indore
+DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270617-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270616T233200Z
+DTEND:20270616T233300Z
+SUMMARY:🕌 Fajr — Indore
+DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270617-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270617T065800Z
+DTEND:20270617T065900Z
+SUMMARY:🕌 Zawaal — Indore
+DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270617-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270617T134400Z
+DTEND:20270617T134500Z
+SUMMARY:🕌 Maghrib — Indore
+DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270617-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270617T185800Z
+DTEND:20270617T185900Z
+SUMMARY:🕌 Nisful Layl — Indore
+DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
+ github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270618-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270617T225500Z
+DTEND:20270617T225600Z
+SUMMARY:🕌 Sihori — Indore
+DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270618-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270617T233200Z
+DTEND:20270617T233300Z
+SUMMARY:🕌 Fajr — Indore
+DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270618-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270618T065800Z
+DTEND:20270618T065900Z
+SUMMARY:🕌 Zawaal — Indore
+DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270618-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270618T134400Z
+DTEND:20270618T134500Z
+SUMMARY:🕌 Maghrib — Indore
+DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270618-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270618T185800Z
+DTEND:20270618T185900Z
+SUMMARY:🕌 Nisful Layl — Indore
+DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
+ github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270619-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270618T225600Z
+DTEND:20270618T225700Z
+SUMMARY:🕌 Sihori — Indore
+DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270619-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270618T233300Z
+DTEND:20270618T233400Z
+SUMMARY:🕌 Fajr — Indore
+DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270619-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270619T065800Z
+DTEND:20270619T065900Z
+SUMMARY:🕌 Zawaal — Indore
+DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270619-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270619T134400Z
+DTEND:20270619T134500Z
+SUMMARY:🕌 Maghrib — Indore
+DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270619-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270619T185800Z
+DTEND:20270619T185900Z
+SUMMARY:🕌 Nisful Layl — Indore
+DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
+ github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270620-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270619T225600Z
+DTEND:20270619T225700Z
+SUMMARY:🕌 Sihori — Indore
+DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270620-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270619T233300Z
+DTEND:20270619T233400Z
+SUMMARY:🕌 Fajr — Indore
+DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270620-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270620T065900Z
+DTEND:20270620T070000Z
+SUMMARY:🕌 Zawaal — Indore
+DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270620-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270620T134500Z
+DTEND:20270620T134600Z
+SUMMARY:🕌 Maghrib — Indore
+DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270620-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270620T185900Z
+DTEND:20270620T190000Z
+SUMMARY:🕌 Nisful Layl — Indore
+DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
+ github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270621-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270620T225600Z
+DTEND:20270620T225700Z
+SUMMARY:🕌 Sihori — Indore
+DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270621-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270620T233300Z
+DTEND:20270620T233400Z
+SUMMARY:🕌 Fajr — Indore
+DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270621-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270621T065900Z
+DTEND:20270621T070000Z
+SUMMARY:🕌 Zawaal — Indore
+DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270621-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270621T134500Z
+DTEND:20270621T134600Z
+SUMMARY:🕌 Maghrib — Indore
+DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270621-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270621T185900Z
+DTEND:20270621T190000Z
+SUMMARY:🕌 Nisful Layl — Indore
+DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
+ github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270622-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270621T225600Z
+DTEND:20270621T225700Z
+SUMMARY:🕌 Sihori — Indore
+DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270622-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270621T233300Z
+DTEND:20270621T233400Z
+SUMMARY:🕌 Fajr — Indore
+DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270622-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270622T065900Z
+DTEND:20270622T070000Z
+SUMMARY:🕌 Zawaal — Indore
+DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270622-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270622T134500Z
+DTEND:20270622T134600Z
+SUMMARY:🕌 Maghrib — Indore
+DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270622-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270622T185900Z
+DTEND:20270622T190000Z
+SUMMARY:🕌 Nisful Layl — Indore
+DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
+ github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270623-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270622T225600Z
+DTEND:20270622T225700Z
+SUMMARY:🕌 Sihori — Indore
+DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270623-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270622T233300Z
+DTEND:20270622T233400Z
+SUMMARY:🕌 Fajr — Indore
+DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270623-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270623T065900Z
+DTEND:20270623T070000Z
+SUMMARY:🕌 Zawaal — Indore
+DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270623-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270623T134500Z
+DTEND:20270623T134600Z
+SUMMARY:🕌 Maghrib — Indore
+DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270623-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270623T185900Z
+DTEND:20270623T190000Z
+SUMMARY:🕌 Nisful Layl — Indore
+DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
+ github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270624-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270623T225700Z
+DTEND:20270623T225800Z
+SUMMARY:🕌 Sihori — Indore
+DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270624-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270623T233400Z
+DTEND:20270623T233500Z
+SUMMARY:🕌 Fajr — Indore
+DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270624-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270624T070000Z
+DTEND:20270624T070100Z
+SUMMARY:🕌 Zawaal — Indore
+DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270624-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270624T134500Z
+DTEND:20270624T134600Z
+SUMMARY:🕌 Maghrib — Indore
+DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270624-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270624T190000Z
+DTEND:20270624T190100Z
+SUMMARY:🕌 Nisful Layl — Indore
+DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
+ github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270625-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270624T225700Z
+DTEND:20270624T225800Z
+SUMMARY:🕌 Sihori — Indore
+DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270625-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270624T233400Z
+DTEND:20270624T233500Z
+SUMMARY:🕌 Fajr — Indore
+DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270625-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270625T070000Z
+DTEND:20270625T070100Z
+SUMMARY:🕌 Zawaal — Indore
+DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270625-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270625T134600Z
+DTEND:20270625T134700Z
+SUMMARY:🕌 Maghrib — Indore
+DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270625-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270625T190000Z
+DTEND:20270625T190100Z
+SUMMARY:🕌 Nisful Layl — Indore
+DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
+ github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270626-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270625T225700Z
+DTEND:20270625T225800Z
+SUMMARY:🕌 Sihori — Indore
+DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270626-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270625T233400Z
+DTEND:20270625T233500Z
+SUMMARY:🕌 Fajr — Indore
+DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270626-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270626T070000Z
+DTEND:20270626T070100Z
+SUMMARY:🕌 Zawaal — Indore
+DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270626-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270626T134600Z
+DTEND:20270626T134700Z
+SUMMARY:🕌 Maghrib — Indore
+DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270626-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270626T190000Z
+DTEND:20270626T190100Z
+SUMMARY:🕌 Nisful Layl — Indore
+DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
+ github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270627-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270626T225800Z
+DTEND:20270626T225900Z
+SUMMARY:🕌 Sihori — Indore
+DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270627-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270626T233500Z
+DTEND:20270626T233600Z
+SUMMARY:🕌 Fajr — Indore
+DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270627-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270627T070000Z
+DTEND:20270627T070100Z
+SUMMARY:🕌 Zawaal — Indore
+DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270627-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270627T134600Z
+DTEND:20270627T134700Z
+SUMMARY:🕌 Maghrib — Indore
+DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270627-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270627T190000Z
+DTEND:20270627T190100Z
+SUMMARY:🕌 Nisful Layl — Indore
+DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
+ github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270628-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270627T225800Z
+DTEND:20270627T225900Z
+SUMMARY:🕌 Sihori — Indore
+DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270628-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270627T233500Z
+DTEND:20270627T233600Z
+SUMMARY:🕌 Fajr — Indore
+DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270628-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270628T070000Z
+DTEND:20270628T070100Z
+SUMMARY:🕌 Zawaal — Indore
+DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270628-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270628T134600Z
+DTEND:20270628T134700Z
+SUMMARY:🕌 Maghrib — Indore
+DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270628-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270628T190000Z
+DTEND:20270628T190100Z
+SUMMARY:🕌 Nisful Layl — Indore
+DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
+ github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270629-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270628T225800Z
+DTEND:20270628T225900Z
+SUMMARY:🕌 Sihori — Indore
+DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270629-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270628T233500Z
+DTEND:20270628T233600Z
+SUMMARY:🕌 Fajr — Indore
+DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270629-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270629T070100Z
+DTEND:20270629T070200Z
+SUMMARY:🕌 Zawaal — Indore
+DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270629-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270629T134600Z
+DTEND:20270629T134700Z
+SUMMARY:🕌 Maghrib — Indore
+DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270629-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270629T190100Z
+DTEND:20270629T190200Z
+SUMMARY:🕌 Nisful Layl — Indore
+DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
+ github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270630-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270629T225800Z
+DTEND:20270629T225900Z
+SUMMARY:🕌 Sihori — Indore
+DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270630-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270629T233600Z
+DTEND:20270629T233700Z
+SUMMARY:🕌 Fajr — Indore
+DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270630-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270630T070100Z
+DTEND:20270630T070200Z
+SUMMARY:🕌 Zawaal — Indore
+DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270630-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270630T134600Z
+DTEND:20270630T134700Z
+SUMMARY:🕌 Maghrib — Indore
+DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270630-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270630T190100Z
+DTEND:20270630T190200Z
+SUMMARY:🕌 Nisful Layl — Indore
+DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
+ github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270701-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270630T225900Z
+DTEND:20270630T230000Z
+SUMMARY:🕌 Sihori — Indore
+DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270701-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270630T233600Z
+DTEND:20270630T233700Z
+SUMMARY:🕌 Fajr — Indore
+DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270701-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270701T070100Z
+DTEND:20270701T070200Z
+SUMMARY:🕌 Zawaal — Indore
+DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270701-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270701T134600Z
+DTEND:20270701T134700Z
+SUMMARY:🕌 Maghrib — Indore
+DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270701-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270701T190100Z
+DTEND:20270701T190200Z
+SUMMARY:🕌 Nisful Layl — Indore
+DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
+ github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270702-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270701T225900Z
+DTEND:20270701T230000Z
+SUMMARY:🕌 Sihori — Indore
+DESCRIPTION:Sihori time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270702-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270701T233600Z
+DTEND:20270701T233700Z
+SUMMARY:🕌 Fajr — Indore
+DESCRIPTION:Fajr time for Indore (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270702-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270702T070100Z
+DTEND:20270702T070200Z
+SUMMARY:🕌 Zawaal — Indore
+DESCRIPTION:Zawaal time for Indore (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270702-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270702T134600Z
+DTEND:20270702T134700Z
+SUMMARY:🕌 Maghrib — Indore
+DESCRIPTION:Maghrib time for Indore (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-indore-20270702-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270702T190100Z
+DTEND:20270702T190200Z
 SUMMARY:🕌 Nisful Layl — Indore
 DESCRIPTION:Nisful Layl time for Indore (approximate). https://murtaza0053.
  github.io/hijri-calendar/#sl

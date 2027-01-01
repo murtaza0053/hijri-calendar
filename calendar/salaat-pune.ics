@@ -9,2486 +9,6 @@ X-WR-CALDESC:Sihori, Fajr, Zawaal, Maghrib and Nisful Layl alerts for Pune
 REFRESH-INTERVAL;VALUE=DURATION:P7D
 X-PUBLISHED-TTL:P7D
 BEGIN:VEVENT
-UID:sal-pune-20261201-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261201T000400Z
-DTEND:20261201T000500Z
-SUMMARY:🕌 Sihori — Pune
-DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261201-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261201T004400Z
-DTEND:20261201T004500Z
-SUMMARY:🕌 Fajr — Pune
-DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
- /hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261201-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261201T065400Z
-DTEND:20261201T065500Z
-SUMMARY:🕌 Zawaal — Pune
-DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261201-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261201T122700Z
-DTEND:20261201T122800Z
-SUMMARY:🕌 Maghrib — Pune
-DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261201-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261201T185400Z
-DTEND:20261201T185500Z
-SUMMARY:🕌 Nisful Layl — Pune
-DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
- thub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261202-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261202T000500Z
-DTEND:20261202T000600Z
-SUMMARY:🕌 Sihori — Pune
-DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261202-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261202T004500Z
-DTEND:20261202T004600Z
-SUMMARY:🕌 Fajr — Pune
-DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
- /hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261202-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261202T065500Z
-DTEND:20261202T065600Z
-SUMMARY:🕌 Zawaal — Pune
-DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261202-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261202T122700Z
-DTEND:20261202T122800Z
-SUMMARY:🕌 Maghrib — Pune
-DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261202-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261202T185500Z
-DTEND:20261202T185600Z
-SUMMARY:🕌 Nisful Layl — Pune
-DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
- thub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261203-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261203T000500Z
-DTEND:20261203T000600Z
-SUMMARY:🕌 Sihori — Pune
-DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261203-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261203T004500Z
-DTEND:20261203T004600Z
-SUMMARY:🕌 Fajr — Pune
-DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
- /hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261203-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261203T065500Z
-DTEND:20261203T065600Z
-SUMMARY:🕌 Zawaal — Pune
-DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261203-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261203T122800Z
-DTEND:20261203T122900Z
-SUMMARY:🕌 Maghrib — Pune
-DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261203-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261203T185500Z
-DTEND:20261203T185600Z
-SUMMARY:🕌 Nisful Layl — Pune
-DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
- thub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261204-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261204T000600Z
-DTEND:20261204T000700Z
-SUMMARY:🕌 Sihori — Pune
-DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261204-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261204T004600Z
-DTEND:20261204T004700Z
-SUMMARY:🕌 Fajr — Pune
-DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
- /hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261204-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261204T065500Z
-DTEND:20261204T065600Z
-SUMMARY:🕌 Zawaal — Pune
-DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261204-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261204T122800Z
-DTEND:20261204T122900Z
-SUMMARY:🕌 Maghrib — Pune
-DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261204-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261204T185500Z
-DTEND:20261204T185600Z
-SUMMARY:🕌 Nisful Layl — Pune
-DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
- thub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261205-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261205T000700Z
-DTEND:20261205T000800Z
-SUMMARY:🕌 Sihori — Pune
-DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261205-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261205T004700Z
-DTEND:20261205T004800Z
-SUMMARY:🕌 Fajr — Pune
-DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
- /hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261205-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261205T065600Z
-DTEND:20261205T065700Z
-SUMMARY:🕌 Zawaal — Pune
-DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261205-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261205T122800Z
-DTEND:20261205T122900Z
-SUMMARY:🕌 Maghrib — Pune
-DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261205-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261205T185600Z
-DTEND:20261205T185700Z
-SUMMARY:🕌 Nisful Layl — Pune
-DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
- thub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261206-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261206T000700Z
-DTEND:20261206T000800Z
-SUMMARY:🕌 Sihori — Pune
-DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261206-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261206T004700Z
-DTEND:20261206T004800Z
-SUMMARY:🕌 Fajr — Pune
-DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
- /hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261206-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261206T065600Z
-DTEND:20261206T065700Z
-SUMMARY:🕌 Zawaal — Pune
-DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261206-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261206T122800Z
-DTEND:20261206T122900Z
-SUMMARY:🕌 Maghrib — Pune
-DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261206-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261206T185600Z
-DTEND:20261206T185700Z
-SUMMARY:🕌 Nisful Layl — Pune
-DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
- thub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261207-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261207T000800Z
-DTEND:20261207T000900Z
-SUMMARY:🕌 Sihori — Pune
-DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261207-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261207T004800Z
-DTEND:20261207T004900Z
-SUMMARY:🕌 Fajr — Pune
-DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
- /hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261207-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261207T065700Z
-DTEND:20261207T065800Z
-SUMMARY:🕌 Zawaal — Pune
-DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261207-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261207T122800Z
-DTEND:20261207T122900Z
-SUMMARY:🕌 Maghrib — Pune
-DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261207-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261207T185700Z
-DTEND:20261207T185800Z
-SUMMARY:🕌 Nisful Layl — Pune
-DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
- thub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261208-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261208T000800Z
-DTEND:20261208T000900Z
-SUMMARY:🕌 Sihori — Pune
-DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261208-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261208T004800Z
-DTEND:20261208T004900Z
-SUMMARY:🕌 Fajr — Pune
-DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
- /hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261208-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261208T065700Z
-DTEND:20261208T065800Z
-SUMMARY:🕌 Zawaal — Pune
-DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261208-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261208T122900Z
-DTEND:20261208T123000Z
-SUMMARY:🕌 Maghrib — Pune
-DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261208-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261208T185700Z
-DTEND:20261208T185800Z
-SUMMARY:🕌 Nisful Layl — Pune
-DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
- thub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261209-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261209T000900Z
-DTEND:20261209T001000Z
-SUMMARY:🕌 Sihori — Pune
-DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261209-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261209T004900Z
-DTEND:20261209T005000Z
-SUMMARY:🕌 Fajr — Pune
-DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
- /hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261209-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261209T065800Z
-DTEND:20261209T065900Z
-SUMMARY:🕌 Zawaal — Pune
-DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261209-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261209T122900Z
-DTEND:20261209T123000Z
-SUMMARY:🕌 Maghrib — Pune
-DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261209-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261209T185800Z
-DTEND:20261209T185900Z
-SUMMARY:🕌 Nisful Layl — Pune
-DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
- thub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261210-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261210T001000Z
-DTEND:20261210T001100Z
-SUMMARY:🕌 Sihori — Pune
-DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261210-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261210T004900Z
-DTEND:20261210T005000Z
-SUMMARY:🕌 Fajr — Pune
-DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
- /hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261210-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261210T065800Z
-DTEND:20261210T065900Z
-SUMMARY:🕌 Zawaal — Pune
-DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261210-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261210T122900Z
-DTEND:20261210T123000Z
-SUMMARY:🕌 Maghrib — Pune
-DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261210-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261210T185800Z
-DTEND:20261210T185900Z
-SUMMARY:🕌 Nisful Layl — Pune
-DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
- thub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261211-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261211T001000Z
-DTEND:20261211T001100Z
-SUMMARY:🕌 Sihori — Pune
-DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261211-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261211T005000Z
-DTEND:20261211T005100Z
-SUMMARY:🕌 Fajr — Pune
-DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
- /hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261211-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261211T065800Z
-DTEND:20261211T065900Z
-SUMMARY:🕌 Zawaal — Pune
-DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261211-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261211T123000Z
-DTEND:20261211T123100Z
-SUMMARY:🕌 Maghrib — Pune
-DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261211-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261211T185800Z
-DTEND:20261211T185900Z
-SUMMARY:🕌 Nisful Layl — Pune
-DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
- thub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261212-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261212T001100Z
-DTEND:20261212T001200Z
-SUMMARY:🕌 Sihori — Pune
-DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261212-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261212T005100Z
-DTEND:20261212T005200Z
-SUMMARY:🕌 Fajr — Pune
-DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
- /hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261212-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261212T065900Z
-DTEND:20261212T070000Z
-SUMMARY:🕌 Zawaal — Pune
-DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261212-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261212T123000Z
-DTEND:20261212T123100Z
-SUMMARY:🕌 Maghrib — Pune
-DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261212-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261212T185900Z
-DTEND:20261212T190000Z
-SUMMARY:🕌 Nisful Layl — Pune
-DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
- thub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261213-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261213T001100Z
-DTEND:20261213T001200Z
-SUMMARY:🕌 Sihori — Pune
-DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261213-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261213T005100Z
-DTEND:20261213T005200Z
-SUMMARY:🕌 Fajr — Pune
-DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
- /hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261213-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261213T065900Z
-DTEND:20261213T070000Z
-SUMMARY:🕌 Zawaal — Pune
-DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261213-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261213T123000Z
-DTEND:20261213T123100Z
-SUMMARY:🕌 Maghrib — Pune
-DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261213-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261213T185900Z
-DTEND:20261213T190000Z
-SUMMARY:🕌 Nisful Layl — Pune
-DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
- thub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261214-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261214T001200Z
-DTEND:20261214T001300Z
-SUMMARY:🕌 Sihori — Pune
-DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261214-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261214T005200Z
-DTEND:20261214T005300Z
-SUMMARY:🕌 Fajr — Pune
-DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
- /hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261214-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261214T070000Z
-DTEND:20261214T070100Z
-SUMMARY:🕌 Zawaal — Pune
-DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261214-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261214T123100Z
-DTEND:20261214T123200Z
-SUMMARY:🕌 Maghrib — Pune
-DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261214-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261214T190000Z
-DTEND:20261214T190100Z
-SUMMARY:🕌 Nisful Layl — Pune
-DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
- thub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261215-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261215T001300Z
-DTEND:20261215T001400Z
-SUMMARY:🕌 Sihori — Pune
-DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261215-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261215T005200Z
-DTEND:20261215T005300Z
-SUMMARY:🕌 Fajr — Pune
-DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
- /hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261215-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261215T070000Z
-DTEND:20261215T070100Z
-SUMMARY:🕌 Zawaal — Pune
-DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261215-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261215T123100Z
-DTEND:20261215T123200Z
-SUMMARY:🕌 Maghrib — Pune
-DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261215-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261215T190000Z
-DTEND:20261215T190100Z
-SUMMARY:🕌 Nisful Layl — Pune
-DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
- thub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261216-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261216T001300Z
-DTEND:20261216T001400Z
-SUMMARY:🕌 Sihori — Pune
-DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261216-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261216T005300Z
-DTEND:20261216T005400Z
-SUMMARY:🕌 Fajr — Pune
-DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
- /hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261216-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261216T070100Z
-DTEND:20261216T070200Z
-SUMMARY:🕌 Zawaal — Pune
-DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261216-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261216T123200Z
-DTEND:20261216T123300Z
-SUMMARY:🕌 Maghrib — Pune
-DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261216-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261216T190100Z
-DTEND:20261216T190200Z
-SUMMARY:🕌 Nisful Layl — Pune
-DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
- thub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261217-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261217T001400Z
-DTEND:20261217T001500Z
-SUMMARY:🕌 Sihori — Pune
-DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261217-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261217T005300Z
-DTEND:20261217T005400Z
-SUMMARY:🕌 Fajr — Pune
-DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
- /hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261217-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261217T070100Z
-DTEND:20261217T070200Z
-SUMMARY:🕌 Zawaal — Pune
-DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261217-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261217T123200Z
-DTEND:20261217T123300Z
-SUMMARY:🕌 Maghrib — Pune
-DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261217-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261217T190100Z
-DTEND:20261217T190200Z
-SUMMARY:🕌 Nisful Layl — Pune
-DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
- thub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261218-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261218T001400Z
-DTEND:20261218T001500Z
-SUMMARY:🕌 Sihori — Pune
-DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261218-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261218T005400Z
-DTEND:20261218T005500Z
-SUMMARY:🕌 Fajr — Pune
-DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
- /hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261218-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261218T070200Z
-DTEND:20261218T070300Z
-SUMMARY:🕌 Zawaal — Pune
-DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261218-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261218T123200Z
-DTEND:20261218T123300Z
-SUMMARY:🕌 Maghrib — Pune
-DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261218-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261218T190200Z
-DTEND:20261218T190300Z
-SUMMARY:🕌 Nisful Layl — Pune
-DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
- thub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261219-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261219T001500Z
-DTEND:20261219T001600Z
-SUMMARY:🕌 Sihori — Pune
-DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261219-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261219T005400Z
-DTEND:20261219T005500Z
-SUMMARY:🕌 Fajr — Pune
-DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
- /hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261219-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261219T070200Z
-DTEND:20261219T070300Z
-SUMMARY:🕌 Zawaal — Pune
-DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261219-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261219T123300Z
-DTEND:20261219T123400Z
-SUMMARY:🕌 Maghrib — Pune
-DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261219-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261219T190200Z
-DTEND:20261219T190300Z
-SUMMARY:🕌 Nisful Layl — Pune
-DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
- thub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261220-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261220T001500Z
-DTEND:20261220T001600Z
-SUMMARY:🕌 Sihori — Pune
-DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261220-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261220T005500Z
-DTEND:20261220T005600Z
-SUMMARY:🕌 Fajr — Pune
-DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
- /hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261220-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261220T070300Z
-DTEND:20261220T070400Z
-SUMMARY:🕌 Zawaal — Pune
-DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261220-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261220T123300Z
-DTEND:20261220T123400Z
-SUMMARY:🕌 Maghrib — Pune
-DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261220-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261220T190300Z
-DTEND:20261220T190400Z
-SUMMARY:🕌 Nisful Layl — Pune
-DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
- thub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261221-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261221T001600Z
-DTEND:20261221T001700Z
-SUMMARY:🕌 Sihori — Pune
-DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261221-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261221T005500Z
-DTEND:20261221T005600Z
-SUMMARY:🕌 Fajr — Pune
-DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
- /hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261221-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261221T070300Z
-DTEND:20261221T070400Z
-SUMMARY:🕌 Zawaal — Pune
-DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261221-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261221T123400Z
-DTEND:20261221T123500Z
-SUMMARY:🕌 Maghrib — Pune
-DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261221-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261221T190300Z
-DTEND:20261221T190400Z
-SUMMARY:🕌 Nisful Layl — Pune
-DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
- thub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261222-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261222T001600Z
-DTEND:20261222T001700Z
-SUMMARY:🕌 Sihori — Pune
-DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261222-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261222T005600Z
-DTEND:20261222T005700Z
-SUMMARY:🕌 Fajr — Pune
-DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
- /hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261222-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261222T070400Z
-DTEND:20261222T070500Z
-SUMMARY:🕌 Zawaal — Pune
-DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261222-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261222T123400Z
-DTEND:20261222T123500Z
-SUMMARY:🕌 Maghrib — Pune
-DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261222-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261222T190400Z
-DTEND:20261222T190500Z
-SUMMARY:🕌 Nisful Layl — Pune
-DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
- thub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261223-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261223T001700Z
-DTEND:20261223T001800Z
-SUMMARY:🕌 Sihori — Pune
-DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261223-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261223T005600Z
-DTEND:20261223T005700Z
-SUMMARY:🕌 Fajr — Pune
-DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
- /hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261223-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261223T070400Z
-DTEND:20261223T070500Z
-SUMMARY:🕌 Zawaal — Pune
-DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261223-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261223T123500Z
-DTEND:20261223T123600Z
-SUMMARY:🕌 Maghrib — Pune
-DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261223-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261223T190400Z
-DTEND:20261223T190500Z
-SUMMARY:🕌 Nisful Layl — Pune
-DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
- thub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261224-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261224T001700Z
-DTEND:20261224T001800Z
-SUMMARY:🕌 Sihori — Pune
-DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261224-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261224T005700Z
-DTEND:20261224T005800Z
-SUMMARY:🕌 Fajr — Pune
-DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
- /hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261224-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261224T070500Z
-DTEND:20261224T070600Z
-SUMMARY:🕌 Zawaal — Pune
-DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261224-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261224T123500Z
-DTEND:20261224T123600Z
-SUMMARY:🕌 Maghrib — Pune
-DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261224-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261224T190500Z
-DTEND:20261224T190600Z
-SUMMARY:🕌 Nisful Layl — Pune
-DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
- thub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261225-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261225T001800Z
-DTEND:20261225T001900Z
-SUMMARY:🕌 Sihori — Pune
-DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261225-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261225T005700Z
-DTEND:20261225T005800Z
-SUMMARY:🕌 Fajr — Pune
-DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
- /hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261225-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261225T070500Z
-DTEND:20261225T070600Z
-SUMMARY:🕌 Zawaal — Pune
-DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261225-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261225T123600Z
-DTEND:20261225T123700Z
-SUMMARY:🕌 Maghrib — Pune
-DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261225-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261225T190500Z
-DTEND:20261225T190600Z
-SUMMARY:🕌 Nisful Layl — Pune
-DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
- thub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261226-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261226T001800Z
-DTEND:20261226T001900Z
-SUMMARY:🕌 Sihori — Pune
-DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261226-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261226T005800Z
-DTEND:20261226T005900Z
-SUMMARY:🕌 Fajr — Pune
-DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
- /hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261226-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261226T070600Z
-DTEND:20261226T070700Z
-SUMMARY:🕌 Zawaal — Pune
-DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261226-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261226T123600Z
-DTEND:20261226T123700Z
-SUMMARY:🕌 Maghrib — Pune
-DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261226-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261226T190600Z
-DTEND:20261226T190700Z
-SUMMARY:🕌 Nisful Layl — Pune
-DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
- thub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261227-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261227T001800Z
-DTEND:20261227T001900Z
-SUMMARY:🕌 Sihori — Pune
-DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261227-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261227T005800Z
-DTEND:20261227T005900Z
-SUMMARY:🕌 Fajr — Pune
-DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
- /hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261227-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261227T070600Z
-DTEND:20261227T070700Z
-SUMMARY:🕌 Zawaal — Pune
-DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261227-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261227T123700Z
-DTEND:20261227T123800Z
-SUMMARY:🕌 Maghrib — Pune
-DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261227-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261227T190600Z
-DTEND:20261227T190700Z
-SUMMARY:🕌 Nisful Layl — Pune
-DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
- thub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261228-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261228T001900Z
-DTEND:20261228T002000Z
-SUMMARY:🕌 Sihori — Pune
-DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261228-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261228T005900Z
-DTEND:20261228T010000Z
-SUMMARY:🕌 Fajr — Pune
-DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
- /hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261228-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261228T070700Z
-DTEND:20261228T070800Z
-SUMMARY:🕌 Zawaal — Pune
-DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261228-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261228T123800Z
-DTEND:20261228T123900Z
-SUMMARY:🕌 Maghrib — Pune
-DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261228-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261228T190700Z
-DTEND:20261228T190800Z
-SUMMARY:🕌 Nisful Layl — Pune
-DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
- thub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261229-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261229T001900Z
-DTEND:20261229T002000Z
-SUMMARY:🕌 Sihori — Pune
-DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261229-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261229T005900Z
-DTEND:20261229T010000Z
-SUMMARY:🕌 Fajr — Pune
-DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
- /hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261229-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261229T070700Z
-DTEND:20261229T070800Z
-SUMMARY:🕌 Zawaal — Pune
-DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261229-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261229T123800Z
-DTEND:20261229T123900Z
-SUMMARY:🕌 Maghrib — Pune
-DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261229-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261229T190700Z
-DTEND:20261229T190800Z
-SUMMARY:🕌 Nisful Layl — Pune
-DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
- thub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261230-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261230T002000Z
-DTEND:20261230T002100Z
-SUMMARY:🕌 Sihori — Pune
-DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261230-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261230T005900Z
-DTEND:20261230T010000Z
-SUMMARY:🕌 Fajr — Pune
-DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
- /hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261230-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261230T070800Z
-DTEND:20261230T070900Z
-SUMMARY:🕌 Zawaal — Pune
-DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261230-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261230T123900Z
-DTEND:20261230T124000Z
-SUMMARY:🕌 Maghrib — Pune
-DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261230-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261230T190800Z
-DTEND:20261230T190900Z
-SUMMARY:🕌 Nisful Layl — Pune
-DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
- thub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261231-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261231T002000Z
-DTEND:20261231T002100Z
-SUMMARY:🕌 Sihori — Pune
-DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261231-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261231T010000Z
-DTEND:20261231T010100Z
-SUMMARY:🕌 Fajr — Pune
-DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
- /hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261231-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261231T070800Z
-DTEND:20261231T070900Z
-SUMMARY:🕌 Zawaal — Pune
-DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
- io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261231-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261231T123900Z
-DTEND:20261231T124000Z
-SUMMARY:🕌 Maghrib — Pune
-DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-pune-20261231-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261231T190800Z
-DTEND:20261231T190900Z
-SUMMARY:🕌 Nisful Layl — Pune
-DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
- thub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:sal-pune-20270101-sih@murtaza0053.github.io
 DTSTAMP:20260101T000000Z
 DTSTART:20270101T002000Z
@@ -14637,6 +12157,2486 @@ UID:sal-pune-20270601-nis@murtaza0053.github.io
 DTSTAMP:20260101T000000Z
 DTSTART:20270601T190300Z
 DTEND:20270601T190400Z
+SUMMARY:🕌 Nisful Layl — Pune
+DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
+ thub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270602-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270601T231100Z
+DTEND:20270601T231200Z
+SUMMARY:🕌 Sihori — Pune
+DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270602-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270601T235000Z
+DTEND:20270601T235100Z
+SUMMARY:🕌 Fajr — Pune
+DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
+ /hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270602-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270602T070300Z
+DTEND:20270602T070400Z
+SUMMARY:🕌 Zawaal — Pune
+DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270602-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270602T133800Z
+DTEND:20270602T133900Z
+SUMMARY:🕌 Maghrib — Pune
+DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270602-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270602T190300Z
+DTEND:20270602T190400Z
+SUMMARY:🕌 Nisful Layl — Pune
+DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
+ thub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270603-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270602T231100Z
+DTEND:20270602T231200Z
+SUMMARY:🕌 Sihori — Pune
+DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270603-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270602T235000Z
+DTEND:20270602T235100Z
+SUMMARY:🕌 Fajr — Pune
+DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
+ /hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270603-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270603T070300Z
+DTEND:20270603T070400Z
+SUMMARY:🕌 Zawaal — Pune
+DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270603-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270603T133900Z
+DTEND:20270603T134000Z
+SUMMARY:🕌 Maghrib — Pune
+DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270603-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270603T190300Z
+DTEND:20270603T190400Z
+SUMMARY:🕌 Nisful Layl — Pune
+DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
+ thub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270604-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270603T231100Z
+DTEND:20270603T231200Z
+SUMMARY:🕌 Sihori — Pune
+DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270604-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270603T234900Z
+DTEND:20270603T235000Z
+SUMMARY:🕌 Fajr — Pune
+DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
+ /hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270604-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270604T070300Z
+DTEND:20270604T070400Z
+SUMMARY:🕌 Zawaal — Pune
+DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270604-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270604T133900Z
+DTEND:20270604T134000Z
+SUMMARY:🕌 Maghrib — Pune
+DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270604-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270604T190300Z
+DTEND:20270604T190400Z
+SUMMARY:🕌 Nisful Layl — Pune
+DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
+ thub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270605-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270604T231100Z
+DTEND:20270604T231200Z
+SUMMARY:🕌 Sihori — Pune
+DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270605-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270604T234900Z
+DTEND:20270604T235000Z
+SUMMARY:🕌 Fajr — Pune
+DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
+ /hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270605-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270605T070400Z
+DTEND:20270605T070500Z
+SUMMARY:🕌 Zawaal — Pune
+DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270605-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270605T134000Z
+DTEND:20270605T134100Z
+SUMMARY:🕌 Maghrib — Pune
+DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270605-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270605T190400Z
+DTEND:20270605T190500Z
+SUMMARY:🕌 Nisful Layl — Pune
+DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
+ thub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270606-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270605T231100Z
+DTEND:20270605T231200Z
+SUMMARY:🕌 Sihori — Pune
+DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270606-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270605T234900Z
+DTEND:20270605T235000Z
+SUMMARY:🕌 Fajr — Pune
+DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
+ /hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270606-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270606T070400Z
+DTEND:20270606T070500Z
+SUMMARY:🕌 Zawaal — Pune
+DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270606-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270606T134000Z
+DTEND:20270606T134100Z
+SUMMARY:🕌 Maghrib — Pune
+DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270606-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270606T190400Z
+DTEND:20270606T190500Z
+SUMMARY:🕌 Nisful Layl — Pune
+DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
+ thub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270607-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270606T231100Z
+DTEND:20270606T231200Z
+SUMMARY:🕌 Sihori — Pune
+DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270607-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270606T234900Z
+DTEND:20270606T235000Z
+SUMMARY:🕌 Fajr — Pune
+DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
+ /hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270607-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270607T070400Z
+DTEND:20270607T070500Z
+SUMMARY:🕌 Zawaal — Pune
+DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270607-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270607T134000Z
+DTEND:20270607T134100Z
+SUMMARY:🕌 Maghrib — Pune
+DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270607-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270607T190400Z
+DTEND:20270607T190500Z
+SUMMARY:🕌 Nisful Layl — Pune
+DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
+ thub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270608-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270607T231100Z
+DTEND:20270607T231200Z
+SUMMARY:🕌 Sihori — Pune
+DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270608-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270607T234900Z
+DTEND:20270607T235000Z
+SUMMARY:🕌 Fajr — Pune
+DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
+ /hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270608-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270608T070400Z
+DTEND:20270608T070500Z
+SUMMARY:🕌 Zawaal — Pune
+DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270608-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270608T134100Z
+DTEND:20270608T134200Z
+SUMMARY:🕌 Maghrib — Pune
+DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270608-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270608T190400Z
+DTEND:20270608T190500Z
+SUMMARY:🕌 Nisful Layl — Pune
+DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
+ thub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270609-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270608T231100Z
+DTEND:20270608T231200Z
+SUMMARY:🕌 Sihori — Pune
+DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270609-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270608T234900Z
+DTEND:20270608T235000Z
+SUMMARY:🕌 Fajr — Pune
+DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
+ /hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270609-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270609T070400Z
+DTEND:20270609T070500Z
+SUMMARY:🕌 Zawaal — Pune
+DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270609-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270609T134100Z
+DTEND:20270609T134200Z
+SUMMARY:🕌 Maghrib — Pune
+DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270609-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270609T190400Z
+DTEND:20270609T190500Z
+SUMMARY:🕌 Nisful Layl — Pune
+DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
+ thub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270610-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270609T231100Z
+DTEND:20270609T231200Z
+SUMMARY:🕌 Sihori — Pune
+DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270610-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270609T235000Z
+DTEND:20270609T235100Z
+SUMMARY:🕌 Fajr — Pune
+DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
+ /hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270610-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270610T070500Z
+DTEND:20270610T070600Z
+SUMMARY:🕌 Zawaal — Pune
+DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270610-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270610T134100Z
+DTEND:20270610T134200Z
+SUMMARY:🕌 Maghrib — Pune
+DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270610-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270610T190500Z
+DTEND:20270610T190600Z
+SUMMARY:🕌 Nisful Layl — Pune
+DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
+ thub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270611-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270610T231100Z
+DTEND:20270610T231200Z
+SUMMARY:🕌 Sihori — Pune
+DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270611-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270610T235000Z
+DTEND:20270610T235100Z
+SUMMARY:🕌 Fajr — Pune
+DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
+ /hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270611-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270611T070500Z
+DTEND:20270611T070600Z
+SUMMARY:🕌 Zawaal — Pune
+DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270611-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270611T134200Z
+DTEND:20270611T134300Z
+SUMMARY:🕌 Maghrib — Pune
+DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270611-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270611T190500Z
+DTEND:20270611T190600Z
+SUMMARY:🕌 Nisful Layl — Pune
+DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
+ thub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270612-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270611T231100Z
+DTEND:20270611T231200Z
+SUMMARY:🕌 Sihori — Pune
+DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270612-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270611T235000Z
+DTEND:20270611T235100Z
+SUMMARY:🕌 Fajr — Pune
+DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
+ /hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270612-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270612T070500Z
+DTEND:20270612T070600Z
+SUMMARY:🕌 Zawaal — Pune
+DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270612-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270612T134200Z
+DTEND:20270612T134300Z
+SUMMARY:🕌 Maghrib — Pune
+DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270612-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270612T190500Z
+DTEND:20270612T190600Z
+SUMMARY:🕌 Nisful Layl — Pune
+DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
+ thub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270613-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270612T231100Z
+DTEND:20270612T231200Z
+SUMMARY:🕌 Sihori — Pune
+DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270613-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270612T235000Z
+DTEND:20270612T235100Z
+SUMMARY:🕌 Fajr — Pune
+DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
+ /hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270613-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270613T070500Z
+DTEND:20270613T070600Z
+SUMMARY:🕌 Zawaal — Pune
+DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270613-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270613T134200Z
+DTEND:20270613T134300Z
+SUMMARY:🕌 Maghrib — Pune
+DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270613-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270613T190500Z
+DTEND:20270613T190600Z
+SUMMARY:🕌 Nisful Layl — Pune
+DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
+ thub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270614-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270613T231100Z
+DTEND:20270613T231200Z
+SUMMARY:🕌 Sihori — Pune
+DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270614-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270613T235000Z
+DTEND:20270613T235100Z
+SUMMARY:🕌 Fajr — Pune
+DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
+ /hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270614-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270614T070500Z
+DTEND:20270614T070600Z
+SUMMARY:🕌 Zawaal — Pune
+DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270614-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270614T134200Z
+DTEND:20270614T134300Z
+SUMMARY:🕌 Maghrib — Pune
+DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270614-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270614T190500Z
+DTEND:20270614T190600Z
+SUMMARY:🕌 Nisful Layl — Pune
+DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
+ thub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270615-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270614T231100Z
+DTEND:20270614T231200Z
+SUMMARY:🕌 Sihori — Pune
+DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270615-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270614T235000Z
+DTEND:20270614T235100Z
+SUMMARY:🕌 Fajr — Pune
+DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
+ /hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270615-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270615T070600Z
+DTEND:20270615T070700Z
+SUMMARY:🕌 Zawaal — Pune
+DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270615-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270615T134300Z
+DTEND:20270615T134400Z
+SUMMARY:🕌 Maghrib — Pune
+DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270615-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270615T190600Z
+DTEND:20270615T190700Z
+SUMMARY:🕌 Nisful Layl — Pune
+DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
+ thub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270616-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270615T231200Z
+DTEND:20270615T231300Z
+SUMMARY:🕌 Sihori — Pune
+DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270616-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270615T235000Z
+DTEND:20270615T235100Z
+SUMMARY:🕌 Fajr — Pune
+DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
+ /hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270616-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270616T070600Z
+DTEND:20270616T070700Z
+SUMMARY:🕌 Zawaal — Pune
+DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270616-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270616T134300Z
+DTEND:20270616T134400Z
+SUMMARY:🕌 Maghrib — Pune
+DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270616-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270616T190600Z
+DTEND:20270616T190700Z
+SUMMARY:🕌 Nisful Layl — Pune
+DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
+ thub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270617-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270616T231200Z
+DTEND:20270616T231300Z
+SUMMARY:🕌 Sihori — Pune
+DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270617-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270616T235000Z
+DTEND:20270616T235100Z
+SUMMARY:🕌 Fajr — Pune
+DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
+ /hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270617-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270617T070600Z
+DTEND:20270617T070700Z
+SUMMARY:🕌 Zawaal — Pune
+DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270617-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270617T134300Z
+DTEND:20270617T134400Z
+SUMMARY:🕌 Maghrib — Pune
+DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270617-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270617T190600Z
+DTEND:20270617T190700Z
+SUMMARY:🕌 Nisful Layl — Pune
+DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
+ thub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270618-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270617T231200Z
+DTEND:20270617T231300Z
+SUMMARY:🕌 Sihori — Pune
+DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270618-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270617T235000Z
+DTEND:20270617T235100Z
+SUMMARY:🕌 Fajr — Pune
+DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
+ /hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270618-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270618T070600Z
+DTEND:20270618T070700Z
+SUMMARY:🕌 Zawaal — Pune
+DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270618-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270618T134400Z
+DTEND:20270618T134500Z
+SUMMARY:🕌 Maghrib — Pune
+DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270618-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270618T190600Z
+DTEND:20270618T190700Z
+SUMMARY:🕌 Nisful Layl — Pune
+DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
+ thub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270619-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270618T231200Z
+DTEND:20270618T231300Z
+SUMMARY:🕌 Sihori — Pune
+DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270619-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270618T235100Z
+DTEND:20270618T235200Z
+SUMMARY:🕌 Fajr — Pune
+DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
+ /hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270619-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270619T070600Z
+DTEND:20270619T070700Z
+SUMMARY:🕌 Zawaal — Pune
+DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270619-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270619T134400Z
+DTEND:20270619T134500Z
+SUMMARY:🕌 Maghrib — Pune
+DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270619-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270619T190600Z
+DTEND:20270619T190700Z
+SUMMARY:🕌 Nisful Layl — Pune
+DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
+ thub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270620-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270619T231200Z
+DTEND:20270619T231300Z
+SUMMARY:🕌 Sihori — Pune
+DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270620-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270619T235100Z
+DTEND:20270619T235200Z
+SUMMARY:🕌 Fajr — Pune
+DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
+ /hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270620-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270620T070700Z
+DTEND:20270620T070800Z
+SUMMARY:🕌 Zawaal — Pune
+DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270620-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270620T134400Z
+DTEND:20270620T134500Z
+SUMMARY:🕌 Maghrib — Pune
+DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270620-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270620T190700Z
+DTEND:20270620T190800Z
+SUMMARY:🕌 Nisful Layl — Pune
+DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
+ thub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270621-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270620T231300Z
+DTEND:20270620T231400Z
+SUMMARY:🕌 Sihori — Pune
+DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270621-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270620T235100Z
+DTEND:20270620T235200Z
+SUMMARY:🕌 Fajr — Pune
+DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
+ /hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270621-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270621T070700Z
+DTEND:20270621T070800Z
+SUMMARY:🕌 Zawaal — Pune
+DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270621-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270621T134400Z
+DTEND:20270621T134500Z
+SUMMARY:🕌 Maghrib — Pune
+DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270621-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270621T190700Z
+DTEND:20270621T190800Z
+SUMMARY:🕌 Nisful Layl — Pune
+DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
+ thub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270622-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270621T231300Z
+DTEND:20270621T231400Z
+SUMMARY:🕌 Sihori — Pune
+DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270622-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270621T235100Z
+DTEND:20270621T235200Z
+SUMMARY:🕌 Fajr — Pune
+DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
+ /hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270622-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270622T070700Z
+DTEND:20270622T070800Z
+SUMMARY:🕌 Zawaal — Pune
+DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270622-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270622T134400Z
+DTEND:20270622T134500Z
+SUMMARY:🕌 Maghrib — Pune
+DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270622-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270622T190700Z
+DTEND:20270622T190800Z
+SUMMARY:🕌 Nisful Layl — Pune
+DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
+ thub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270623-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270622T231300Z
+DTEND:20270622T231400Z
+SUMMARY:🕌 Sihori — Pune
+DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270623-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270622T235200Z
+DTEND:20270622T235300Z
+SUMMARY:🕌 Fajr — Pune
+DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
+ /hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270623-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270623T070700Z
+DTEND:20270623T070800Z
+SUMMARY:🕌 Zawaal — Pune
+DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270623-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270623T134500Z
+DTEND:20270623T134600Z
+SUMMARY:🕌 Maghrib — Pune
+DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270623-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270623T190700Z
+DTEND:20270623T190800Z
+SUMMARY:🕌 Nisful Layl — Pune
+DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
+ thub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270624-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270623T231300Z
+DTEND:20270623T231400Z
+SUMMARY:🕌 Sihori — Pune
+DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270624-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270623T235200Z
+DTEND:20270623T235300Z
+SUMMARY:🕌 Fajr — Pune
+DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
+ /hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270624-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270624T070800Z
+DTEND:20270624T070900Z
+SUMMARY:🕌 Zawaal — Pune
+DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270624-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270624T134500Z
+DTEND:20270624T134600Z
+SUMMARY:🕌 Maghrib — Pune
+DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270624-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270624T190800Z
+DTEND:20270624T190900Z
+SUMMARY:🕌 Nisful Layl — Pune
+DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
+ thub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270625-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270624T231400Z
+DTEND:20270624T231500Z
+SUMMARY:🕌 Sihori — Pune
+DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270625-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270624T235200Z
+DTEND:20270624T235300Z
+SUMMARY:🕌 Fajr — Pune
+DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
+ /hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270625-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270625T070800Z
+DTEND:20270625T070900Z
+SUMMARY:🕌 Zawaal — Pune
+DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270625-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270625T134500Z
+DTEND:20270625T134600Z
+SUMMARY:🕌 Maghrib — Pune
+DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270625-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270625T190800Z
+DTEND:20270625T190900Z
+SUMMARY:🕌 Nisful Layl — Pune
+DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
+ thub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270626-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270625T231400Z
+DTEND:20270625T231500Z
+SUMMARY:🕌 Sihori — Pune
+DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270626-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270625T235200Z
+DTEND:20270625T235300Z
+SUMMARY:🕌 Fajr — Pune
+DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
+ /hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270626-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270626T070800Z
+DTEND:20270626T070900Z
+SUMMARY:🕌 Zawaal — Pune
+DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270626-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270626T134500Z
+DTEND:20270626T134600Z
+SUMMARY:🕌 Maghrib — Pune
+DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270626-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270626T190800Z
+DTEND:20270626T190900Z
+SUMMARY:🕌 Nisful Layl — Pune
+DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
+ thub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270627-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270626T231400Z
+DTEND:20270626T231500Z
+SUMMARY:🕌 Sihori — Pune
+DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270627-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270626T235300Z
+DTEND:20270626T235400Z
+SUMMARY:🕌 Fajr — Pune
+DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
+ /hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270627-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270627T070800Z
+DTEND:20270627T070900Z
+SUMMARY:🕌 Zawaal — Pune
+DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270627-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270627T134500Z
+DTEND:20270627T134600Z
+SUMMARY:🕌 Maghrib — Pune
+DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270627-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270627T190800Z
+DTEND:20270627T190900Z
+SUMMARY:🕌 Nisful Layl — Pune
+DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
+ thub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270628-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270627T231400Z
+DTEND:20270627T231500Z
+SUMMARY:🕌 Sihori — Pune
+DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270628-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270627T235300Z
+DTEND:20270627T235400Z
+SUMMARY:🕌 Fajr — Pune
+DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
+ /hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270628-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270628T070800Z
+DTEND:20270628T070900Z
+SUMMARY:🕌 Zawaal — Pune
+DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270628-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270628T134500Z
+DTEND:20270628T134600Z
+SUMMARY:🕌 Maghrib — Pune
+DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270628-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270628T190800Z
+DTEND:20270628T190900Z
+SUMMARY:🕌 Nisful Layl — Pune
+DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
+ thub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270629-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270628T231500Z
+DTEND:20270628T231600Z
+SUMMARY:🕌 Sihori — Pune
+DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270629-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270628T235300Z
+DTEND:20270628T235400Z
+SUMMARY:🕌 Fajr — Pune
+DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
+ /hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270629-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270629T070900Z
+DTEND:20270629T071000Z
+SUMMARY:🕌 Zawaal — Pune
+DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270629-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270629T134600Z
+DTEND:20270629T134700Z
+SUMMARY:🕌 Maghrib — Pune
+DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270629-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270629T190900Z
+DTEND:20270629T191000Z
+SUMMARY:🕌 Nisful Layl — Pune
+DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
+ thub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270630-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270629T231500Z
+DTEND:20270629T231600Z
+SUMMARY:🕌 Sihori — Pune
+DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270630-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270629T235400Z
+DTEND:20270629T235500Z
+SUMMARY:🕌 Fajr — Pune
+DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
+ /hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270630-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270630T070900Z
+DTEND:20270630T071000Z
+SUMMARY:🕌 Zawaal — Pune
+DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270630-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270630T134600Z
+DTEND:20270630T134700Z
+SUMMARY:🕌 Maghrib — Pune
+DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270630-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270630T190900Z
+DTEND:20270630T191000Z
+SUMMARY:🕌 Nisful Layl — Pune
+DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
+ thub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270701-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270630T231500Z
+DTEND:20270630T231600Z
+SUMMARY:🕌 Sihori — Pune
+DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270701-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270630T235400Z
+DTEND:20270630T235500Z
+SUMMARY:🕌 Fajr — Pune
+DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
+ /hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270701-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270701T070900Z
+DTEND:20270701T071000Z
+SUMMARY:🕌 Zawaal — Pune
+DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270701-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270701T134600Z
+DTEND:20270701T134700Z
+SUMMARY:🕌 Maghrib — Pune
+DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270701-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270701T190900Z
+DTEND:20270701T191000Z
+SUMMARY:🕌 Nisful Layl — Pune
+DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
+ thub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270702-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270701T231600Z
+DTEND:20270701T231700Z
+SUMMARY:🕌 Sihori — Pune
+DESCRIPTION:Sihori time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270702-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270701T235400Z
+DTEND:20270701T235500Z
+SUMMARY:🕌 Fajr — Pune
+DESCRIPTION:Fajr time for Pune (approximate). https://murtaza0053.github.io
+ /hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270702-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270702T070900Z
+DTEND:20270702T071000Z
+SUMMARY:🕌 Zawaal — Pune
+DESCRIPTION:Zawaal time for Pune (approximate). https://murtaza0053.github.
+ io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270702-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270702T134600Z
+DTEND:20270702T134700Z
+SUMMARY:🕌 Maghrib — Pune
+DESCRIPTION:Maghrib time for Pune (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-pune-20270702-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270702T190900Z
+DTEND:20270702T191000Z
 SUMMARY:🕌 Nisful Layl — Pune
 DESCRIPTION:Nisful Layl time for Pune (approximate). https://murtaza0053.gi
  thub.io/hijri-calendar/#sl

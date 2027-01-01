@@ -9,2486 +9,6 @@ X-WR-CALDESC:Sihori, Fajr, Zawaal, Maghrib and Nisful Layl alerts for Delhi
 REFRESH-INTERVAL;VALUE=DURATION:P7D
 X-PUBLISHED-TTL:P7D
 BEGIN:VEVENT
-UID:sal-delhi-20261201-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261201T001000Z
-DTEND:20261201T001100Z
-SUMMARY:🕌 Sihori — Delhi
-DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261201-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261201T004700Z
-DTEND:20261201T004800Z
-SUMMARY:🕌 Fajr — Delhi
-DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
- o/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261201-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261201T064100Z
-DTEND:20261201T064200Z
-SUMMARY:🕌 Zawaal — Delhi
-DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261201-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261201T115400Z
-DTEND:20261201T115500Z
-SUMMARY:🕌 Maghrib — Delhi
-DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261201-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261201T184100Z
-DTEND:20261201T184200Z
-SUMMARY:🕌 Nisful Layl — Delhi
-DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
- ithub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261202-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261202T001100Z
-DTEND:20261202T001200Z
-SUMMARY:🕌 Sihori — Delhi
-DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261202-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261202T004800Z
-DTEND:20261202T004900Z
-SUMMARY:🕌 Fajr — Delhi
-DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
- o/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261202-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261202T064100Z
-DTEND:20261202T064200Z
-SUMMARY:🕌 Zawaal — Delhi
-DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261202-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261202T115400Z
-DTEND:20261202T115500Z
-SUMMARY:🕌 Maghrib — Delhi
-DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261202-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261202T184100Z
-DTEND:20261202T184200Z
-SUMMARY:🕌 Nisful Layl — Delhi
-DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
- ithub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261203-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261203T001200Z
-DTEND:20261203T001300Z
-SUMMARY:🕌 Sihori — Delhi
-DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261203-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261203T004800Z
-DTEND:20261203T004900Z
-SUMMARY:🕌 Fajr — Delhi
-DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
- o/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261203-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261203T064200Z
-DTEND:20261203T064300Z
-SUMMARY:🕌 Zawaal — Delhi
-DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261203-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261203T115400Z
-DTEND:20261203T115500Z
-SUMMARY:🕌 Maghrib — Delhi
-DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261203-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261203T184200Z
-DTEND:20261203T184300Z
-SUMMARY:🕌 Nisful Layl — Delhi
-DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
- ithub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261204-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261204T001200Z
-DTEND:20261204T001300Z
-SUMMARY:🕌 Sihori — Delhi
-DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261204-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261204T004900Z
-DTEND:20261204T005000Z
-SUMMARY:🕌 Fajr — Delhi
-DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
- o/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261204-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261204T064200Z
-DTEND:20261204T064300Z
-SUMMARY:🕌 Zawaal — Delhi
-DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261204-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261204T115500Z
-DTEND:20261204T115600Z
-SUMMARY:🕌 Maghrib — Delhi
-DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261204-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261204T184200Z
-DTEND:20261204T184300Z
-SUMMARY:🕌 Nisful Layl — Delhi
-DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
- ithub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261205-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261205T001300Z
-DTEND:20261205T001400Z
-SUMMARY:🕌 Sihori — Delhi
-DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261205-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261205T005000Z
-DTEND:20261205T005100Z
-SUMMARY:🕌 Fajr — Delhi
-DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
- o/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261205-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261205T064200Z
-DTEND:20261205T064300Z
-SUMMARY:🕌 Zawaal — Delhi
-DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261205-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261205T115500Z
-DTEND:20261205T115600Z
-SUMMARY:🕌 Maghrib — Delhi
-DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261205-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261205T184200Z
-DTEND:20261205T184300Z
-SUMMARY:🕌 Nisful Layl — Delhi
-DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
- ithub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261206-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261206T001400Z
-DTEND:20261206T001500Z
-SUMMARY:🕌 Sihori — Delhi
-DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261206-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261206T005100Z
-DTEND:20261206T005200Z
-SUMMARY:🕌 Fajr — Delhi
-DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
- o/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261206-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261206T064300Z
-DTEND:20261206T064400Z
-SUMMARY:🕌 Zawaal — Delhi
-DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261206-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261206T115500Z
-DTEND:20261206T115600Z
-SUMMARY:🕌 Maghrib — Delhi
-DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261206-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261206T184300Z
-DTEND:20261206T184400Z
-SUMMARY:🕌 Nisful Layl — Delhi
-DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
- ithub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261207-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261207T001500Z
-DTEND:20261207T001600Z
-SUMMARY:🕌 Sihori — Delhi
-DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261207-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261207T005100Z
-DTEND:20261207T005200Z
-SUMMARY:🕌 Fajr — Delhi
-DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
- o/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261207-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261207T064300Z
-DTEND:20261207T064400Z
-SUMMARY:🕌 Zawaal — Delhi
-DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261207-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261207T115500Z
-DTEND:20261207T115600Z
-SUMMARY:🕌 Maghrib — Delhi
-DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261207-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261207T184300Z
-DTEND:20261207T184400Z
-SUMMARY:🕌 Nisful Layl — Delhi
-DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
- ithub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261208-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261208T001500Z
-DTEND:20261208T001600Z
-SUMMARY:🕌 Sihori — Delhi
-DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261208-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261208T005200Z
-DTEND:20261208T005300Z
-SUMMARY:🕌 Fajr — Delhi
-DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
- o/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261208-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261208T064400Z
-DTEND:20261208T064500Z
-SUMMARY:🕌 Zawaal — Delhi
-DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261208-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261208T115500Z
-DTEND:20261208T115600Z
-SUMMARY:🕌 Maghrib — Delhi
-DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261208-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261208T184400Z
-DTEND:20261208T184500Z
-SUMMARY:🕌 Nisful Layl — Delhi
-DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
- ithub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261209-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261209T001600Z
-DTEND:20261209T001700Z
-SUMMARY:🕌 Sihori — Delhi
-DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261209-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261209T005300Z
-DTEND:20261209T005400Z
-SUMMARY:🕌 Fajr — Delhi
-DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
- o/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261209-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261209T064400Z
-DTEND:20261209T064500Z
-SUMMARY:🕌 Zawaal — Delhi
-DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261209-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261209T115500Z
-DTEND:20261209T115600Z
-SUMMARY:🕌 Maghrib — Delhi
-DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261209-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261209T184400Z
-DTEND:20261209T184500Z
-SUMMARY:🕌 Nisful Layl — Delhi
-DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
- ithub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261210-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261210T001700Z
-DTEND:20261210T001800Z
-SUMMARY:🕌 Sihori — Delhi
-DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261210-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261210T005300Z
-DTEND:20261210T005400Z
-SUMMARY:🕌 Fajr — Delhi
-DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
- o/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261210-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261210T064500Z
-DTEND:20261210T064600Z
-SUMMARY:🕌 Zawaal — Delhi
-DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261210-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261210T115500Z
-DTEND:20261210T115600Z
-SUMMARY:🕌 Maghrib — Delhi
-DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261210-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261210T184500Z
-DTEND:20261210T184600Z
-SUMMARY:🕌 Nisful Layl — Delhi
-DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
- ithub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261211-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261211T001700Z
-DTEND:20261211T001800Z
-SUMMARY:🕌 Sihori — Delhi
-DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261211-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261211T005400Z
-DTEND:20261211T005500Z
-SUMMARY:🕌 Fajr — Delhi
-DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
- o/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261211-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261211T064500Z
-DTEND:20261211T064600Z
-SUMMARY:🕌 Zawaal — Delhi
-DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261211-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261211T115600Z
-DTEND:20261211T115700Z
-SUMMARY:🕌 Maghrib — Delhi
-DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261211-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261211T184500Z
-DTEND:20261211T184600Z
-SUMMARY:🕌 Nisful Layl — Delhi
-DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
- ithub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261212-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261212T001800Z
-DTEND:20261212T001900Z
-SUMMARY:🕌 Sihori — Delhi
-DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261212-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261212T005400Z
-DTEND:20261212T005500Z
-SUMMARY:🕌 Fajr — Delhi
-DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
- o/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261212-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261212T064500Z
-DTEND:20261212T064600Z
-SUMMARY:🕌 Zawaal — Delhi
-DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261212-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261212T115600Z
-DTEND:20261212T115700Z
-SUMMARY:🕌 Maghrib — Delhi
-DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261212-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261212T184500Z
-DTEND:20261212T184600Z
-SUMMARY:🕌 Nisful Layl — Delhi
-DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
- ithub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261213-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261213T001900Z
-DTEND:20261213T002000Z
-SUMMARY:🕌 Sihori — Delhi
-DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261213-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261213T005500Z
-DTEND:20261213T005600Z
-SUMMARY:🕌 Fajr — Delhi
-DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
- o/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261213-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261213T064600Z
-DTEND:20261213T064700Z
-SUMMARY:🕌 Zawaal — Delhi
-DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261213-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261213T115600Z
-DTEND:20261213T115700Z
-SUMMARY:🕌 Maghrib — Delhi
-DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261213-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261213T184600Z
-DTEND:20261213T184700Z
-SUMMARY:🕌 Nisful Layl — Delhi
-DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
- ithub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261214-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261214T001900Z
-DTEND:20261214T002000Z
-SUMMARY:🕌 Sihori — Delhi
-DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261214-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261214T005600Z
-DTEND:20261214T005700Z
-SUMMARY:🕌 Fajr — Delhi
-DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
- o/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261214-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261214T064600Z
-DTEND:20261214T064700Z
-SUMMARY:🕌 Zawaal — Delhi
-DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261214-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261214T115700Z
-DTEND:20261214T115800Z
-SUMMARY:🕌 Maghrib — Delhi
-DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261214-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261214T184600Z
-DTEND:20261214T184700Z
-SUMMARY:🕌 Nisful Layl — Delhi
-DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
- ithub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261215-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261215T002000Z
-DTEND:20261215T002100Z
-SUMMARY:🕌 Sihori — Delhi
-DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261215-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261215T005600Z
-DTEND:20261215T005700Z
-SUMMARY:🕌 Fajr — Delhi
-DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
- o/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261215-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261215T064700Z
-DTEND:20261215T064800Z
-SUMMARY:🕌 Zawaal — Delhi
-DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261215-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261215T115700Z
-DTEND:20261215T115800Z
-SUMMARY:🕌 Maghrib — Delhi
-DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261215-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261215T184700Z
-DTEND:20261215T184800Z
-SUMMARY:🕌 Nisful Layl — Delhi
-DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
- ithub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261216-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261216T002100Z
-DTEND:20261216T002200Z
-SUMMARY:🕌 Sihori — Delhi
-DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261216-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261216T005700Z
-DTEND:20261216T005800Z
-SUMMARY:🕌 Fajr — Delhi
-DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
- o/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261216-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261216T064700Z
-DTEND:20261216T064800Z
-SUMMARY:🕌 Zawaal — Delhi
-DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261216-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261216T115700Z
-DTEND:20261216T115800Z
-SUMMARY:🕌 Maghrib — Delhi
-DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261216-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261216T184700Z
-DTEND:20261216T184800Z
-SUMMARY:🕌 Nisful Layl — Delhi
-DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
- ithub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261217-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261217T002100Z
-DTEND:20261217T002200Z
-SUMMARY:🕌 Sihori — Delhi
-DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261217-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261217T005700Z
-DTEND:20261217T005800Z
-SUMMARY:🕌 Fajr — Delhi
-DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
- o/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261217-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261217T064800Z
-DTEND:20261217T064900Z
-SUMMARY:🕌 Zawaal — Delhi
-DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261217-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261217T115800Z
-DTEND:20261217T115900Z
-SUMMARY:🕌 Maghrib — Delhi
-DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261217-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261217T184800Z
-DTEND:20261217T184900Z
-SUMMARY:🕌 Nisful Layl — Delhi
-DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
- ithub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261218-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261218T002200Z
-DTEND:20261218T002300Z
-SUMMARY:🕌 Sihori — Delhi
-DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261218-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261218T005800Z
-DTEND:20261218T005900Z
-SUMMARY:🕌 Fajr — Delhi
-DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
- o/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261218-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261218T064800Z
-DTEND:20261218T064900Z
-SUMMARY:🕌 Zawaal — Delhi
-DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261218-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261218T115800Z
-DTEND:20261218T115900Z
-SUMMARY:🕌 Maghrib — Delhi
-DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261218-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261218T184800Z
-DTEND:20261218T184900Z
-SUMMARY:🕌 Nisful Layl — Delhi
-DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
- ithub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261219-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261219T002200Z
-DTEND:20261219T002300Z
-SUMMARY:🕌 Sihori — Delhi
-DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261219-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261219T005900Z
-DTEND:20261219T010000Z
-SUMMARY:🕌 Fajr — Delhi
-DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
- o/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261219-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261219T064900Z
-DTEND:20261219T065000Z
-SUMMARY:🕌 Zawaal — Delhi
-DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261219-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261219T115900Z
-DTEND:20261219T120000Z
-SUMMARY:🕌 Maghrib — Delhi
-DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261219-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261219T184900Z
-DTEND:20261219T185000Z
-SUMMARY:🕌 Nisful Layl — Delhi
-DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
- ithub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261220-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261220T002300Z
-DTEND:20261220T002400Z
-SUMMARY:🕌 Sihori — Delhi
-DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261220-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261220T005900Z
-DTEND:20261220T010000Z
-SUMMARY:🕌 Fajr — Delhi
-DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
- o/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261220-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261220T064900Z
-DTEND:20261220T065000Z
-SUMMARY:🕌 Zawaal — Delhi
-DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261220-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261220T115900Z
-DTEND:20261220T120000Z
-SUMMARY:🕌 Maghrib — Delhi
-DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261220-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261220T184900Z
-DTEND:20261220T185000Z
-SUMMARY:🕌 Nisful Layl — Delhi
-DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
- ithub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261221-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261221T002300Z
-DTEND:20261221T002400Z
-SUMMARY:🕌 Sihori — Delhi
-DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261221-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261221T010000Z
-DTEND:20261221T010100Z
-SUMMARY:🕌 Fajr — Delhi
-DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
- o/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261221-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261221T065000Z
-DTEND:20261221T065100Z
-SUMMARY:🕌 Zawaal — Delhi
-DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261221-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261221T120000Z
-DTEND:20261221T120100Z
-SUMMARY:🕌 Maghrib — Delhi
-DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261221-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261221T185000Z
-DTEND:20261221T185100Z
-SUMMARY:🕌 Nisful Layl — Delhi
-DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
- ithub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261222-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261222T002400Z
-DTEND:20261222T002500Z
-SUMMARY:🕌 Sihori — Delhi
-DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261222-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261222T010000Z
-DTEND:20261222T010100Z
-SUMMARY:🕌 Fajr — Delhi
-DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
- o/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261222-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261222T065000Z
-DTEND:20261222T065100Z
-SUMMARY:🕌 Zawaal — Delhi
-DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261222-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261222T120000Z
-DTEND:20261222T120100Z
-SUMMARY:🕌 Maghrib — Delhi
-DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261222-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261222T185000Z
-DTEND:20261222T185100Z
-SUMMARY:🕌 Nisful Layl — Delhi
-DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
- ithub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261223-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261223T002400Z
-DTEND:20261223T002500Z
-SUMMARY:🕌 Sihori — Delhi
-DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261223-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261223T010100Z
-DTEND:20261223T010200Z
-SUMMARY:🕌 Fajr — Delhi
-DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
- o/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261223-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261223T065100Z
-DTEND:20261223T065200Z
-SUMMARY:🕌 Zawaal — Delhi
-DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261223-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261223T120100Z
-DTEND:20261223T120200Z
-SUMMARY:🕌 Maghrib — Delhi
-DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261223-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261223T185100Z
-DTEND:20261223T185200Z
-SUMMARY:🕌 Nisful Layl — Delhi
-DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
- ithub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261224-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261224T002500Z
-DTEND:20261224T002600Z
-SUMMARY:🕌 Sihori — Delhi
-DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261224-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261224T010100Z
-DTEND:20261224T010200Z
-SUMMARY:🕌 Fajr — Delhi
-DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
- o/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261224-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261224T065100Z
-DTEND:20261224T065200Z
-SUMMARY:🕌 Zawaal — Delhi
-DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261224-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261224T120100Z
-DTEND:20261224T120200Z
-SUMMARY:🕌 Maghrib — Delhi
-DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261224-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261224T185100Z
-DTEND:20261224T185200Z
-SUMMARY:🕌 Nisful Layl — Delhi
-DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
- ithub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261225-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261225T002500Z
-DTEND:20261225T002600Z
-SUMMARY:🕌 Sihori — Delhi
-DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261225-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261225T010100Z
-DTEND:20261225T010200Z
-SUMMARY:🕌 Fajr — Delhi
-DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
- o/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261225-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261225T065200Z
-DTEND:20261225T065300Z
-SUMMARY:🕌 Zawaal — Delhi
-DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261225-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261225T120200Z
-DTEND:20261225T120300Z
-SUMMARY:🕌 Maghrib — Delhi
-DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261225-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261225T185200Z
-DTEND:20261225T185300Z
-SUMMARY:🕌 Nisful Layl — Delhi
-DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
- ithub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261226-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261226T002500Z
-DTEND:20261226T002600Z
-SUMMARY:🕌 Sihori — Delhi
-DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261226-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261226T010200Z
-DTEND:20261226T010300Z
-SUMMARY:🕌 Fajr — Delhi
-DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
- o/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261226-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261226T065200Z
-DTEND:20261226T065300Z
-SUMMARY:🕌 Zawaal — Delhi
-DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261226-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261226T120200Z
-DTEND:20261226T120300Z
-SUMMARY:🕌 Maghrib — Delhi
-DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261226-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261226T185200Z
-DTEND:20261226T185300Z
-SUMMARY:🕌 Nisful Layl — Delhi
-DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
- ithub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261227-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261227T002600Z
-DTEND:20261227T002700Z
-SUMMARY:🕌 Sihori — Delhi
-DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261227-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261227T010200Z
-DTEND:20261227T010300Z
-SUMMARY:🕌 Fajr — Delhi
-DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
- o/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261227-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261227T065300Z
-DTEND:20261227T065400Z
-SUMMARY:🕌 Zawaal — Delhi
-DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261227-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261227T120300Z
-DTEND:20261227T120400Z
-SUMMARY:🕌 Maghrib — Delhi
-DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261227-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261227T185300Z
-DTEND:20261227T185400Z
-SUMMARY:🕌 Nisful Layl — Delhi
-DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
- ithub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261228-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261228T002600Z
-DTEND:20261228T002700Z
-SUMMARY:🕌 Sihori — Delhi
-DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261228-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261228T010300Z
-DTEND:20261228T010400Z
-SUMMARY:🕌 Fajr — Delhi
-DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
- o/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261228-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261228T065300Z
-DTEND:20261228T065400Z
-SUMMARY:🕌 Zawaal — Delhi
-DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261228-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261228T120300Z
-DTEND:20261228T120400Z
-SUMMARY:🕌 Maghrib — Delhi
-DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261228-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261228T185300Z
-DTEND:20261228T185400Z
-SUMMARY:🕌 Nisful Layl — Delhi
-DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
- ithub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261229-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261229T002700Z
-DTEND:20261229T002800Z
-SUMMARY:🕌 Sihori — Delhi
-DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261229-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261229T010300Z
-DTEND:20261229T010400Z
-SUMMARY:🕌 Fajr — Delhi
-DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
- o/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261229-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261229T065400Z
-DTEND:20261229T065500Z
-SUMMARY:🕌 Zawaal — Delhi
-DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261229-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261229T120400Z
-DTEND:20261229T120500Z
-SUMMARY:🕌 Maghrib — Delhi
-DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261229-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261229T185400Z
-DTEND:20261229T185500Z
-SUMMARY:🕌 Nisful Layl — Delhi
-DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
- ithub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261230-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261230T002700Z
-DTEND:20261230T002800Z
-SUMMARY:🕌 Sihori — Delhi
-DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261230-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261230T010300Z
-DTEND:20261230T010400Z
-SUMMARY:🕌 Fajr — Delhi
-DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
- o/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261230-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261230T065400Z
-DTEND:20261230T065500Z
-SUMMARY:🕌 Zawaal — Delhi
-DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261230-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261230T120500Z
-DTEND:20261230T120600Z
-SUMMARY:🕌 Maghrib — Delhi
-DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261230-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261230T185400Z
-DTEND:20261230T185500Z
-SUMMARY:🕌 Nisful Layl — Delhi
-DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
- ithub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261231-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261231T002700Z
-DTEND:20261231T002800Z
-SUMMARY:🕌 Sihori — Delhi
-DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261231-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261231T010400Z
-DTEND:20261231T010500Z
-SUMMARY:🕌 Fajr — Delhi
-DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
- o/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261231-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261231T065500Z
-DTEND:20261231T065600Z
-SUMMARY:🕌 Zawaal — Delhi
-DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261231-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261231T120500Z
-DTEND:20261231T120600Z
-SUMMARY:🕌 Maghrib — Delhi
-DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
- b.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-delhi-20261231-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261231T185500Z
-DTEND:20261231T185600Z
-SUMMARY:🕌 Nisful Layl — Delhi
-DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
- ithub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:sal-delhi-20270101-sih@murtaza0053.github.io
 DTSTAMP:20260101T000000Z
 DTSTART:20270101T002700Z
@@ -14637,6 +12157,2486 @@ UID:sal-delhi-20270601-nis@murtaza0053.github.io
 DTSTAMP:20260101T000000Z
 DTSTART:20270601T185000Z
 DTEND:20270601T185100Z
+SUMMARY:🕌 Nisful Layl — Delhi
+DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
+ ithub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270602-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270601T223700Z
+DTEND:20270601T223800Z
+SUMMARY:🕌 Sihori — Delhi
+DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270602-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270601T231200Z
+DTEND:20270601T231300Z
+SUMMARY:🕌 Fajr — Delhi
+DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
+ o/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270602-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270602T065000Z
+DTEND:20270602T065100Z
+SUMMARY:🕌 Zawaal — Delhi
+DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270602-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270602T134600Z
+DTEND:20270602T134700Z
+SUMMARY:🕌 Maghrib — Delhi
+DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270602-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270602T185000Z
+DTEND:20270602T185100Z
+SUMMARY:🕌 Nisful Layl — Delhi
+DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
+ ithub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270603-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270602T223700Z
+DTEND:20270602T223800Z
+SUMMARY:🕌 Sihori — Delhi
+DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270603-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270602T231100Z
+DTEND:20270602T231200Z
+SUMMARY:🕌 Fajr — Delhi
+DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
+ o/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270603-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270603T065000Z
+DTEND:20270603T065100Z
+SUMMARY:🕌 Zawaal — Delhi
+DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270603-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270603T134600Z
+DTEND:20270603T134700Z
+SUMMARY:🕌 Maghrib — Delhi
+DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270603-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270603T185000Z
+DTEND:20270603T185100Z
+SUMMARY:🕌 Nisful Layl — Delhi
+DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
+ ithub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270604-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270603T223700Z
+DTEND:20270603T223800Z
+SUMMARY:🕌 Sihori — Delhi
+DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270604-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270603T231100Z
+DTEND:20270603T231200Z
+SUMMARY:🕌 Fajr — Delhi
+DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
+ o/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270604-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270604T065000Z
+DTEND:20270604T065100Z
+SUMMARY:🕌 Zawaal — Delhi
+DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270604-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270604T134600Z
+DTEND:20270604T134700Z
+SUMMARY:🕌 Maghrib — Delhi
+DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270604-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270604T185000Z
+DTEND:20270604T185100Z
+SUMMARY:🕌 Nisful Layl — Delhi
+DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
+ ithub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270605-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270604T223600Z
+DTEND:20270604T223700Z
+SUMMARY:🕌 Sihori — Delhi
+DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270605-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270604T231100Z
+DTEND:20270604T231200Z
+SUMMARY:🕌 Fajr — Delhi
+DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
+ o/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270605-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270605T065000Z
+DTEND:20270605T065100Z
+SUMMARY:🕌 Zawaal — Delhi
+DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270605-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270605T134700Z
+DTEND:20270605T134800Z
+SUMMARY:🕌 Maghrib — Delhi
+DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270605-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270605T185000Z
+DTEND:20270605T185100Z
+SUMMARY:🕌 Nisful Layl — Delhi
+DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
+ ithub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270606-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270605T223600Z
+DTEND:20270605T223700Z
+SUMMARY:🕌 Sihori — Delhi
+DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270606-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270605T231100Z
+DTEND:20270605T231200Z
+SUMMARY:🕌 Fajr — Delhi
+DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
+ o/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270606-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270606T065000Z
+DTEND:20270606T065100Z
+SUMMARY:🕌 Zawaal — Delhi
+DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270606-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270606T134700Z
+DTEND:20270606T134800Z
+SUMMARY:🕌 Maghrib — Delhi
+DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270606-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270606T185000Z
+DTEND:20270606T185100Z
+SUMMARY:🕌 Nisful Layl — Delhi
+DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
+ ithub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270607-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270606T223600Z
+DTEND:20270606T223700Z
+SUMMARY:🕌 Sihori — Delhi
+DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270607-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270606T231100Z
+DTEND:20270606T231200Z
+SUMMARY:🕌 Fajr — Delhi
+DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
+ o/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270607-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270607T065100Z
+DTEND:20270607T065200Z
+SUMMARY:🕌 Zawaal — Delhi
+DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270607-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270607T134800Z
+DTEND:20270607T134900Z
+SUMMARY:🕌 Maghrib — Delhi
+DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270607-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270607T185100Z
+DTEND:20270607T185200Z
+SUMMARY:🕌 Nisful Layl — Delhi
+DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
+ ithub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270608-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270607T223600Z
+DTEND:20270607T223700Z
+SUMMARY:🕌 Sihori — Delhi
+DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270608-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270607T231100Z
+DTEND:20270607T231200Z
+SUMMARY:🕌 Fajr — Delhi
+DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
+ o/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270608-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270608T065100Z
+DTEND:20270608T065200Z
+SUMMARY:🕌 Zawaal — Delhi
+DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270608-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270608T134800Z
+DTEND:20270608T134900Z
+SUMMARY:🕌 Maghrib — Delhi
+DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270608-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270608T185100Z
+DTEND:20270608T185200Z
+SUMMARY:🕌 Nisful Layl — Delhi
+DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
+ ithub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270609-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270608T223600Z
+DTEND:20270608T223700Z
+SUMMARY:🕌 Sihori — Delhi
+DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270609-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270608T231000Z
+DTEND:20270608T231100Z
+SUMMARY:🕌 Fajr — Delhi
+DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
+ o/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270609-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270609T065100Z
+DTEND:20270609T065200Z
+SUMMARY:🕌 Zawaal — Delhi
+DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270609-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270609T134900Z
+DTEND:20270609T135000Z
+SUMMARY:🕌 Maghrib — Delhi
+DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270609-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270609T185100Z
+DTEND:20270609T185200Z
+SUMMARY:🕌 Nisful Layl — Delhi
+DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
+ ithub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270610-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270609T223600Z
+DTEND:20270609T223700Z
+SUMMARY:🕌 Sihori — Delhi
+DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270610-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270609T231000Z
+DTEND:20270609T231100Z
+SUMMARY:🕌 Fajr — Delhi
+DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
+ o/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270610-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270610T065100Z
+DTEND:20270610T065200Z
+SUMMARY:🕌 Zawaal — Delhi
+DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270610-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270610T134900Z
+DTEND:20270610T135000Z
+SUMMARY:🕌 Maghrib — Delhi
+DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270610-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270610T185100Z
+DTEND:20270610T185200Z
+SUMMARY:🕌 Nisful Layl — Delhi
+DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
+ ithub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270611-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270610T223600Z
+DTEND:20270610T223700Z
+SUMMARY:🕌 Sihori — Delhi
+DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270611-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270610T231000Z
+DTEND:20270610T231100Z
+SUMMARY:🕌 Fajr — Delhi
+DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
+ o/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270611-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270611T065100Z
+DTEND:20270611T065200Z
+SUMMARY:🕌 Zawaal — Delhi
+DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270611-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270611T135000Z
+DTEND:20270611T135100Z
+SUMMARY:🕌 Maghrib — Delhi
+DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270611-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270611T185100Z
+DTEND:20270611T185200Z
+SUMMARY:🕌 Nisful Layl — Delhi
+DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
+ ithub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270612-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270611T223600Z
+DTEND:20270611T223700Z
+SUMMARY:🕌 Sihori — Delhi
+DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270612-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270611T231000Z
+DTEND:20270611T231100Z
+SUMMARY:🕌 Fajr — Delhi
+DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
+ o/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270612-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270612T065200Z
+DTEND:20270612T065300Z
+SUMMARY:🕌 Zawaal — Delhi
+DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270612-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270612T135000Z
+DTEND:20270612T135100Z
+SUMMARY:🕌 Maghrib — Delhi
+DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270612-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270612T185200Z
+DTEND:20270612T185300Z
+SUMMARY:🕌 Nisful Layl — Delhi
+DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
+ ithub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270613-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270612T223600Z
+DTEND:20270612T223700Z
+SUMMARY:🕌 Sihori — Delhi
+DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270613-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270612T231000Z
+DTEND:20270612T231100Z
+SUMMARY:🕌 Fajr — Delhi
+DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
+ o/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270613-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270613T065200Z
+DTEND:20270613T065300Z
+SUMMARY:🕌 Zawaal — Delhi
+DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270613-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270613T135000Z
+DTEND:20270613T135100Z
+SUMMARY:🕌 Maghrib — Delhi
+DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270613-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270613T185200Z
+DTEND:20270613T185300Z
+SUMMARY:🕌 Nisful Layl — Delhi
+DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
+ ithub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270614-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270613T223600Z
+DTEND:20270613T223700Z
+SUMMARY:🕌 Sihori — Delhi
+DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270614-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270613T231000Z
+DTEND:20270613T231100Z
+SUMMARY:🕌 Fajr — Delhi
+DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
+ o/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270614-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270614T065200Z
+DTEND:20270614T065300Z
+SUMMARY:🕌 Zawaal — Delhi
+DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270614-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270614T135100Z
+DTEND:20270614T135200Z
+SUMMARY:🕌 Maghrib — Delhi
+DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270614-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270614T185200Z
+DTEND:20270614T185300Z
+SUMMARY:🕌 Nisful Layl — Delhi
+DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
+ ithub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270615-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270614T223600Z
+DTEND:20270614T223700Z
+SUMMARY:🕌 Sihori — Delhi
+DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270615-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270614T231100Z
+DTEND:20270614T231200Z
+SUMMARY:🕌 Fajr — Delhi
+DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
+ o/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270615-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270615T065200Z
+DTEND:20270615T065300Z
+SUMMARY:🕌 Zawaal — Delhi
+DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270615-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270615T135100Z
+DTEND:20270615T135200Z
+SUMMARY:🕌 Maghrib — Delhi
+DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270615-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270615T185200Z
+DTEND:20270615T185300Z
+SUMMARY:🕌 Nisful Layl — Delhi
+DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
+ ithub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270616-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270615T223700Z
+DTEND:20270615T223800Z
+SUMMARY:🕌 Sihori — Delhi
+DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270616-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270615T231100Z
+DTEND:20270615T231200Z
+SUMMARY:🕌 Fajr — Delhi
+DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
+ o/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270616-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270616T065200Z
+DTEND:20270616T065300Z
+SUMMARY:🕌 Zawaal — Delhi
+DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270616-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270616T135100Z
+DTEND:20270616T135200Z
+SUMMARY:🕌 Maghrib — Delhi
+DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270616-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270616T185200Z
+DTEND:20270616T185300Z
+SUMMARY:🕌 Nisful Layl — Delhi
+DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
+ ithub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270617-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270616T223700Z
+DTEND:20270616T223800Z
+SUMMARY:🕌 Sihori — Delhi
+DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270617-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270616T231100Z
+DTEND:20270616T231200Z
+SUMMARY:🕌 Fajr — Delhi
+DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
+ o/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270617-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270617T065300Z
+DTEND:20270617T065400Z
+SUMMARY:🕌 Zawaal — Delhi
+DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270617-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270617T135200Z
+DTEND:20270617T135300Z
+SUMMARY:🕌 Maghrib — Delhi
+DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270617-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270617T185300Z
+DTEND:20270617T185400Z
+SUMMARY:🕌 Nisful Layl — Delhi
+DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
+ ithub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270618-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270617T223700Z
+DTEND:20270617T223800Z
+SUMMARY:🕌 Sihori — Delhi
+DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270618-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270617T231100Z
+DTEND:20270617T231200Z
+SUMMARY:🕌 Fajr — Delhi
+DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
+ o/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270618-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270618T065300Z
+DTEND:20270618T065400Z
+SUMMARY:🕌 Zawaal — Delhi
+DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270618-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270618T135200Z
+DTEND:20270618T135300Z
+SUMMARY:🕌 Maghrib — Delhi
+DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270618-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270618T185300Z
+DTEND:20270618T185400Z
+SUMMARY:🕌 Nisful Layl — Delhi
+DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
+ ithub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270619-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270618T223700Z
+DTEND:20270618T223800Z
+SUMMARY:🕌 Sihori — Delhi
+DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270619-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270618T231100Z
+DTEND:20270618T231200Z
+SUMMARY:🕌 Fajr — Delhi
+DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
+ o/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270619-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270619T065300Z
+DTEND:20270619T065400Z
+SUMMARY:🕌 Zawaal — Delhi
+DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270619-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270619T135200Z
+DTEND:20270619T135300Z
+SUMMARY:🕌 Maghrib — Delhi
+DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270619-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270619T185300Z
+DTEND:20270619T185400Z
+SUMMARY:🕌 Nisful Layl — Delhi
+DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
+ ithub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270620-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270619T223700Z
+DTEND:20270619T223800Z
+SUMMARY:🕌 Sihori — Delhi
+DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270620-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270619T231100Z
+DTEND:20270619T231200Z
+SUMMARY:🕌 Fajr — Delhi
+DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
+ o/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270620-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270620T065300Z
+DTEND:20270620T065400Z
+SUMMARY:🕌 Zawaal — Delhi
+DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270620-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270620T135200Z
+DTEND:20270620T135300Z
+SUMMARY:🕌 Maghrib — Delhi
+DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270620-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270620T185300Z
+DTEND:20270620T185400Z
+SUMMARY:🕌 Nisful Layl — Delhi
+DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
+ ithub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270621-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270620T223700Z
+DTEND:20270620T223800Z
+SUMMARY:🕌 Sihori — Delhi
+DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270621-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270620T231100Z
+DTEND:20270620T231200Z
+SUMMARY:🕌 Fajr — Delhi
+DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
+ o/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270621-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270621T065400Z
+DTEND:20270621T065500Z
+SUMMARY:🕌 Zawaal — Delhi
+DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270621-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270621T135300Z
+DTEND:20270621T135400Z
+SUMMARY:🕌 Maghrib — Delhi
+DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270621-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270621T185400Z
+DTEND:20270621T185500Z
+SUMMARY:🕌 Nisful Layl — Delhi
+DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
+ ithub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270622-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270621T223800Z
+DTEND:20270621T223900Z
+SUMMARY:🕌 Sihori — Delhi
+DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270622-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270621T231200Z
+DTEND:20270621T231300Z
+SUMMARY:🕌 Fajr — Delhi
+DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
+ o/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270622-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270622T065400Z
+DTEND:20270622T065500Z
+SUMMARY:🕌 Zawaal — Delhi
+DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270622-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270622T135300Z
+DTEND:20270622T135400Z
+SUMMARY:🕌 Maghrib — Delhi
+DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270622-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270622T185400Z
+DTEND:20270622T185500Z
+SUMMARY:🕌 Nisful Layl — Delhi
+DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
+ ithub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270623-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270622T223800Z
+DTEND:20270622T223900Z
+SUMMARY:🕌 Sihori — Delhi
+DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270623-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270622T231200Z
+DTEND:20270622T231300Z
+SUMMARY:🕌 Fajr — Delhi
+DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
+ o/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270623-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270623T065400Z
+DTEND:20270623T065500Z
+SUMMARY:🕌 Zawaal — Delhi
+DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270623-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270623T135300Z
+DTEND:20270623T135400Z
+SUMMARY:🕌 Maghrib — Delhi
+DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270623-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270623T185400Z
+DTEND:20270623T185500Z
+SUMMARY:🕌 Nisful Layl — Delhi
+DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
+ ithub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270624-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270623T223800Z
+DTEND:20270623T223900Z
+SUMMARY:🕌 Sihori — Delhi
+DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270624-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270623T231200Z
+DTEND:20270623T231300Z
+SUMMARY:🕌 Fajr — Delhi
+DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
+ o/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270624-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270624T065400Z
+DTEND:20270624T065500Z
+SUMMARY:🕌 Zawaal — Delhi
+DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270624-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270624T135300Z
+DTEND:20270624T135400Z
+SUMMARY:🕌 Maghrib — Delhi
+DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270624-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270624T185400Z
+DTEND:20270624T185500Z
+SUMMARY:🕌 Nisful Layl — Delhi
+DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
+ ithub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270625-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270624T223800Z
+DTEND:20270624T223900Z
+SUMMARY:🕌 Sihori — Delhi
+DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270625-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270624T231300Z
+DTEND:20270624T231400Z
+SUMMARY:🕌 Fajr — Delhi
+DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
+ o/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270625-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270625T065400Z
+DTEND:20270625T065500Z
+SUMMARY:🕌 Zawaal — Delhi
+DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270625-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270625T135300Z
+DTEND:20270625T135400Z
+SUMMARY:🕌 Maghrib — Delhi
+DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270625-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270625T185400Z
+DTEND:20270625T185500Z
+SUMMARY:🕌 Nisful Layl — Delhi
+DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
+ ithub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270626-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270625T223900Z
+DTEND:20270625T224000Z
+SUMMARY:🕌 Sihori — Delhi
+DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270626-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270625T231300Z
+DTEND:20270625T231400Z
+SUMMARY:🕌 Fajr — Delhi
+DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
+ o/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270626-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270626T065500Z
+DTEND:20270626T065600Z
+SUMMARY:🕌 Zawaal — Delhi
+DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270626-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270626T135300Z
+DTEND:20270626T135400Z
+SUMMARY:🕌 Maghrib — Delhi
+DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270626-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270626T185500Z
+DTEND:20270626T185600Z
+SUMMARY:🕌 Nisful Layl — Delhi
+DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
+ ithub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270627-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270626T223900Z
+DTEND:20270626T224000Z
+SUMMARY:🕌 Sihori — Delhi
+DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270627-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270626T231300Z
+DTEND:20270626T231400Z
+SUMMARY:🕌 Fajr — Delhi
+DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
+ o/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270627-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270627T065500Z
+DTEND:20270627T065600Z
+SUMMARY:🕌 Zawaal — Delhi
+DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270627-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270627T135300Z
+DTEND:20270627T135400Z
+SUMMARY:🕌 Maghrib — Delhi
+DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270627-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270627T185500Z
+DTEND:20270627T185600Z
+SUMMARY:🕌 Nisful Layl — Delhi
+DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
+ ithub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270628-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270627T223900Z
+DTEND:20270627T224000Z
+SUMMARY:🕌 Sihori — Delhi
+DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270628-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270627T231400Z
+DTEND:20270627T231500Z
+SUMMARY:🕌 Fajr — Delhi
+DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
+ o/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270628-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270628T065500Z
+DTEND:20270628T065600Z
+SUMMARY:🕌 Zawaal — Delhi
+DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270628-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270628T135400Z
+DTEND:20270628T135500Z
+SUMMARY:🕌 Maghrib — Delhi
+DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270628-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270628T185500Z
+DTEND:20270628T185600Z
+SUMMARY:🕌 Nisful Layl — Delhi
+DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
+ ithub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270629-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270628T224000Z
+DTEND:20270628T224100Z
+SUMMARY:🕌 Sihori — Delhi
+DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270629-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270628T231400Z
+DTEND:20270628T231500Z
+SUMMARY:🕌 Fajr — Delhi
+DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
+ o/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270629-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270629T065500Z
+DTEND:20270629T065600Z
+SUMMARY:🕌 Zawaal — Delhi
+DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270629-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270629T135400Z
+DTEND:20270629T135500Z
+SUMMARY:🕌 Maghrib — Delhi
+DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270629-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270629T185500Z
+DTEND:20270629T185600Z
+SUMMARY:🕌 Nisful Layl — Delhi
+DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
+ ithub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270630-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270629T224000Z
+DTEND:20270629T224100Z
+SUMMARY:🕌 Sihori — Delhi
+DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270630-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270629T231400Z
+DTEND:20270629T231500Z
+SUMMARY:🕌 Fajr — Delhi
+DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
+ o/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270630-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270630T065500Z
+DTEND:20270630T065600Z
+SUMMARY:🕌 Zawaal — Delhi
+DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270630-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270630T135400Z
+DTEND:20270630T135500Z
+SUMMARY:🕌 Maghrib — Delhi
+DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270630-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270630T185500Z
+DTEND:20270630T185600Z
+SUMMARY:🕌 Nisful Layl — Delhi
+DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
+ ithub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270701-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270630T224100Z
+DTEND:20270630T224200Z
+SUMMARY:🕌 Sihori — Delhi
+DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270701-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270630T231500Z
+DTEND:20270630T231600Z
+SUMMARY:🕌 Fajr — Delhi
+DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
+ o/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270701-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270701T065600Z
+DTEND:20270701T065700Z
+SUMMARY:🕌 Zawaal — Delhi
+DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270701-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270701T135400Z
+DTEND:20270701T135500Z
+SUMMARY:🕌 Maghrib — Delhi
+DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270701-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270701T185600Z
+DTEND:20270701T185700Z
+SUMMARY:🕌 Nisful Layl — Delhi
+DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
+ ithub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270702-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270701T224100Z
+DTEND:20270701T224200Z
+SUMMARY:🕌 Sihori — Delhi
+DESCRIPTION:Sihori time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270702-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270701T231500Z
+DTEND:20270701T231600Z
+SUMMARY:🕌 Fajr — Delhi
+DESCRIPTION:Fajr time for Delhi (approximate). https://murtaza0053.github.i
+ o/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270702-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270702T065600Z
+DTEND:20270702T065700Z
+SUMMARY:🕌 Zawaal — Delhi
+DESCRIPTION:Zawaal time for Delhi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270702-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270702T135400Z
+DTEND:20270702T135500Z
+SUMMARY:🕌 Maghrib — Delhi
+DESCRIPTION:Maghrib time for Delhi (approximate). https://murtaza0053.githu
+ b.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-delhi-20270702-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270702T185600Z
+DTEND:20270702T185700Z
 SUMMARY:🕌 Nisful Layl — Delhi
 DESCRIPTION:Nisful Layl time for Delhi (approximate). https://murtaza0053.g
  ithub.io/hijri-calendar/#sl

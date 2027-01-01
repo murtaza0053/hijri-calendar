@@ -9,2486 +9,6 @@ X-WR-CALDESC:Sihori, Fajr, Zawaal, Maghrib and Nisful Layl alerts for Karac
 REFRESH-INTERVAL;VALUE=DURATION:P7D
 X-PUBLISHED-TTL:P7D
 BEGIN:VEVENT
-UID:sal-karachi-20261201-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261201T004300Z
-DTEND:20261201T004400Z
-SUMMARY:🕌 Sihori — Karachi
-DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261201-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261201T012200Z
-DTEND:20261201T012300Z
-SUMMARY:🕌 Fajr — Karachi
-DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261201-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261201T072200Z
-DTEND:20261201T072300Z
-SUMMARY:🕌 Zawaal — Karachi
-DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261201-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261201T124300Z
-DTEND:20261201T124400Z
-SUMMARY:🕌 Maghrib — Karachi
-DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
- hub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261201-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261201T192200Z
-DTEND:20261201T192300Z
-SUMMARY:🕌 Nisful Layl — Karachi
-DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
- .github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261202-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261202T004400Z
-DTEND:20261202T004500Z
-SUMMARY:🕌 Sihori — Karachi
-DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261202-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261202T012200Z
-DTEND:20261202T012300Z
-SUMMARY:🕌 Fajr — Karachi
-DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261202-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261202T072200Z
-DTEND:20261202T072300Z
-SUMMARY:🕌 Zawaal — Karachi
-DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261202-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261202T124300Z
-DTEND:20261202T124400Z
-SUMMARY:🕌 Maghrib — Karachi
-DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
- hub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261202-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261202T192200Z
-DTEND:20261202T192300Z
-SUMMARY:🕌 Nisful Layl — Karachi
-DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
- .github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261203-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261203T004500Z
-DTEND:20261203T004600Z
-SUMMARY:🕌 Sihori — Karachi
-DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261203-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261203T012300Z
-DTEND:20261203T012400Z
-SUMMARY:🕌 Fajr — Karachi
-DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261203-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261203T072200Z
-DTEND:20261203T072300Z
-SUMMARY:🕌 Zawaal — Karachi
-DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261203-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261203T124300Z
-DTEND:20261203T124400Z
-SUMMARY:🕌 Maghrib — Karachi
-DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
- hub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261203-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261203T192200Z
-DTEND:20261203T192300Z
-SUMMARY:🕌 Nisful Layl — Karachi
-DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
- .github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261204-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261204T004600Z
-DTEND:20261204T004700Z
-SUMMARY:🕌 Sihori — Karachi
-DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261204-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261204T012400Z
-DTEND:20261204T012500Z
-SUMMARY:🕌 Fajr — Karachi
-DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261204-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261204T072300Z
-DTEND:20261204T072400Z
-SUMMARY:🕌 Zawaal — Karachi
-DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261204-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261204T124300Z
-DTEND:20261204T124400Z
-SUMMARY:🕌 Maghrib — Karachi
-DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
- hub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261204-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261204T192300Z
-DTEND:20261204T192400Z
-SUMMARY:🕌 Nisful Layl — Karachi
-DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
- .github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261205-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261205T004600Z
-DTEND:20261205T004700Z
-SUMMARY:🕌 Sihori — Karachi
-DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261205-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261205T012400Z
-DTEND:20261205T012500Z
-SUMMARY:🕌 Fajr — Karachi
-DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261205-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261205T072300Z
-DTEND:20261205T072400Z
-SUMMARY:🕌 Zawaal — Karachi
-DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261205-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261205T124300Z
-DTEND:20261205T124400Z
-SUMMARY:🕌 Maghrib — Karachi
-DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
- hub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261205-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261205T192300Z
-DTEND:20261205T192400Z
-SUMMARY:🕌 Nisful Layl — Karachi
-DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
- .github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261206-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261206T004700Z
-DTEND:20261206T004800Z
-SUMMARY:🕌 Sihori — Karachi
-DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261206-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261206T012500Z
-DTEND:20261206T012600Z
-SUMMARY:🕌 Fajr — Karachi
-DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261206-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261206T072400Z
-DTEND:20261206T072500Z
-SUMMARY:🕌 Zawaal — Karachi
-DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261206-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261206T124300Z
-DTEND:20261206T124400Z
-SUMMARY:🕌 Maghrib — Karachi
-DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
- hub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261206-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261206T192400Z
-DTEND:20261206T192500Z
-SUMMARY:🕌 Nisful Layl — Karachi
-DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
- .github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261207-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261207T004800Z
-DTEND:20261207T004900Z
-SUMMARY:🕌 Sihori — Karachi
-DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261207-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261207T012600Z
-DTEND:20261207T012700Z
-SUMMARY:🕌 Fajr — Karachi
-DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261207-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261207T072400Z
-DTEND:20261207T072500Z
-SUMMARY:🕌 Zawaal — Karachi
-DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261207-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261207T124400Z
-DTEND:20261207T124500Z
-SUMMARY:🕌 Maghrib — Karachi
-DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
- hub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261207-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261207T192400Z
-DTEND:20261207T192500Z
-SUMMARY:🕌 Nisful Layl — Karachi
-DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
- .github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261208-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261208T004800Z
-DTEND:20261208T004900Z
-SUMMARY:🕌 Sihori — Karachi
-DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261208-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261208T012600Z
-DTEND:20261208T012700Z
-SUMMARY:🕌 Fajr — Karachi
-DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261208-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261208T072500Z
-DTEND:20261208T072600Z
-SUMMARY:🕌 Zawaal — Karachi
-DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261208-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261208T124400Z
-DTEND:20261208T124500Z
-SUMMARY:🕌 Maghrib — Karachi
-DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
- hub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261208-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261208T192500Z
-DTEND:20261208T192600Z
-SUMMARY:🕌 Nisful Layl — Karachi
-DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
- .github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261209-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261209T004900Z
-DTEND:20261209T005000Z
-SUMMARY:🕌 Sihori — Karachi
-DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261209-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261209T012700Z
-DTEND:20261209T012800Z
-SUMMARY:🕌 Fajr — Karachi
-DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261209-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261209T072500Z
-DTEND:20261209T072600Z
-SUMMARY:🕌 Zawaal — Karachi
-DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261209-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261209T124400Z
-DTEND:20261209T124500Z
-SUMMARY:🕌 Maghrib — Karachi
-DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
- hub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261209-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261209T192500Z
-DTEND:20261209T192600Z
-SUMMARY:🕌 Nisful Layl — Karachi
-DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
- .github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261210-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261210T005000Z
-DTEND:20261210T005100Z
-SUMMARY:🕌 Sihori — Karachi
-DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261210-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261210T012700Z
-DTEND:20261210T012800Z
-SUMMARY:🕌 Fajr — Karachi
-DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261210-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261210T072500Z
-DTEND:20261210T072600Z
-SUMMARY:🕌 Zawaal — Karachi
-DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261210-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261210T124400Z
-DTEND:20261210T124500Z
-SUMMARY:🕌 Maghrib — Karachi
-DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
- hub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261210-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261210T192500Z
-DTEND:20261210T192600Z
-SUMMARY:🕌 Nisful Layl — Karachi
-DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
- .github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261211-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261211T005000Z
-DTEND:20261211T005100Z
-SUMMARY:🕌 Sihori — Karachi
-DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261211-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261211T012800Z
-DTEND:20261211T012900Z
-SUMMARY:🕌 Fajr — Karachi
-DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261211-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261211T072600Z
-DTEND:20261211T072700Z
-SUMMARY:🕌 Zawaal — Karachi
-DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261211-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261211T124500Z
-DTEND:20261211T124600Z
-SUMMARY:🕌 Maghrib — Karachi
-DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
- hub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261211-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261211T192600Z
-DTEND:20261211T192700Z
-SUMMARY:🕌 Nisful Layl — Karachi
-DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
- .github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261212-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261212T005100Z
-DTEND:20261212T005200Z
-SUMMARY:🕌 Sihori — Karachi
-DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261212-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261212T012900Z
-DTEND:20261212T013000Z
-SUMMARY:🕌 Fajr — Karachi
-DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261212-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261212T072600Z
-DTEND:20261212T072700Z
-SUMMARY:🕌 Zawaal — Karachi
-DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261212-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261212T124500Z
-DTEND:20261212T124600Z
-SUMMARY:🕌 Maghrib — Karachi
-DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
- hub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261212-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261212T192600Z
-DTEND:20261212T192700Z
-SUMMARY:🕌 Nisful Layl — Karachi
-DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
- .github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261213-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261213T005100Z
-DTEND:20261213T005200Z
-SUMMARY:🕌 Sihori — Karachi
-DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261213-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261213T012900Z
-DTEND:20261213T013000Z
-SUMMARY:🕌 Fajr — Karachi
-DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261213-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261213T072700Z
-DTEND:20261213T072800Z
-SUMMARY:🕌 Zawaal — Karachi
-DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261213-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261213T124500Z
-DTEND:20261213T124600Z
-SUMMARY:🕌 Maghrib — Karachi
-DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
- hub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261213-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261213T192700Z
-DTEND:20261213T192800Z
-SUMMARY:🕌 Nisful Layl — Karachi
-DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
- .github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261214-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261214T005200Z
-DTEND:20261214T005300Z
-SUMMARY:🕌 Sihori — Karachi
-DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261214-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261214T013000Z
-DTEND:20261214T013100Z
-SUMMARY:🕌 Fajr — Karachi
-DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261214-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261214T072700Z
-DTEND:20261214T072800Z
-SUMMARY:🕌 Zawaal — Karachi
-DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261214-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261214T124600Z
-DTEND:20261214T124700Z
-SUMMARY:🕌 Maghrib — Karachi
-DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
- hub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261214-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261214T192700Z
-DTEND:20261214T192800Z
-SUMMARY:🕌 Nisful Layl — Karachi
-DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
- .github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261215-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261215T005300Z
-DTEND:20261215T005400Z
-SUMMARY:🕌 Sihori — Karachi
-DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261215-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261215T013000Z
-DTEND:20261215T013100Z
-SUMMARY:🕌 Fajr — Karachi
-DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261215-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261215T072800Z
-DTEND:20261215T072900Z
-SUMMARY:🕌 Zawaal — Karachi
-DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261215-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261215T124600Z
-DTEND:20261215T124700Z
-SUMMARY:🕌 Maghrib — Karachi
-DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
- hub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261215-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261215T192800Z
-DTEND:20261215T192900Z
-SUMMARY:🕌 Nisful Layl — Karachi
-DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
- .github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261216-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261216T005300Z
-DTEND:20261216T005400Z
-SUMMARY:🕌 Sihori — Karachi
-DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261216-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261216T013100Z
-DTEND:20261216T013200Z
-SUMMARY:🕌 Fajr — Karachi
-DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261216-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261216T072800Z
-DTEND:20261216T072900Z
-SUMMARY:🕌 Zawaal — Karachi
-DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261216-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261216T124600Z
-DTEND:20261216T124700Z
-SUMMARY:🕌 Maghrib — Karachi
-DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
- hub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261216-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261216T192800Z
-DTEND:20261216T192900Z
-SUMMARY:🕌 Nisful Layl — Karachi
-DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
- .github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261217-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261217T005400Z
-DTEND:20261217T005500Z
-SUMMARY:🕌 Sihori — Karachi
-DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261217-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261217T013200Z
-DTEND:20261217T013300Z
-SUMMARY:🕌 Fajr — Karachi
-DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261217-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261217T072900Z
-DTEND:20261217T073000Z
-SUMMARY:🕌 Zawaal — Karachi
-DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261217-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261217T124700Z
-DTEND:20261217T124800Z
-SUMMARY:🕌 Maghrib — Karachi
-DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
- hub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261217-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261217T192900Z
-DTEND:20261217T193000Z
-SUMMARY:🕌 Nisful Layl — Karachi
-DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
- .github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261218-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261218T005400Z
-DTEND:20261218T005500Z
-SUMMARY:🕌 Sihori — Karachi
-DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261218-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261218T013200Z
-DTEND:20261218T013300Z
-SUMMARY:🕌 Fajr — Karachi
-DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261218-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261218T072900Z
-DTEND:20261218T073000Z
-SUMMARY:🕌 Zawaal — Karachi
-DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261218-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261218T124700Z
-DTEND:20261218T124800Z
-SUMMARY:🕌 Maghrib — Karachi
-DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
- hub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261218-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261218T192900Z
-DTEND:20261218T193000Z
-SUMMARY:🕌 Nisful Layl — Karachi
-DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
- .github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261219-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261219T005500Z
-DTEND:20261219T005600Z
-SUMMARY:🕌 Sihori — Karachi
-DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261219-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261219T013300Z
-DTEND:20261219T013400Z
-SUMMARY:🕌 Fajr — Karachi
-DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261219-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261219T073000Z
-DTEND:20261219T073100Z
-SUMMARY:🕌 Zawaal — Karachi
-DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261219-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261219T124800Z
-DTEND:20261219T124900Z
-SUMMARY:🕌 Maghrib — Karachi
-DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
- hub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261219-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261219T193000Z
-DTEND:20261219T193100Z
-SUMMARY:🕌 Nisful Layl — Karachi
-DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
- .github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261220-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261220T005500Z
-DTEND:20261220T005600Z
-SUMMARY:🕌 Sihori — Karachi
-DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261220-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261220T013300Z
-DTEND:20261220T013400Z
-SUMMARY:🕌 Fajr — Karachi
-DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261220-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261220T073000Z
-DTEND:20261220T073100Z
-SUMMARY:🕌 Zawaal — Karachi
-DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261220-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261220T124800Z
-DTEND:20261220T124900Z
-SUMMARY:🕌 Maghrib — Karachi
-DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
- hub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261220-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261220T193000Z
-DTEND:20261220T193100Z
-SUMMARY:🕌 Nisful Layl — Karachi
-DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
- .github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261221-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261221T005600Z
-DTEND:20261221T005700Z
-SUMMARY:🕌 Sihori — Karachi
-DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261221-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261221T013400Z
-DTEND:20261221T013500Z
-SUMMARY:🕌 Fajr — Karachi
-DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261221-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261221T073100Z
-DTEND:20261221T073200Z
-SUMMARY:🕌 Zawaal — Karachi
-DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261221-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261221T124900Z
-DTEND:20261221T125000Z
-SUMMARY:🕌 Maghrib — Karachi
-DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
- hub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261221-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261221T193100Z
-DTEND:20261221T193200Z
-SUMMARY:🕌 Nisful Layl — Karachi
-DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
- .github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261222-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261222T005600Z
-DTEND:20261222T005700Z
-SUMMARY:🕌 Sihori — Karachi
-DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261222-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261222T013400Z
-DTEND:20261222T013500Z
-SUMMARY:🕌 Fajr — Karachi
-DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261222-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261222T073100Z
-DTEND:20261222T073200Z
-SUMMARY:🕌 Zawaal — Karachi
-DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261222-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261222T124900Z
-DTEND:20261222T125000Z
-SUMMARY:🕌 Maghrib — Karachi
-DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
- hub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261222-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261222T193100Z
-DTEND:20261222T193200Z
-SUMMARY:🕌 Nisful Layl — Karachi
-DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
- .github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261223-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261223T005700Z
-DTEND:20261223T005800Z
-SUMMARY:🕌 Sihori — Karachi
-DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261223-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261223T013500Z
-DTEND:20261223T013600Z
-SUMMARY:🕌 Fajr — Karachi
-DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261223-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261223T073200Z
-DTEND:20261223T073300Z
-SUMMARY:🕌 Zawaal — Karachi
-DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261223-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261223T125000Z
-DTEND:20261223T125100Z
-SUMMARY:🕌 Maghrib — Karachi
-DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
- hub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261223-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261223T193200Z
-DTEND:20261223T193300Z
-SUMMARY:🕌 Nisful Layl — Karachi
-DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
- .github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261224-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261224T005700Z
-DTEND:20261224T005800Z
-SUMMARY:🕌 Sihori — Karachi
-DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261224-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261224T013500Z
-DTEND:20261224T013600Z
-SUMMARY:🕌 Fajr — Karachi
-DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261224-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261224T073200Z
-DTEND:20261224T073300Z
-SUMMARY:🕌 Zawaal — Karachi
-DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261224-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261224T125000Z
-DTEND:20261224T125100Z
-SUMMARY:🕌 Maghrib — Karachi
-DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
- hub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261224-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261224T193200Z
-DTEND:20261224T193300Z
-SUMMARY:🕌 Nisful Layl — Karachi
-DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
- .github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261225-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261225T005800Z
-DTEND:20261225T005900Z
-SUMMARY:🕌 Sihori — Karachi
-DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261225-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261225T013600Z
-DTEND:20261225T013700Z
-SUMMARY:🕌 Fajr — Karachi
-DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261225-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261225T073300Z
-DTEND:20261225T073400Z
-SUMMARY:🕌 Zawaal — Karachi
-DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261225-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261225T125100Z
-DTEND:20261225T125200Z
-SUMMARY:🕌 Maghrib — Karachi
-DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
- hub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261225-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261225T193300Z
-DTEND:20261225T193400Z
-SUMMARY:🕌 Nisful Layl — Karachi
-DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
- .github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261226-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261226T005800Z
-DTEND:20261226T005900Z
-SUMMARY:🕌 Sihori — Karachi
-DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261226-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261226T013600Z
-DTEND:20261226T013700Z
-SUMMARY:🕌 Fajr — Karachi
-DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261226-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261226T073300Z
-DTEND:20261226T073400Z
-SUMMARY:🕌 Zawaal — Karachi
-DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261226-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261226T125100Z
-DTEND:20261226T125200Z
-SUMMARY:🕌 Maghrib — Karachi
-DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
- hub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261226-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261226T193300Z
-DTEND:20261226T193400Z
-SUMMARY:🕌 Nisful Layl — Karachi
-DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
- .github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261227-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261227T005900Z
-DTEND:20261227T010000Z
-SUMMARY:🕌 Sihori — Karachi
-DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261227-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261227T013600Z
-DTEND:20261227T013700Z
-SUMMARY:🕌 Fajr — Karachi
-DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261227-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261227T073400Z
-DTEND:20261227T073500Z
-SUMMARY:🕌 Zawaal — Karachi
-DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261227-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261227T125200Z
-DTEND:20261227T125300Z
-SUMMARY:🕌 Maghrib — Karachi
-DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
- hub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261227-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261227T193400Z
-DTEND:20261227T193500Z
-SUMMARY:🕌 Nisful Layl — Karachi
-DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
- .github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261228-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261228T005900Z
-DTEND:20261228T010000Z
-SUMMARY:🕌 Sihori — Karachi
-DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261228-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261228T013700Z
-DTEND:20261228T013800Z
-SUMMARY:🕌 Fajr — Karachi
-DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261228-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261228T073400Z
-DTEND:20261228T073500Z
-SUMMARY:🕌 Zawaal — Karachi
-DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261228-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261228T125200Z
-DTEND:20261228T125300Z
-SUMMARY:🕌 Maghrib — Karachi
-DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
- hub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261228-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261228T193400Z
-DTEND:20261228T193500Z
-SUMMARY:🕌 Nisful Layl — Karachi
-DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
- .github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261229-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261229T005900Z
-DTEND:20261229T010000Z
-SUMMARY:🕌 Sihori — Karachi
-DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261229-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261229T013700Z
-DTEND:20261229T013800Z
-SUMMARY:🕌 Fajr — Karachi
-DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261229-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261229T073500Z
-DTEND:20261229T073600Z
-SUMMARY:🕌 Zawaal — Karachi
-DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261229-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261229T125300Z
-DTEND:20261229T125400Z
-SUMMARY:🕌 Maghrib — Karachi
-DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
- hub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261229-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261229T193500Z
-DTEND:20261229T193600Z
-SUMMARY:🕌 Nisful Layl — Karachi
-DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
- .github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261230-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261230T010000Z
-DTEND:20261230T010100Z
-SUMMARY:🕌 Sihori — Karachi
-DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261230-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261230T013800Z
-DTEND:20261230T013900Z
-SUMMARY:🕌 Fajr — Karachi
-DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261230-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261230T073500Z
-DTEND:20261230T073600Z
-SUMMARY:🕌 Zawaal — Karachi
-DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261230-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261230T125400Z
-DTEND:20261230T125500Z
-SUMMARY:🕌 Maghrib — Karachi
-DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
- hub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261230-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261230T193500Z
-DTEND:20261230T193600Z
-SUMMARY:🕌 Nisful Layl — Karachi
-DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
- .github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261231-sih@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261231T010000Z
-DTEND:20261231T010100Z
-SUMMARY:🕌 Sihori — Karachi
-DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sihori
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261231-faj@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261231T013800Z
-DTEND:20261231T013900Z
-SUMMARY:🕌 Fajr — Karachi
-DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
- .io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fajr
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261231-zaw@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261231T073600Z
-DTEND:20261231T073700Z
-SUMMARY:🕌 Zawaal — Karachi
-DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
- ub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Zawaal
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261231-mag@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261231T125400Z
-DTEND:20261231T125500Z
-SUMMARY:🕌 Maghrib — Karachi
-DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
- hub.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maghrib
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sal-karachi-20261231-nis@murtaza0053.github.io
-DTSTAMP:20260101T000000Z
-DTSTART:20261231T193600Z
-DTEND:20261231T193700Z
-SUMMARY:🕌 Nisful Layl — Karachi
-DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
- .github.io/hijri-calendar/#sl
-URL:https://murtaza0053.github.io/hijri-calendar/#sl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nisful Layl
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:sal-karachi-20270101-sih@murtaza0053.github.io
 DTSTAMP:20260101T000000Z
 DTSTART:20270101T010000Z
@@ -14637,6 +12157,2486 @@ UID:sal-karachi-20270601-nis@murtaza0053.github.io
 DTSTAMP:20260101T000000Z
 DTSTART:20270601T193000Z
 DTEND:20270601T193100Z
+SUMMARY:🕌 Nisful Layl — Karachi
+DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
+ .github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270602-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270601T232600Z
+DTEND:20270601T232700Z
+SUMMARY:🕌 Sihori — Karachi
+DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270602-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270602T000200Z
+DTEND:20270602T000300Z
+SUMMARY:🕌 Fajr — Karachi
+DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270602-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270602T073100Z
+DTEND:20270602T073200Z
+SUMMARY:🕌 Zawaal — Karachi
+DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270602-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270602T141800Z
+DTEND:20270602T141900Z
+SUMMARY:🕌 Maghrib — Karachi
+DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
+ hub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270602-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270602T193100Z
+DTEND:20270602T193200Z
+SUMMARY:🕌 Nisful Layl — Karachi
+DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
+ .github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270603-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270602T232600Z
+DTEND:20270602T232700Z
+SUMMARY:🕌 Sihori — Karachi
+DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270603-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270603T000200Z
+DTEND:20270603T000300Z
+SUMMARY:🕌 Fajr — Karachi
+DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270603-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270603T073100Z
+DTEND:20270603T073200Z
+SUMMARY:🕌 Zawaal — Karachi
+DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270603-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270603T141900Z
+DTEND:20270603T142000Z
+SUMMARY:🕌 Maghrib — Karachi
+DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
+ hub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270603-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270603T193100Z
+DTEND:20270603T193200Z
+SUMMARY:🕌 Nisful Layl — Karachi
+DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
+ .github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270604-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270603T232600Z
+DTEND:20270603T232700Z
+SUMMARY:🕌 Sihori — Karachi
+DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270604-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270604T000200Z
+DTEND:20270604T000300Z
+SUMMARY:🕌 Fajr — Karachi
+DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270604-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270604T073100Z
+DTEND:20270604T073200Z
+SUMMARY:🕌 Zawaal — Karachi
+DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270604-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270604T141900Z
+DTEND:20270604T142000Z
+SUMMARY:🕌 Maghrib — Karachi
+DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
+ hub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270604-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270604T193100Z
+DTEND:20270604T193200Z
+SUMMARY:🕌 Nisful Layl — Karachi
+DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
+ .github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270605-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270604T232500Z
+DTEND:20270604T232600Z
+SUMMARY:🕌 Sihori — Karachi
+DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270605-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270605T000200Z
+DTEND:20270605T000300Z
+SUMMARY:🕌 Fajr — Karachi
+DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270605-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270605T073100Z
+DTEND:20270605T073200Z
+SUMMARY:🕌 Zawaal — Karachi
+DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270605-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270605T142000Z
+DTEND:20270605T142100Z
+SUMMARY:🕌 Maghrib — Karachi
+DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
+ hub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270605-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270605T193100Z
+DTEND:20270605T193200Z
+SUMMARY:🕌 Nisful Layl — Karachi
+DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
+ .github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270606-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270605T232500Z
+DTEND:20270605T232600Z
+SUMMARY:🕌 Sihori — Karachi
+DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270606-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270606T000200Z
+DTEND:20270606T000300Z
+SUMMARY:🕌 Fajr — Karachi
+DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270606-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270606T073100Z
+DTEND:20270606T073200Z
+SUMMARY:🕌 Zawaal — Karachi
+DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270606-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270606T142000Z
+DTEND:20270606T142100Z
+SUMMARY:🕌 Maghrib — Karachi
+DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
+ hub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270606-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270606T193100Z
+DTEND:20270606T193200Z
+SUMMARY:🕌 Nisful Layl — Karachi
+DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
+ .github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270607-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270606T232500Z
+DTEND:20270606T232600Z
+SUMMARY:🕌 Sihori — Karachi
+DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270607-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270607T000200Z
+DTEND:20270607T000300Z
+SUMMARY:🕌 Fajr — Karachi
+DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270607-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270607T073100Z
+DTEND:20270607T073200Z
+SUMMARY:🕌 Zawaal — Karachi
+DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270607-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270607T142000Z
+DTEND:20270607T142100Z
+SUMMARY:🕌 Maghrib — Karachi
+DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
+ hub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270607-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270607T193100Z
+DTEND:20270607T193200Z
+SUMMARY:🕌 Nisful Layl — Karachi
+DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
+ .github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270608-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270607T232500Z
+DTEND:20270607T232600Z
+SUMMARY:🕌 Sihori — Karachi
+DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270608-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270608T000200Z
+DTEND:20270608T000300Z
+SUMMARY:🕌 Fajr — Karachi
+DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270608-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270608T073200Z
+DTEND:20270608T073300Z
+SUMMARY:🕌 Zawaal — Karachi
+DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270608-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270608T142100Z
+DTEND:20270608T142200Z
+SUMMARY:🕌 Maghrib — Karachi
+DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
+ hub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270608-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270608T193200Z
+DTEND:20270608T193300Z
+SUMMARY:🕌 Nisful Layl — Karachi
+DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
+ .github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270609-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270608T232500Z
+DTEND:20270608T232600Z
+SUMMARY:🕌 Sihori — Karachi
+DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270609-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270609T000200Z
+DTEND:20270609T000300Z
+SUMMARY:🕌 Fajr — Karachi
+DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270609-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270609T073200Z
+DTEND:20270609T073300Z
+SUMMARY:🕌 Zawaal — Karachi
+DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270609-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270609T142100Z
+DTEND:20270609T142200Z
+SUMMARY:🕌 Maghrib — Karachi
+DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
+ hub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270609-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270609T193200Z
+DTEND:20270609T193300Z
+SUMMARY:🕌 Nisful Layl — Karachi
+DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
+ .github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270610-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270609T232500Z
+DTEND:20270609T232600Z
+SUMMARY:🕌 Sihori — Karachi
+DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270610-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270610T000200Z
+DTEND:20270610T000300Z
+SUMMARY:🕌 Fajr — Karachi
+DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270610-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270610T073200Z
+DTEND:20270610T073300Z
+SUMMARY:🕌 Zawaal — Karachi
+DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270610-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270610T142200Z
+DTEND:20270610T142300Z
+SUMMARY:🕌 Maghrib — Karachi
+DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
+ hub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270610-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270610T193200Z
+DTEND:20270610T193300Z
+SUMMARY:🕌 Nisful Layl — Karachi
+DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
+ .github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270611-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270610T232500Z
+DTEND:20270610T232600Z
+SUMMARY:🕌 Sihori — Karachi
+DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270611-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270611T000200Z
+DTEND:20270611T000300Z
+SUMMARY:🕌 Fajr — Karachi
+DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270611-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270611T073200Z
+DTEND:20270611T073300Z
+SUMMARY:🕌 Zawaal — Karachi
+DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270611-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270611T142200Z
+DTEND:20270611T142300Z
+SUMMARY:🕌 Maghrib — Karachi
+DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
+ hub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270611-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270611T193200Z
+DTEND:20270611T193300Z
+SUMMARY:🕌 Nisful Layl — Karachi
+DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
+ .github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270612-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270611T232600Z
+DTEND:20270611T232700Z
+SUMMARY:🕌 Sihori — Karachi
+DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270612-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270612T000200Z
+DTEND:20270612T000300Z
+SUMMARY:🕌 Fajr — Karachi
+DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270612-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270612T073200Z
+DTEND:20270612T073300Z
+SUMMARY:🕌 Zawaal — Karachi
+DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270612-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270612T142200Z
+DTEND:20270612T142300Z
+SUMMARY:🕌 Maghrib — Karachi
+DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
+ hub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270612-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270612T193200Z
+DTEND:20270612T193300Z
+SUMMARY:🕌 Nisful Layl — Karachi
+DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
+ .github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270613-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270612T232600Z
+DTEND:20270612T232700Z
+SUMMARY:🕌 Sihori — Karachi
+DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270613-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270613T000200Z
+DTEND:20270613T000300Z
+SUMMARY:🕌 Fajr — Karachi
+DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270613-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270613T073300Z
+DTEND:20270613T073400Z
+SUMMARY:🕌 Zawaal — Karachi
+DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270613-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270613T142300Z
+DTEND:20270613T142400Z
+SUMMARY:🕌 Maghrib — Karachi
+DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
+ hub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270613-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270613T193300Z
+DTEND:20270613T193400Z
+SUMMARY:🕌 Nisful Layl — Karachi
+DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
+ .github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270614-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270613T232600Z
+DTEND:20270613T232700Z
+SUMMARY:🕌 Sihori — Karachi
+DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270614-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270614T000200Z
+DTEND:20270614T000300Z
+SUMMARY:🕌 Fajr — Karachi
+DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270614-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270614T073300Z
+DTEND:20270614T073400Z
+SUMMARY:🕌 Zawaal — Karachi
+DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270614-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270614T142300Z
+DTEND:20270614T142400Z
+SUMMARY:🕌 Maghrib — Karachi
+DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
+ hub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270614-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270614T193300Z
+DTEND:20270614T193400Z
+SUMMARY:🕌 Nisful Layl — Karachi
+DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
+ .github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270615-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270614T232600Z
+DTEND:20270614T232700Z
+SUMMARY:🕌 Sihori — Karachi
+DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270615-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270615T000200Z
+DTEND:20270615T000300Z
+SUMMARY:🕌 Fajr — Karachi
+DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270615-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270615T073300Z
+DTEND:20270615T073400Z
+SUMMARY:🕌 Zawaal — Karachi
+DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270615-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270615T142300Z
+DTEND:20270615T142400Z
+SUMMARY:🕌 Maghrib — Karachi
+DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
+ hub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270615-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270615T193300Z
+DTEND:20270615T193400Z
+SUMMARY:🕌 Nisful Layl — Karachi
+DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
+ .github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270616-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270615T232600Z
+DTEND:20270615T232700Z
+SUMMARY:🕌 Sihori — Karachi
+DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270616-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270616T000200Z
+DTEND:20270616T000300Z
+SUMMARY:🕌 Fajr — Karachi
+DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270616-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270616T073300Z
+DTEND:20270616T073400Z
+SUMMARY:🕌 Zawaal — Karachi
+DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270616-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270616T142400Z
+DTEND:20270616T142500Z
+SUMMARY:🕌 Maghrib — Karachi
+DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
+ hub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270616-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270616T193300Z
+DTEND:20270616T193400Z
+SUMMARY:🕌 Nisful Layl — Karachi
+DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
+ .github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270617-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270616T232600Z
+DTEND:20270616T232700Z
+SUMMARY:🕌 Sihori — Karachi
+DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270617-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270617T000200Z
+DTEND:20270617T000300Z
+SUMMARY:🕌 Fajr — Karachi
+DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270617-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270617T073300Z
+DTEND:20270617T073400Z
+SUMMARY:🕌 Zawaal — Karachi
+DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270617-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270617T142400Z
+DTEND:20270617T142500Z
+SUMMARY:🕌 Maghrib — Karachi
+DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
+ hub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270617-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270617T193300Z
+DTEND:20270617T193400Z
+SUMMARY:🕌 Nisful Layl — Karachi
+DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
+ .github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270618-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270617T232600Z
+DTEND:20270617T232700Z
+SUMMARY:🕌 Sihori — Karachi
+DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270618-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270618T000200Z
+DTEND:20270618T000300Z
+SUMMARY:🕌 Fajr — Karachi
+DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270618-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270618T073400Z
+DTEND:20270618T073500Z
+SUMMARY:🕌 Zawaal — Karachi
+DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270618-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270618T142400Z
+DTEND:20270618T142500Z
+SUMMARY:🕌 Maghrib — Karachi
+DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
+ hub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270618-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270618T193400Z
+DTEND:20270618T193500Z
+SUMMARY:🕌 Nisful Layl — Karachi
+DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
+ .github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270619-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270618T232600Z
+DTEND:20270618T232700Z
+SUMMARY:🕌 Sihori — Karachi
+DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270619-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270619T000200Z
+DTEND:20270619T000300Z
+SUMMARY:🕌 Fajr — Karachi
+DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270619-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270619T073400Z
+DTEND:20270619T073500Z
+SUMMARY:🕌 Zawaal — Karachi
+DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270619-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270619T142400Z
+DTEND:20270619T142500Z
+SUMMARY:🕌 Maghrib — Karachi
+DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
+ hub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270619-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270619T193400Z
+DTEND:20270619T193500Z
+SUMMARY:🕌 Nisful Layl — Karachi
+DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
+ .github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270620-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270619T232700Z
+DTEND:20270619T232800Z
+SUMMARY:🕌 Sihori — Karachi
+DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270620-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270620T000300Z
+DTEND:20270620T000400Z
+SUMMARY:🕌 Fajr — Karachi
+DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270620-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270620T073400Z
+DTEND:20270620T073500Z
+SUMMARY:🕌 Zawaal — Karachi
+DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270620-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270620T142500Z
+DTEND:20270620T142600Z
+SUMMARY:🕌 Maghrib — Karachi
+DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
+ hub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270620-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270620T193400Z
+DTEND:20270620T193500Z
+SUMMARY:🕌 Nisful Layl — Karachi
+DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
+ .github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270621-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270620T232700Z
+DTEND:20270620T232800Z
+SUMMARY:🕌 Sihori — Karachi
+DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270621-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270621T000300Z
+DTEND:20270621T000400Z
+SUMMARY:🕌 Fajr — Karachi
+DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270621-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270621T073400Z
+DTEND:20270621T073500Z
+SUMMARY:🕌 Zawaal — Karachi
+DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270621-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270621T142500Z
+DTEND:20270621T142600Z
+SUMMARY:🕌 Maghrib — Karachi
+DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
+ hub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270621-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270621T193400Z
+DTEND:20270621T193500Z
+SUMMARY:🕌 Nisful Layl — Karachi
+DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
+ .github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270622-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270621T232700Z
+DTEND:20270621T232800Z
+SUMMARY:🕌 Sihori — Karachi
+DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270622-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270622T000300Z
+DTEND:20270622T000400Z
+SUMMARY:🕌 Fajr — Karachi
+DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270622-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270622T073500Z
+DTEND:20270622T073600Z
+SUMMARY:🕌 Zawaal — Karachi
+DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270622-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270622T142500Z
+DTEND:20270622T142600Z
+SUMMARY:🕌 Maghrib — Karachi
+DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
+ hub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270622-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270622T193500Z
+DTEND:20270622T193600Z
+SUMMARY:🕌 Nisful Layl — Karachi
+DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
+ .github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270623-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270622T232700Z
+DTEND:20270622T232800Z
+SUMMARY:🕌 Sihori — Karachi
+DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270623-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270623T000300Z
+DTEND:20270623T000400Z
+SUMMARY:🕌 Fajr — Karachi
+DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270623-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270623T073500Z
+DTEND:20270623T073600Z
+SUMMARY:🕌 Zawaal — Karachi
+DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270623-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270623T142500Z
+DTEND:20270623T142600Z
+SUMMARY:🕌 Maghrib — Karachi
+DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
+ hub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270623-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270623T193500Z
+DTEND:20270623T193600Z
+SUMMARY:🕌 Nisful Layl — Karachi
+DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
+ .github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270624-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270623T232800Z
+DTEND:20270623T232900Z
+SUMMARY:🕌 Sihori — Karachi
+DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270624-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270624T000400Z
+DTEND:20270624T000500Z
+SUMMARY:🕌 Fajr — Karachi
+DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270624-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270624T073500Z
+DTEND:20270624T073600Z
+SUMMARY:🕌 Zawaal — Karachi
+DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270624-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270624T142500Z
+DTEND:20270624T142600Z
+SUMMARY:🕌 Maghrib — Karachi
+DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
+ hub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270624-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270624T193500Z
+DTEND:20270624T193600Z
+SUMMARY:🕌 Nisful Layl — Karachi
+DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
+ .github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270625-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270624T232800Z
+DTEND:20270624T232900Z
+SUMMARY:🕌 Sihori — Karachi
+DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270625-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270625T000400Z
+DTEND:20270625T000500Z
+SUMMARY:🕌 Fajr — Karachi
+DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270625-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270625T073500Z
+DTEND:20270625T073600Z
+SUMMARY:🕌 Zawaal — Karachi
+DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270625-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270625T142600Z
+DTEND:20270625T142700Z
+SUMMARY:🕌 Maghrib — Karachi
+DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
+ hub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270625-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270625T193500Z
+DTEND:20270625T193600Z
+SUMMARY:🕌 Nisful Layl — Karachi
+DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
+ .github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270626-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270625T232800Z
+DTEND:20270625T232900Z
+SUMMARY:🕌 Sihori — Karachi
+DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270626-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270626T000400Z
+DTEND:20270626T000500Z
+SUMMARY:🕌 Fajr — Karachi
+DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270626-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270626T073500Z
+DTEND:20270626T073600Z
+SUMMARY:🕌 Zawaal — Karachi
+DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270626-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270626T142600Z
+DTEND:20270626T142700Z
+SUMMARY:🕌 Maghrib — Karachi
+DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
+ hub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270626-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270626T193500Z
+DTEND:20270626T193600Z
+SUMMARY:🕌 Nisful Layl — Karachi
+DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
+ .github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270627-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270626T232800Z
+DTEND:20270626T232900Z
+SUMMARY:🕌 Sihori — Karachi
+DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270627-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270627T000400Z
+DTEND:20270627T000500Z
+SUMMARY:🕌 Fajr — Karachi
+DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270627-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270627T073600Z
+DTEND:20270627T073700Z
+SUMMARY:🕌 Zawaal — Karachi
+DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270627-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270627T142600Z
+DTEND:20270627T142700Z
+SUMMARY:🕌 Maghrib — Karachi
+DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
+ hub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270627-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270627T193600Z
+DTEND:20270627T193700Z
+SUMMARY:🕌 Nisful Layl — Karachi
+DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
+ .github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270628-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270627T232900Z
+DTEND:20270627T233000Z
+SUMMARY:🕌 Sihori — Karachi
+DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270628-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270628T000500Z
+DTEND:20270628T000600Z
+SUMMARY:🕌 Fajr — Karachi
+DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270628-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270628T073600Z
+DTEND:20270628T073700Z
+SUMMARY:🕌 Zawaal — Karachi
+DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270628-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270628T142600Z
+DTEND:20270628T142700Z
+SUMMARY:🕌 Maghrib — Karachi
+DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
+ hub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270628-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270628T193600Z
+DTEND:20270628T193700Z
+SUMMARY:🕌 Nisful Layl — Karachi
+DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
+ .github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270629-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270628T232900Z
+DTEND:20270628T233000Z
+SUMMARY:🕌 Sihori — Karachi
+DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270629-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270629T000500Z
+DTEND:20270629T000600Z
+SUMMARY:🕌 Fajr — Karachi
+DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270629-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270629T073600Z
+DTEND:20270629T073700Z
+SUMMARY:🕌 Zawaal — Karachi
+DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270629-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270629T142600Z
+DTEND:20270629T142700Z
+SUMMARY:🕌 Maghrib — Karachi
+DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
+ hub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270629-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270629T193600Z
+DTEND:20270629T193700Z
+SUMMARY:🕌 Nisful Layl — Karachi
+DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
+ .github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270630-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270629T232900Z
+DTEND:20270629T233000Z
+SUMMARY:🕌 Sihori — Karachi
+DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270630-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270630T000600Z
+DTEND:20270630T000700Z
+SUMMARY:🕌 Fajr — Karachi
+DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270630-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270630T073600Z
+DTEND:20270630T073700Z
+SUMMARY:🕌 Zawaal — Karachi
+DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270630-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270630T142600Z
+DTEND:20270630T142700Z
+SUMMARY:🕌 Maghrib — Karachi
+DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
+ hub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270630-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270630T193600Z
+DTEND:20270630T193700Z
+SUMMARY:🕌 Nisful Layl — Karachi
+DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
+ .github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270701-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270630T233000Z
+DTEND:20270630T233100Z
+SUMMARY:🕌 Sihori — Karachi
+DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270701-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270701T000600Z
+DTEND:20270701T000700Z
+SUMMARY:🕌 Fajr — Karachi
+DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270701-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270701T073600Z
+DTEND:20270701T073700Z
+SUMMARY:🕌 Zawaal — Karachi
+DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270701-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270701T142600Z
+DTEND:20270701T142700Z
+SUMMARY:🕌 Maghrib — Karachi
+DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
+ hub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270701-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270701T193600Z
+DTEND:20270701T193700Z
+SUMMARY:🕌 Nisful Layl — Karachi
+DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
+ .github.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nisful Layl
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270702-sih@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270701T233000Z
+DTEND:20270701T233100Z
+SUMMARY:🕌 Sihori — Karachi
+DESCRIPTION:Sihori time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sihori
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270702-faj@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270702T000600Z
+DTEND:20270702T000700Z
+SUMMARY:🕌 Fajr — Karachi
+DESCRIPTION:Fajr time for Karachi (approximate). https://murtaza0053.github
+ .io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fajr
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270702-zaw@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270702T073700Z
+DTEND:20270702T073800Z
+SUMMARY:🕌 Zawaal — Karachi
+DESCRIPTION:Zawaal time for Karachi (approximate). https://murtaza0053.gith
+ ub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zawaal
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270702-mag@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270702T142600Z
+DTEND:20270702T142700Z
+SUMMARY:🕌 Maghrib — Karachi
+DESCRIPTION:Maghrib time for Karachi (approximate). https://murtaza0053.git
+ hub.io/hijri-calendar/#sl
+URL:https://murtaza0053.github.io/hijri-calendar/#sl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maghrib
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sal-karachi-20270702-nis@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART:20270702T193700Z
+DTEND:20270702T193800Z
 SUMMARY:🕌 Nisful Layl — Karachi
 DESCRIPTION:Nisful Layl time for Karachi (approximate). https://murtaza0053
  .github.io/hijri-calendar/#sl

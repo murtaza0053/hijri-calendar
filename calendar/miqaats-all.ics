@@ -1366,13 +1366,16 @@ UID:1447-7-14-day-p3@murtaza0053.github.io
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20260102
 DTEND;VALUE=DATE:20260103
-SUMMARY:Rozu · Mawlai Yaqub Saheb (Patan)
-DESCRIPTION:14 Rajab 1447H\n\n• Rozu — Ayyam ul Biz\n• Mawlai Yaqub S
- aheb (Patan)
+SUMMARY:Mawlai Yaqub Saheb (Patan) · Syedna Abdul Mutalib Najmuddin AQ bin
+  Syedna Mohammed bin Hatim AQ [14th Dai] (Zamarmar) · Rozu
+DESCRIPTION:14 Rajab 1447H\n\n• Mawlai Yaqub Saheb (Patan)\n• Syedna Ab
+ dul Mutalib Najmuddin AQ bin Syedna Mohammed bin Hatim AQ [14th Dai] (Zama
+ rmar)\n• Rozu — Ayyam ul Biz
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Rozu · Mawlai Yaqub Saheb (Patan)
+DESCRIPTION:Mawlai Yaqub Saheb (Patan) · Syedna Abdul Mutalib Najmuddin AQ
+  bin Syedna Mohammed bin Hatim AQ [14th Dai] (Zamarmar) · Rozu
 TRIGGER:-PT3H
 END:VALARM
 END:VEVENT
@@ -1387,6 +1390,20 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Rozu
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1447-7-17-day-p3@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260105
+DTEND;VALUE=DATE:20260106
+SUMMARY:Ayyam al-Barakaat ul-Khuldiyah
+DESCRIPTION:17 Rajab 1447H\n\n• Ayyam al-Barakaat ul-Khuldiyah
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ayyam al-Barakaat ul-Khuldiyah
 TRIGGER:-PT3H
 END:VALARM
 END:VEVENT
@@ -1427,18 +1444,15 @@ UID:1447-7-24-day-p3@murtaza0053.github.io
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20260112
 DTEND;VALUE=DATE:20260113
-SUMMARY:Syedna Abdul Mutalib Najmuddin AQ bin Syedna Mohammed bin Hatim AQ 
- [14th Dai] (Zamarmar) · Syedi Qamruddin Bhaisaheb bin Syedna Haibatullah 
- Al Muaid AQ (Ujjain)
-DESCRIPTION:24 Rajab 1447H\n\n• Syedna Abdul Mutalib Najmuddin AQ bin Sye
- dna Mohammed bin Hatim AQ [14th Dai] (Zamarmar)\n• Syedi Qamruddin Bhais
- aheb bin Syedna Haibatullah Al Muaid AQ (Ujjain)
+SUMMARY:Syedi Qamruddin Bhaisaheb bin Syedna Haibatullah Al Muaid AQ (Ujjai
+ n)
+DESCRIPTION:24 Rajab 1447H\n\n• Syedi Qamruddin Bhaisaheb bin Syedna Haib
+ atullah Al Muaid AQ (Ujjain)
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Syedna Abdul Mutalib Najmuddin AQ bin Syedna Mohammed bin Hatim
-  AQ [14th Dai] (Zamarmar) · Syedi Qamruddin Bhaisaheb bin Syedna Haibatul
- lah Al Muaid AQ (Ujjain)
+DESCRIPTION:Syedi Qamruddin Bhaisaheb bin Syedna Haibatullah Al Muaid AQ (U
+ jjain)
 TRIGGER:-PT3H
 END:VALARM
 END:VEVENT
@@ -3783,13 +3797,16 @@ UID:1448-7-14-day-p3@murtaza0053.github.io
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-SUMMARY:Rozu · Mawlai Yaqub Saheb (Patan)
-DESCRIPTION:14 Rajab 1448H\n\n• Rozu — Ayyam ul Biz\n• Mawlai Yaqub S
- aheb (Patan)
+SUMMARY:Mawlai Yaqub Saheb (Patan) · Syedna Abdul Mutalib Najmuddin AQ bin
+  Syedna Mohammed bin Hatim AQ [14th Dai] (Zamarmar) · Rozu
+DESCRIPTION:14 Rajab 1448H\n\n• Mawlai Yaqub Saheb (Patan)\n• Syedna Ab
+ dul Mutalib Najmuddin AQ bin Syedna Mohammed bin Hatim AQ [14th Dai] (Zama
+ rmar)\n• Rozu — Ayyam ul Biz
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Rozu · Mawlai Yaqub Saheb (Patan)
+DESCRIPTION:Mawlai Yaqub Saheb (Patan) · Syedna Abdul Mutalib Najmuddin AQ
+  bin Syedna Mohammed bin Hatim AQ [14th Dai] (Zamarmar) · Rozu
 TRIGGER:-PT3H
 END:VALARM
 END:VEVENT
@@ -3804,6 +3821,20 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Rozu
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1448-7-17-day-p3@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Ayyam al-Barakaat ul-Khuldiyah
+DESCRIPTION:17 Rajab 1448H\n\n• Ayyam al-Barakaat ul-Khuldiyah
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ayyam al-Barakaat ul-Khuldiyah
 TRIGGER:-PT3H
 END:VALARM
 END:VEVENT
@@ -3844,18 +3875,15 @@ UID:1448-7-24-day-p3@murtaza0053.github.io
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:Syedna Abdul Mutalib Najmuddin AQ bin Syedna Mohammed bin Hatim AQ 
- [14th Dai] (Zamarmar) · Syedi Qamruddin Bhaisaheb bin Syedna Haibatullah 
- Al Muaid AQ (Ujjain)
-DESCRIPTION:24 Rajab 1448H\n\n• Syedna Abdul Mutalib Najmuddin AQ bin Sye
- dna Mohammed bin Hatim AQ [14th Dai] (Zamarmar)\n• Syedi Qamruddin Bhais
- aheb bin Syedna Haibatullah Al Muaid AQ (Ujjain)
+SUMMARY:Syedi Qamruddin Bhaisaheb bin Syedna Haibatullah Al Muaid AQ (Ujjai
+ n)
+DESCRIPTION:24 Rajab 1448H\n\n• Syedi Qamruddin Bhaisaheb bin Syedna Haib
+ atullah Al Muaid AQ (Ujjain)
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Syedna Abdul Mutalib Najmuddin AQ bin Syedna Mohammed bin Hatim
-  AQ [14th Dai] (Zamarmar) · Syedi Qamruddin Bhaisaheb bin Syedna Haibatul
- lah Al Muaid AQ (Ujjain)
+DESCRIPTION:Syedi Qamruddin Bhaisaheb bin Syedna Haibatullah Al Muaid AQ (U
+ jjain)
 TRIGGER:-PT3H
 END:VALARM
 END:VEVENT
@@ -6200,13 +6228,16 @@ UID:1449-7-14-day-p3@murtaza0053.github.io
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20271212
 DTEND;VALUE=DATE:20271213
-SUMMARY:Rozu · Mawlai Yaqub Saheb (Patan)
-DESCRIPTION:14 Rajab 1449H\n\n• Rozu — Ayyam ul Biz\n• Mawlai Yaqub S
- aheb (Patan)
+SUMMARY:Mawlai Yaqub Saheb (Patan) · Syedna Abdul Mutalib Najmuddin AQ bin
+  Syedna Mohammed bin Hatim AQ [14th Dai] (Zamarmar) · Rozu
+DESCRIPTION:14 Rajab 1449H\n\n• Mawlai Yaqub Saheb (Patan)\n• Syedna Ab
+ dul Mutalib Najmuddin AQ bin Syedna Mohammed bin Hatim AQ [14th Dai] (Zama
+ rmar)\n• Rozu — Ayyam ul Biz
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Rozu · Mawlai Yaqub Saheb (Patan)
+DESCRIPTION:Mawlai Yaqub Saheb (Patan) · Syedna Abdul Mutalib Najmuddin AQ
+  bin Syedna Mohammed bin Hatim AQ [14th Dai] (Zamarmar) · Rozu
 TRIGGER:-PT3H
 END:VALARM
 END:VEVENT
@@ -6221,6 +6252,20 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Rozu
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1449-7-17-day-p3@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Ayyam al-Barakaat ul-Khuldiyah
+DESCRIPTION:17 Rajab 1449H\n\n• Ayyam al-Barakaat ul-Khuldiyah
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ayyam al-Barakaat ul-Khuldiyah
 TRIGGER:-PT3H
 END:VALARM
 END:VEVENT
@@ -6261,18 +6306,15 @@ UID:1449-7-24-day-p3@murtaza0053.github.io
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20271222
 DTEND;VALUE=DATE:20271223
-SUMMARY:Syedna Abdul Mutalib Najmuddin AQ bin Syedna Mohammed bin Hatim AQ 
- [14th Dai] (Zamarmar) · Syedi Qamruddin Bhaisaheb bin Syedna Haibatullah 
- Al Muaid AQ (Ujjain)
-DESCRIPTION:24 Rajab 1449H\n\n• Syedna Abdul Mutalib Najmuddin AQ bin Sye
- dna Mohammed bin Hatim AQ [14th Dai] (Zamarmar)\n• Syedi Qamruddin Bhais
- aheb bin Syedna Haibatullah Al Muaid AQ (Ujjain)
+SUMMARY:Syedi Qamruddin Bhaisaheb bin Syedna Haibatullah Al Muaid AQ (Ujjai
+ n)
+DESCRIPTION:24 Rajab 1449H\n\n• Syedi Qamruddin Bhaisaheb bin Syedna Haib
+ atullah Al Muaid AQ (Ujjain)
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Syedna Abdul Mutalib Najmuddin AQ bin Syedna Mohammed bin Hatim
-  AQ [14th Dai] (Zamarmar) · Syedi Qamruddin Bhaisaheb bin Syedna Haibatul
- lah Al Muaid AQ (Ujjain)
+DESCRIPTION:Syedi Qamruddin Bhaisaheb bin Syedna Haibatullah Al Muaid AQ (U
+ jjain)
 TRIGGER:-PT3H
 END:VALARM
 END:VEVENT
@@ -8617,13 +8659,16 @@ UID:1450-7-14-day-p3@murtaza0053.github.io
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20281130
 DTEND;VALUE=DATE:20281201
-SUMMARY:Rozu · Mawlai Yaqub Saheb (Patan)
-DESCRIPTION:14 Rajab 1450H\n\n• Rozu — Ayyam ul Biz\n• Mawlai Yaqub S
- aheb (Patan)
+SUMMARY:Mawlai Yaqub Saheb (Patan) · Syedna Abdul Mutalib Najmuddin AQ bin
+  Syedna Mohammed bin Hatim AQ [14th Dai] (Zamarmar) · Rozu
+DESCRIPTION:14 Rajab 1450H\n\n• Mawlai Yaqub Saheb (Patan)\n• Syedna Ab
+ dul Mutalib Najmuddin AQ bin Syedna Mohammed bin Hatim AQ [14th Dai] (Zama
+ rmar)\n• Rozu — Ayyam ul Biz
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Rozu · Mawlai Yaqub Saheb (Patan)
+DESCRIPTION:Mawlai Yaqub Saheb (Patan) · Syedna Abdul Mutalib Najmuddin AQ
+  bin Syedna Mohammed bin Hatim AQ [14th Dai] (Zamarmar) · Rozu
 TRIGGER:-PT3H
 END:VALARM
 END:VEVENT
@@ -8638,6 +8683,20 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Rozu
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1450-7-17-day-p3@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281203
+DTEND;VALUE=DATE:20281204
+SUMMARY:Ayyam al-Barakaat ul-Khuldiyah
+DESCRIPTION:17 Rajab 1450H\n\n• Ayyam al-Barakaat ul-Khuldiyah
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ayyam al-Barakaat ul-Khuldiyah
 TRIGGER:-PT3H
 END:VALARM
 END:VEVENT
@@ -8678,18 +8737,15 @@ UID:1450-7-24-day-p3@murtaza0053.github.io
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20281210
 DTEND;VALUE=DATE:20281211
-SUMMARY:Syedna Abdul Mutalib Najmuddin AQ bin Syedna Mohammed bin Hatim AQ 
- [14th Dai] (Zamarmar) · Syedi Qamruddin Bhaisaheb bin Syedna Haibatullah 
- Al Muaid AQ (Ujjain)
-DESCRIPTION:24 Rajab 1450H\n\n• Syedna Abdul Mutalib Najmuddin AQ bin Sye
- dna Mohammed bin Hatim AQ [14th Dai] (Zamarmar)\n• Syedi Qamruddin Bhais
- aheb bin Syedna Haibatullah Al Muaid AQ (Ujjain)
+SUMMARY:Syedi Qamruddin Bhaisaheb bin Syedna Haibatullah Al Muaid AQ (Ujjai
+ n)
+DESCRIPTION:24 Rajab 1450H\n\n• Syedi Qamruddin Bhaisaheb bin Syedna Haib
+ atullah Al Muaid AQ (Ujjain)
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Syedna Abdul Mutalib Najmuddin AQ bin Syedna Mohammed bin Hatim
-  AQ [14th Dai] (Zamarmar) · Syedi Qamruddin Bhaisaheb bin Syedna Haibatul
- lah Al Muaid AQ (Ujjain)
+DESCRIPTION:Syedi Qamruddin Bhaisaheb bin Syedna Haibatullah Al Muaid AQ (U
+ jjain)
 TRIGGER:-PT3H
 END:VALARM
 END:VEVENT
@@ -11034,13 +11090,16 @@ UID:1451-7-14-day-p3@murtaza0053.github.io
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20291120
 DTEND;VALUE=DATE:20291121
-SUMMARY:Rozu · Mawlai Yaqub Saheb (Patan)
-DESCRIPTION:14 Rajab 1451H\n\n• Rozu — Ayyam ul Biz\n• Mawlai Yaqub S
- aheb (Patan)
+SUMMARY:Mawlai Yaqub Saheb (Patan) · Syedna Abdul Mutalib Najmuddin AQ bin
+  Syedna Mohammed bin Hatim AQ [14th Dai] (Zamarmar) · Rozu
+DESCRIPTION:14 Rajab 1451H\n\n• Mawlai Yaqub Saheb (Patan)\n• Syedna Ab
+ dul Mutalib Najmuddin AQ bin Syedna Mohammed bin Hatim AQ [14th Dai] (Zama
+ rmar)\n• Rozu — Ayyam ul Biz
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Rozu · Mawlai Yaqub Saheb (Patan)
+DESCRIPTION:Mawlai Yaqub Saheb (Patan) · Syedna Abdul Mutalib Najmuddin AQ
+  bin Syedna Mohammed bin Hatim AQ [14th Dai] (Zamarmar) · Rozu
 TRIGGER:-PT3H
 END:VALARM
 END:VEVENT
@@ -11055,6 +11114,20 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Rozu
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1451-7-17-day-p3@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291123
+DTEND;VALUE=DATE:20291124
+SUMMARY:Ayyam al-Barakaat ul-Khuldiyah
+DESCRIPTION:17 Rajab 1451H\n\n• Ayyam al-Barakaat ul-Khuldiyah
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ayyam al-Barakaat ul-Khuldiyah
 TRIGGER:-PT3H
 END:VALARM
 END:VEVENT
@@ -11095,18 +11168,15 @@ UID:1451-7-24-day-p3@murtaza0053.github.io
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20291130
 DTEND;VALUE=DATE:20291201
-SUMMARY:Syedna Abdul Mutalib Najmuddin AQ bin Syedna Mohammed bin Hatim AQ 
- [14th Dai] (Zamarmar) · Syedi Qamruddin Bhaisaheb bin Syedna Haibatullah 
- Al Muaid AQ (Ujjain)
-DESCRIPTION:24 Rajab 1451H\n\n• Syedna Abdul Mutalib Najmuddin AQ bin Sye
- dna Mohammed bin Hatim AQ [14th Dai] (Zamarmar)\n• Syedi Qamruddin Bhais
- aheb bin Syedna Haibatullah Al Muaid AQ (Ujjain)
+SUMMARY:Syedi Qamruddin Bhaisaheb bin Syedna Haibatullah Al Muaid AQ (Ujjai
+ n)
+DESCRIPTION:24 Rajab 1451H\n\n• Syedi Qamruddin Bhaisaheb bin Syedna Haib
+ atullah Al Muaid AQ (Ujjain)
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Syedna Abdul Mutalib Najmuddin AQ bin Syedna Mohammed bin Hatim
-  AQ [14th Dai] (Zamarmar) · Syedi Qamruddin Bhaisaheb bin Syedna Haibatul
- lah Al Muaid AQ (Ujjain)
+DESCRIPTION:Syedi Qamruddin Bhaisaheb bin Syedna Haibatullah Al Muaid AQ (U
+ jjain)
 TRIGGER:-PT3H
 END:VALARM
 END:VEVENT
@@ -13451,13 +13521,16 @@ UID:1452-7-14-day-p3@murtaza0053.github.io
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20301109
 DTEND;VALUE=DATE:20301110
-SUMMARY:Rozu · Mawlai Yaqub Saheb (Patan)
-DESCRIPTION:14 Rajab 1452H\n\n• Rozu — Ayyam ul Biz\n• Mawlai Yaqub S
- aheb (Patan)
+SUMMARY:Mawlai Yaqub Saheb (Patan) · Syedna Abdul Mutalib Najmuddin AQ bin
+  Syedna Mohammed bin Hatim AQ [14th Dai] (Zamarmar) · Rozu
+DESCRIPTION:14 Rajab 1452H\n\n• Mawlai Yaqub Saheb (Patan)\n• Syedna Ab
+ dul Mutalib Najmuddin AQ bin Syedna Mohammed bin Hatim AQ [14th Dai] (Zama
+ rmar)\n• Rozu — Ayyam ul Biz
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Rozu · Mawlai Yaqub Saheb (Patan)
+DESCRIPTION:Mawlai Yaqub Saheb (Patan) · Syedna Abdul Mutalib Najmuddin AQ
+  bin Syedna Mohammed bin Hatim AQ [14th Dai] (Zamarmar) · Rozu
 TRIGGER:-PT3H
 END:VALARM
 END:VEVENT
@@ -13472,6 +13545,20 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Rozu
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1452-7-17-day-p3@murtaza0053.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20301112
+DTEND;VALUE=DATE:20301113
+SUMMARY:Ayyam al-Barakaat ul-Khuldiyah
+DESCRIPTION:17 Rajab 1452H\n\n• Ayyam al-Barakaat ul-Khuldiyah
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ayyam al-Barakaat ul-Khuldiyah
 TRIGGER:-PT3H
 END:VALARM
 END:VEVENT
@@ -13512,18 +13599,15 @@ UID:1452-7-24-day-p3@murtaza0053.github.io
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20301119
 DTEND;VALUE=DATE:20301120
-SUMMARY:Syedna Abdul Mutalib Najmuddin AQ bin Syedna Mohammed bin Hatim AQ 
- [14th Dai] (Zamarmar) · Syedi Qamruddin Bhaisaheb bin Syedna Haibatullah 
- Al Muaid AQ (Ujjain)
-DESCRIPTION:24 Rajab 1452H\n\n• Syedna Abdul Mutalib Najmuddin AQ bin Sye
- dna Mohammed bin Hatim AQ [14th Dai] (Zamarmar)\n• Syedi Qamruddin Bhais
- aheb bin Syedna Haibatullah Al Muaid AQ (Ujjain)
+SUMMARY:Syedi Qamruddin Bhaisaheb bin Syedna Haibatullah Al Muaid AQ (Ujjai
+ n)
+DESCRIPTION:24 Rajab 1452H\n\n• Syedi Qamruddin Bhaisaheb bin Syedna Haib
+ atullah Al Muaid AQ (Ujjain)
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Syedna Abdul Mutalib Najmuddin AQ bin Syedna Mohammed bin Hatim
-  AQ [14th Dai] (Zamarmar) · Syedi Qamruddin Bhaisaheb bin Syedna Haibatul
- lah Al Muaid AQ (Ujjain)
+DESCRIPTION:Syedi Qamruddin Bhaisaheb bin Syedna Haibatullah Al Muaid AQ (U
+ jjain)
 TRIGGER:-PT3H
 END:VALARM
 END:VEVENT
